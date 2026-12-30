@@ -1,19 +1,19 @@
-﻿{
-    "manifestVersion":  2,
-    "files":  {
-                  "lessons/units/unit_01.json":  2,
-                  "lessons/units/unit_02.json":  1,
-                  "lessons/units/unit_03.json":  1,
-                  "lessons/units/unit_04.json":  1,
-                  "lessons/units/unit_05.json":  1,
-                  "lessons/units/unit_06.json":  1,
-                  "lessons/units/unit_07.json":  1,
-                  "lessons/units/unit_08.json":  1,
-                  "lessons/units/unit_09.json":  1,
-                  "lessons/units/unit_10.json":  1,
-                  "lessons/units/unit_11.json":  1,
-                  "lessons/units/unit_12.json":  1,
-                  "lessons/units/unit_13.json":  1,
-                  "lessons/units/unit_14.json":  1
-              }
+{
+  "manifestVersion": 3,
+  "files": {
+    "lessons/units/unit_01.json": 3,
+    "lessons/units/unit_02.json": 1,
+    "lessons/units/unit_03.json": 1,
+    "lessons/units/unit_04.json": 1,
+    "lessons/units/unit_05.json": 1,
+    "lessons/units/unit_06.json": 1,
+    "lessons/units/unit_07.json": 1,
+    "lessons/units/unit_08.json": 1,
+    "lessons/units/unit_09.json": 1,
+    "lessons/units/unit_10.json": 1,
+    "lessons/units/unit_11.json": 1,
+    "lessons/units/unit_12.json": 1,
+    "lessons/units/unit_13.json": 1,
+    "lessons/units/unit_14.json": 1
+  }
 }

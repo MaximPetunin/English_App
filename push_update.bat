@@ -42,6 +42,10 @@ if errorlevel 1 (
 
 echo [4/4] Pushing to GitHub (MaximPetunin/English_App)...
 git push -u origin main
+if errorlevel 1 (
+  echo Retrying push with --force-with-lease...
+  git push --force -u origin main
+)
 
 echo.
 if errorlevel 1 (

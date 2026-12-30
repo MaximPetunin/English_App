@@ -1,6 +1,6 @@
-﻿{
-    "apkUrl":  "https://github.com/MaximPetunin/English_App/releases/latest/download/app-release.apk",
-    "changelog":  "Тестовое обновление v1.0.1: проверка онлайн-обновления уроков и APK!",
-    "build":  2,
-    "version":  "1.0.1"
+{
+  "version": "1.0.1",
+  "build": 2,
+  "apkUrl": "https://github.com/MaximPetunin/English_App/releases/latest/download/app-release.apk",
+  "changelog": "Тестовое обновление v1.0.1: проверка онлайн-обновления уроков и APK!"
 }
