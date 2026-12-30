@@ -1,7 +1,7 @@
 {
-  "manifestVersion": 3,
+  "manifestVersion": 4,
   "files": {
-    "lessons/units/unit_01.json": 3,
+    "lessons/units/unit_01.json": 4,
     "lessons/units/unit_02.json": 1,
     "lessons/units/unit_03.json": 1,
     "lessons/units/unit_04.json": 1,
