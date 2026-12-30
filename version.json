@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "build": 1,
+  "version": "1.0.1",
+  "build": 2,
   "apkUrl": "https://github.com/MaximPetunin/English_App/releases/latest/download/app-release.apk",
-  "changelog": "Initial release: 14 CEFR A1 units, 14 crosswords, 6 locations with 12-panel comics, 16 achievements."
+  "changelog": "Новый режим «Тестирование» в Словарике: выбирай правильный перевод из 4 вариантов, и карточка засчитается!"
 }
