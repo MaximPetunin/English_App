@@ -1,0 +1,3152 @@
+[
+    {
+        "id":  "U05-L01",
+        "order":  47,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+
+                          ],
+        "titleEn":  "Days of the Week",
+        "titleRu":  "Дни недели",
+        "subtitleRu":  "Все 7 дней недели, weekday / weekend и немая буква d в Wednesday",
+        "coreGoalRu":  "Уверенно называть и писать все 7 дней недели с заглавной буквы + weekday / weekend",
+        "wordsCount":  9,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи рабочие дни недели (weekdays)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "📅 Дни недели • 1 из 2",
+                                             "titleRu":  "Рабочие дни — с большой буквы!",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "1️⃣",
+                                                                    "wordEn":  "Monday",
+                                                                    "translationRu":  "понедельник",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈmʌndeɪ/",
+                                                                    "exampleEn":  "See you on Monday!",
+                                                                    "noteRu":  "Все дни недели пишутся с ЗАГЛАВНОЙ буквы!",
+                                                                    "ttsText":  "Monday"
+                                                                },
+                                                                {
+                                                                    "badge":  "2️⃣",
+                                                                    "wordEn":  "Tuesday",
+                                                                    "translationRu":  "вторник",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈtjuːzdeɪ/",
+                                                                    "exampleEn":  "Tuesday is a busy day.",
+                                                                    "noteRu":  "Не путай с Thursday (четверг)!",
+                                                                    "ttsText":  "Tuesday"
+                                                                },
+                                                                {
+                                                                    "badge":  "3️⃣",
+                                                                    "wordEn":  "Wednesday",
+                                                                    "translationRu":  "среда",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈwenzdeɪ/",
+                                                                    "exampleEn":  "It is Wednesday today.",
+                                                                    "noteRu":  "Буква d в середине НЕ читается: «ВЭНЗ-дей»!",
+                                                                    "ttsText":  "Wednesday"
+                                                                },
+                                                                {
+                                                                    "badge":  "4️⃣",
+                                                                    "wordEn":  "Thursday / Friday",
+                                                                    "translationRu":  "четверг / пятница",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈθɜːzdeɪ/ • /ˈfraɪdeɪ/",
+                                                                    "exampleEn":  "Thursday and Friday.",
+                                                                    "ttsText":  "Thursday. Friday."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни выходные (weekend) и отличие weekday от weekend",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🎉 Дни недели • 2 из 2",
+                                             "titleRu":  "Выходные и будни",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "6️⃣",
+                                                                    "wordEn":  "Saturday",
+                                                                    "translationRu":  "суббота",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈsætədeɪ/",
+                                                                    "exampleEn":  "Saturday morning.",
+                                                                    "ttsText":  "Saturday"
+                                                                },
+                                                                {
+                                                                    "badge":  "7️⃣",
+                                                                    "wordEn":  "Sunday",
+                                                                    "translationRu":  "воскресенье",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈsʌndeɪ/",
+                                                                    "exampleEn":  "Sunday afternoon.",
+                                                                    "ttsText":  "Sunday"
+                                                                },
+                                                                {
+                                                                    "badge":  "💼",
+                                                                    "wordEn":  "weekday",
+                                                                    "translationRu":  "будний день (пн–пт)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈwiːkdeɪ/",
+                                                                    "exampleEn":  "Monday to Friday are weekdays.",
+                                                                    "ttsText":  "weekday"
+                                                                },
+                                                                {
+                                                                    "badge":  "🏖️",
+                                                                    "wordEn":  "weekend",
+                                                                    "translationRu":  "выходные (сб–вс)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˌwiːkˈend/",
+                                                                    "exampleEn":  "Have a nice weekend!",
+                                                                    "ttsText":  "weekend"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини дни недели с переводом",
+                          "pairInstructionRu":  "Нажми на день слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Monday",
+                                            "ru":  "понедельник"
+                                        },
+                                        {
+                                            "en":  "Wednesday",
+                                            "ru":  "среда"
+                                        },
+                                        {
+                                            "en":  "Friday",
+                                            "ru":  "пятница"
+                                        },
+                                        {
+                                            "en":  "Sunday",
+                                            "ru":  "воскресенье"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вторую четвёрку (не путай Tuesday и Thursday!)",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Tuesday",
+                                            "ru":  "вторник"
+                                        },
+                                        {
+                                            "en":  "Thursday",
+                                            "ru":  "четверг"
+                                        },
+                                        {
+                                            "en":  "Saturday",
+                                            "ru":  "суббота"
+                                        },
+                                        {
+                                            "en":  "weekend",
+                                            "ru":  "выходные"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай день недели (вспомни про немую d!) и выбери его",
+                          "ttsText":  "Wednesday",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "Wednesday (среда)"
+                                          },
+                                          {
+                                              "label":  "Tuesday (вторник)"
+                                          },
+                                          {
+                                              "label":  "Thursday (четверг)"
+                                          },
+                                          {
+                                              "label":  "Sunday (воскресенье)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай и отличи Tuesday от Thursday!",
+                          "ttsText":  "Thursday",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "Thursday (четверг)"
+                                          },
+                                          {
+                                              "label":  "Tuesday (вторник)"
+                                          },
+                                          {
+                                              "label":  "Friday (пятница)"
+                                          },
+                                          {
+                                              "label":  "Saturday (суббота)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи дни недели: будни (Weekday) или выходные (Weekend)?",
+                          "buckets":  [
+                                          "💼 Weekday (будни)",
+                                          "🏖️ Weekend (выходные)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "Monday",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Saturday",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "Wednesday",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Sunday",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "Thursday",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Friday",
+                                                  "bucketIndex":  0
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой вариант написан грамматически правильно?",
+                          "options":  [
+                                          {
+                                              "label":  "Today is Friday."
+                                          },
+                                          {
+                                              "label":  "Today is friday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В английском ВСЕ дни недели всегда пишутся с заглавной буквы!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай короткую реплику и выбери, в какой день встреча",
+                          "ttsText":  "See you on Saturday morning!",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "В субботу утром"
+                                          },
+                                          {
+                                              "label":  "В воскресенье утром"
+                                          },
+                                          {
+                                              "label":  "В среду вечером"
+                                          },
+                                          {
+                                              "label":  "Во вторник днём"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Сегодня среда.»",
+                          "questionText":  "Сегодня среда.",
+                          "phraseTokens":  [
+                                               "Today",
+                                               "is",
+                                               "Wednesday."
+                                           ],
+                          "extraTokens":  [
+                                              "are",
+                                              "Tuesday."
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L02",
+        "order":  48,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+
+                          ],
+        "titleEn":  "Time: Hours \u0026 Halves",
+        "titleRu":  "Время: ровные часы и половины",
+        "subtitleRu":  "o\u0027clock, half past, a.m. и p.m. — главная ловушка с половиной часа!",
+        "coreGoalRu":  "Называть ровные часы (o\u0027clock), половины (half past) и различать a.m. / p.m.",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи, как называть ровные часы, половины и время суток",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "⏰ Время • Часы и половины",
+                                             "titleRu":  "o\u0027clock, half past, a.m. / p.m.",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🕖",
+                                                                    "wordEn":  "seven o\u0027clock",
+                                                                    "translationRu":  "ровно 7:00",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˌsevən əˈklɒk/",
+                                                                    "exampleEn":  "It\u0027s seven o\u0027clock.",
+                                                                    "noteRu":  "o\u0027clock ставим ТОЛЬКО для ровных часов (:00)!",
+                                                                    "ttsText":  "It\u0027s seven o\u0027clock."
+                                                                },
+                                                                {
+                                                                    "badge":  "🕝",
+                                                                    "wordEn":  "half past two",
+                                                                    "translationRu":  "2:30 (половина третьего!)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/hɑːf pɑːst tuː/",
+                                                                    "exampleEn":  "It\u0027s half past two.",
+                                                                    "noteRu":  "Буквально: половина ПОСЛЕ двух = 2:30!",
+                                                                    "ttsText":  "It\u0027s half past two."
+                                                                },
+                                                                {
+                                                                    "badge":  "🌅",
+                                                                    "wordEn":  "a.m.",
+                                                                    "translationRu":  "до полудня (00:00–11:59)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˌeɪ ˈem/",
+                                                                    "exampleEn":  "8 a.m. is eight in the morning.",
+                                                                    "ttsText":  "eight a.m."
+                                                                },
+                                                                {
+                                                                    "badge":  "🌆",
+                                                                    "wordEn":  "p.m.",
+                                                                    "translationRu":  "после полудня (12:00–23:59)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˌpiː ˈem/",
+                                                                    "exampleEn":  "8 p.m. is eight in the evening.",
+                                                                    "ttsText":  "eight p.m."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Осторожно! Самая частая ловушка для русскоговорящих",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: half past",
+                                             "titleRu":  "half past two = 2:30, а НЕ 1:30!",
+                                             "tipRu":  "Правило простое: какая цифра после half past, та и стоит первой на часах! half past six -\u003e 6:30.",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "half past two = 1:30 (полвторого)",
+                                                               "rightEn":  "half past two = 2:30 (половина после двух)",
+                                                               "reasonRu":  "По-русски мы смотрим вперёд («полтретьего» = 2:30), а в английском считаем ПОСЛЕ прошедшего часа: half past TWO = 2:30!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини английское время с цифрами на часах",
+                          "pairInstructionRu":  "Нажми на выражение слева, затем на цифры справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "four o\u0027clock",
+                                            "ru":  "4:00"
+                                        },
+                                        {
+                                            "en":  "half past four",
+                                            "ru":  "4:30"
+                                        },
+                                        {
+                                            "en":  "half past nine",
+                                            "ru":  "9:30"
+                                        },
+                                        {
+                                            "en":  "twelve o\u0027clock",
+                                            "ru":  "12:00"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Который час показывает фраза: \"It\u0027s half past seven.\"?",
+                          "options":  [
+                                          {
+                                              "label":  "7:30"
+                                          },
+                                          {
+                                              "label":  "6:30"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "half past seven = половина ПОСЛЕ семи = 7:30!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "На часах 3:30. Как сказать правильно?",
+                          "options":  [
+                                          {
+                                              "label":  "It\u0027s half past three."
+                                          },
+                                          {
+                                              "label":  "It\u0027s half past four."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "На часах 3:30 — значит половина после трёх: half past three!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай время и выбери правильные часы",
+                          "ttsText":  "It\u0027s half past eight.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "8:30"
+                                          },
+                                          {
+                                              "label":  "7:30"
+                                          },
+                                          {
+                                              "label":  "8:00"
+                                          },
+                                          {
+                                              "label":  "9:30"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай время с a.m./p.m. и выбери правильное значение",
+                          "ttsText":  "The class is at ten a.m.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "в 10:00 утра"
+                                          },
+                                          {
+                                              "label":  "в 10:00 вечера"
+                                          },
+                                          {
+                                              "label":  "в 10:30 утра"
+                                          },
+                                          {
+                                              "label":  "в 12:00 дня"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели время на утро (a.m.) и день/вечер (p.m.)!",
+                          "buckets":  [
+                                          "🌅 Утро (a.m.)",
+                                          "🌆 День / вечер (p.m.)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "7:00 morning",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "9:00 evening",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "10:30 morning",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "3:00 afternoon",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "8:00 morning",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "6:30 evening",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Можно ли говорить «It\u0027s half past five o\u0027clock»?",
+                          "options":  [
+                                          {
+                                              "label":  "Нет — только It\u0027s half past five."
+                                          },
+                                          {
+                                              "label":  "Да — o\u0027clock ставится всегда."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Слово o\u0027clock используется ТОЛЬКО для ровных часов (five o\u0027clock)!"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Сейчас половина одиннадцатого (10:30).»",
+                          "questionText":  "Сейчас 10:30.",
+                          "phraseTokens":  [
+                                               "It\u0027s",
+                                               "half",
+                                               "past",
+                                               "ten."
+                                           ],
+                          "extraTokens":  [
+                                              "o\u0027clock.",
+                                              "eleven."
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L03",
+        "order":  49,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+
+                          ],
+        "titleEn":  "Time: Quarters \u0026 Minutes",
+        "titleRu":  "Время: четверти и минуты",
+        "subtitleRu":  "quarter past, quarter to, ten past / twenty to — без путаницы в часах",
+        "coreGoalRu":  "Называть четверти часа и минуты с past (после) и to (до)",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи четверти часа и правило past / to",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🧭 Четверти и минуты",
+                                             "titleRu":  "past = после часа • to = до следующего часа",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🕒",
+                                                                    "wordEn":  "quarter past three",
+                                                                    "translationRu":  "3:15 (четверть после трёх)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈkwɔːtə pɑːst θriː/",
+                                                                    "exampleEn":  "It\u0027s quarter past three.",
+                                                                    "noteRu":  "01–30 минут -\u003e используем PAST!",
+                                                                    "ttsText":  "It\u0027s quarter past three."
+                                                                },
+                                                                {
+                                                                    "badge":  "🕘",
+                                                                    "wordEn":  "quarter to ten",
+                                                                    "translationRu":  "9:45 (без четверти десять)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈkwɔːtə tuː ten/",
+                                                                    "exampleEn":  "It\u0027s quarter to ten.",
+                                                                    "noteRu":  "31–59 минут -\u003e считаем ДО следующего часа (TO)!",
+                                                                    "ttsText":  "It\u0027s quarter to ten."
+                                                                },
+                                                                {
+                                                                    "badge":  "🔟",
+                                                                    "wordEn":  "ten past five",
+                                                                    "translationRu":  "5:10 (10 минут после пяти)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ten pɑːst faɪv/",
+                                                                    "exampleEn":  "It\u0027s ten past five.",
+                                                                    "ttsText":  "It\u0027s ten past five."
+                                                                },
+                                                                {
+                                                                    "badge":  "⏳",
+                                                                    "wordEn":  "twenty to six",
+                                                                    "translationRu":  "5:40 (без двадцати шесть)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈtwenti tuː sɪks/",
+                                                                    "exampleEn":  "It\u0027s twenty to six.",
+                                                                    "ttsText":  "It\u0027s twenty to six."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Ловушка с quarter to!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: quarter to",
+                                             "titleRu":  "quarter to ten = 9:45, а НЕ 10:15!",
+                                             "tipRu":  "Правая половина циферблата (:05..:30) = PAST. Левая половина (:35..:55) = TO.",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "quarter to ten = 10:45 / 10:15",
+                                                               "rightEn":  "quarter to ten = 9:45 (15 минут ДО 10:00)",
+                                                               "reasonRu":  "to означает «ДО». Quarter to ten = 15 минут до десяти, то есть 9:45. А 10:15 — это quarter PAST ten!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини время с цифрами на циферблате",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на точное время справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "quarter past two",
+                                            "ru":  "2:15"
+                                        },
+                                        {
+                                            "en":  "quarter to two",
+                                            "ru":  "1:45"
+                                        },
+                                        {
+                                            "en":  "ten past eight",
+                                            "ru":  "8:10"
+                                        },
+                                        {
+                                            "en":  "five to nine",
+                                            "ru":  "8:55"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "На часах 6:45 (без четверти семь). Как сказать?",
+                          "options":  [
+                                          {
+                                              "label":  "quarter to seven"
+                                          },
+                                          {
+                                              "label":  "quarter past seven"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "6:45 — это 15 минут ДО семи -\u003e quarter to seven!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "На часах 4:20. Какой предлог нужен: past или to?",
+                          "options":  [
+                                          {
+                                              "label":  "twenty past four"
+                                          },
+                                          {
+                                              "label":  "twenty to four"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "20 минут прошло ПОСЛЕ четырёх -\u003e twenty past four!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай время и выбери верный циферблат",
+                          "ttsText":  "It\u0027s quarter to eleven.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "10:45"
+                                          },
+                                          {
+                                              "label":  "11:15"
+                                          },
+                                          {
+                                              "label":  "11:45"
+                                          },
+                                          {
+                                              "label":  "10:15"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай время отправления поезда и выбери цифры",
+                          "ttsText":  "The train is at twenty-five past three.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "3:25"
+                                          },
+                                          {
+                                              "label":  "2:35"
+                                          },
+                                          {
+                                              "label":  "3:35"
+                                          },
+                                          {
+                                              "label":  "4:25"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Куда пойдёт время: в группу PAST (:05–:30) или TO (:35–:55)?",
+                          "buckets":  [
+                                          "➡️ PAST (после часа)",
+                                          "⬅️ TO (до следующего)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "4:15",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "4:45",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "7:10",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "8:50",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "2:20",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "5:40",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь past или to (подсказка в скобках!)",
+                          "questionText":  "It\u0027s quarter ___ six (5:45), and the film is at ten ___ six (6:10).",
+                          "gapAnswers":  [
+                                             "to",
+                                             "past"
+                                         ],
+                          "wordBank":  [
+                                           "to",
+                                           "past",
+                                           "at",
+                                           "on"
+                                       ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Сейчас без четверти девять (8:45).»",
+                          "questionText":  "Сейчас 8:45.",
+                          "phraseTokens":  [
+                                               "It\u0027s",
+                                               "quarter",
+                                               "to",
+                                               "nine."
+                                           ],
+                          "extraTokens":  [
+                                              "past",
+                                              "eight."
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L04",
+        "order":  50,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L01",
+                              "U05-L02"
+                          ],
+        "titleEn":  "Prepositions: at \u0026 on",
+        "titleRu":  "Предлоги времени: at и on",
+        "subtitleRu":  "at 7 o\u0027clock / at night • on Monday / on Mondays — больше никаких «in Monday»!",
+        "coreGoalRu":  "Безошибочно выбирать предлог at (часы, night) и on (дни недели)",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри в коротком диалоге, где стоит at, а где on",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🗓️ Диалог • at и on",
+                                             "titleRu":  "Во сколько и в какой день?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Clara",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Our English class is on Monday at six o\u0027clock.",
+                                                                       "textRu":  "Наш урок английского в понедельник в шесть часов."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Ben",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Great! Is the cafe open at night?",
+                                                                       "textRu":  "Отлично! А кафе открыто ночью?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Clara",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "No, only on Friday and Saturday!",
+                                                                       "textRu":  "Нет, только в пятницу и субботу!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни точную схему LEGO для at и on",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Предлоги времени",
+                                             "titleRu":  "Точка на часах = AT • День в календаре = ON",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "AT (часы + night)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "AT",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "предлог"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "7:30 / 9 o\u0027clock / night",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "точное время"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "at seven o\u0027clock • at half past eight • at night",
+                                                                      "translationRu":  "в семь часов • в 8:30 • ночью",
+                                                                      "noteRu":  "Также в британском английском: at the weekend (на выходных)."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "ON (дни недели)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "ON",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "предлог"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Monday / Friday morning",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "день недели"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "on Monday • on Mondays (по понедельникам) • on Friday evening",
+                                                                      "translationRu":  "в понедельник • по понедельникам • в пятницу вечером",
+                                                                      "noteRu":  "Даже если добавили morning/evening к дню недели — всё равно ON!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Убери русскую кальку «in Monday» и «in 7 o\u0027clock»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка перевода «в»",
+                                             "titleRu":  "Русское «в» ≠ английское in!",
+                                             "tipRu":  "Часы -\u003e AT. Дни -\u003e ON. Точка!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "in Monday / in seven o\u0027clock",
+                                                               "rightEn":  "on Monday / at seven o\u0027clock",
+                                                               "reasonRu":  "В русском мы везде говорим «в» (в понедельник, в 7 часов). В английском часы ВСЕГДА требуют AT, а дни недели ВСЕГДА требуют ON!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи выражения по корзинам: AT или ON?",
+                          "buckets":  [
+                                          "⏰ AT (время / night)",
+                                          "📅 ON (дни недели)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "8 o\u0027clock",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Tuesday",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "night",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Fridays",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "quarter past six",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Sunday morning",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильный предлог: \"The bus is ___ half past seven.\"",
+                          "options":  [
+                                          {
+                                              "label":  "at"
+                                          },
+                                          {
+                                              "label":  "on"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Точное время на часах -\u003e at half past seven!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как сказать «по вторникам» (каждый вторник)?",
+                          "options":  [
+                                          {
+                                              "label":  "on Tuesdays"
+                                          },
+                                          {
+                                              "label":  "in Tuesday"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Для регулярных дней недели ставим on + день с -s: on Tuesdays."
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни пропуски предлогами at и on",
+                          "questionText":  "Our meeting is ___ Wednesday ___ nine o\u0027clock.",
+                          "gapAnswers":  [
+                                             "on",
+                                             "at"
+                                         ],
+                          "wordBank":  [
+                                           "on",
+                                           "at",
+                                           "in",
+                                           "to"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди неверный предлог перед днём недели!",
+                          "sentenceTokens":  [
+                                                 "The",
+                                                 "shop",
+                                                 "is",
+                                                 "closed",
+                                                 "in",
+                                                 "Sunday."
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "on",
+                                             "at",
+                                             "to"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "The shop is closed on Sunday."
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку с предлогом перед словом night!",
+                          "sentenceTokens":  [
+                                                 "It",
+                                                 "is",
+                                                 "very",
+                                                 "quiet",
+                                                 "on",
+                                                 "night."
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "at",
+                                             "to",
+                                             "for"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "It is very quiet at night."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Урок в четверг в 10 часов.»",
+                          "questionText":  "Урок в четверг в 10 часов.",
+                          "phraseTokens":  [
+                                               "The",
+                                               "class",
+                                               "is",
+                                               "on",
+                                               "Thursday",
+                                               "at",
+                                               "ten",
+                                               "o\u0027clock."
+                                           ],
+                          "extraTokens":  [
+                                              "in",
+                                              "are"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L05",
+        "order":  51,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+
+                          ],
+        "titleEn":  "Core Action Verbs",
+        "titleRu":  "12 главных глаголов действия",
+        "subtitleRu":  "work, live, study, eat, drink, go, read, watch, play, sleep, meet, start",
+        "coreGoalRu":  "Выучить 12 базовых глаголов действия и различать live /lɪv/ и leave /liːv/",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 6 глаголов: работа, дом, еда и дорога",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🏃 Глаголы • 1 из 2",
+                                             "titleRu":  "Работа, учёба, еда и движение",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "💼",
+                                                                    "wordEn":  "work / study",
+                                                                    "translationRu":  "работать / учиться",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/wɜːk/ • /ˈstʌdi/",
+                                                                    "exampleEn":  "I work in a bank. We study English.",
+                                                                    "ttsText":  "work. study."
+                                                                },
+                                                                {
+                                                                    "badge":  "🏠",
+                                                                    "wordEn":  "live",
+                                                                    "translationRu":  "жить (проживать)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/lɪv/",
+                                                                    "exampleEn":  "They live in Madrid.",
+                                                                    "noteRu":  "Короткий /ɪ/! Не путай с leave /liːv/ (уезжать).",
+                                                                    "ttsText":  "live"
+                                                                },
+                                                                {
+                                                                    "badge":  "🍎",
+                                                                    "wordEn":  "eat / drink",
+                                                                    "translationRu":  "есть / пить",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/iːt/ • /drɪŋk/",
+                                                                    "exampleEn":  "I eat salad and drink tea.",
+                                                                    "ttsText":  "eat. drink."
+                                                                },
+                                                                {
+                                                                    "badge":  "🚶",
+                                                                    "wordEn":  "go",
+                                                                    "translationRu":  "идти / ехать",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɡəʊ/",
+                                                                    "exampleEn":  "We go to the park.",
+                                                                    "ttsText":  "go"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи вторую шестёрку глаголов: отдых, сон и встречи",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🎬 Глаголы • 2 из 2",
+                                             "titleRu":  "Чтение, отдых, встречи и начало",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📖",
+                                                                    "wordEn":  "read / watch",
+                                                                    "translationRu":  "читать / смотреть (экран)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/riːd/ • /wɒtʃ/",
+                                                                    "exampleEn":  "I read books and watch films.",
+                                                                    "ttsText":  "read. watch."
+                                                                },
+                                                                {
+                                                                    "badge":  "⚽",
+                                                                    "wordEn":  "play / sleep",
+                                                                    "translationRu":  "играть / спать",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/pleɪ/ • /sliːp/",
+                                                                    "exampleEn":  "They play tennis. I sleep well.",
+                                                                    "ttsText":  "play. sleep."
+                                                                },
+                                                                {
+                                                                    "badge":  "🤝",
+                                                                    "wordEn":  "meet",
+                                                                    "translationRu":  "встречать(ся)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/miːt/",
+                                                                    "exampleEn":  "We meet friends on Saturday.",
+                                                                    "ttsText":  "meet"
+                                                                },
+                                                                {
+                                                                    "badge":  "🚦",
+                                                                    "wordEn":  "start",
+                                                                    "translationRu":  "начинать(ся)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/stɑːt/",
+                                                                    "exampleEn":  "Classes start at nine.",
+                                                                    "ttsText":  "start"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини глаголы с переводом",
+                          "pairInstructionRu":  "Нажми на глагол слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "work",
+                                            "ru":  "работать"
+                                        },
+                                        {
+                                            "en":  "live",
+                                            "ru":  "жить"
+                                        },
+                                        {
+                                            "en":  "study",
+                                            "ru":  "учиться"
+                                        },
+                                        {
+                                            "en":  "start",
+                                            "ru":  "начинать"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вторую четвёрку глаголов",
+                          "pairInstructionRu":  "Нажми на глагол слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "read",
+                                            "ru":  "читать"
+                                        },
+                                        {
+                                            "en":  "watch",
+                                            "ru":  "смотреть"
+                                        },
+                                        {
+                                            "en":  "sleep",
+                                            "ru":  "спать"
+                                        },
+                                        {
+                                            "en":  "meet",
+                                            "ru":  "встречать"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай глагол и выбери его значение",
+                          "ttsText":  "study",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "учиться (study)"
+                                          },
+                                          {
+                                              "label":  "начинать (start)"
+                                          },
+                                          {
+                                              "label":  "спать (sleep)"
+                                          },
+                                          {
+                                              "label":  "работать (work)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу и определи глагол действия",
+                          "ttsText":  "We live in a small house.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "живём (live)"
+                                          },
+                                          {
+                                              "label":  "работаем (work)"
+                                          },
+                                          {
+                                              "label":  "читаем (read)"
+                                          },
+                                          {
+                                              "label":  "спим (sleep)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели глаголы: еда/отдых или работа/учёба?",
+                          "buckets":  [
+                                          "☕ Еда и отдых",
+                                          "💼 Работа и учёба"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "eat",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "work",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "sleep",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "study",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "watch",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "start",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой глагол подходит к слову TV / films (смотреть телевизор/фильмы)?",
+                          "options":  [
+                                          {
+                                              "label":  "watch"
+                                          },
+                                          {
+                                              "label":  "read"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Книги мы читаем (read), а фильмы и ТВ смотрим (watch)!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Подставь два глагола по смыслу",
+                          "questionText":  "I ___ coffee in the morning and ___ books in the evening.",
+                          "gapAnswers":  [
+                                             "drink",
+                                             "read"
+                                         ],
+                          "wordBank":  [
+                                           "drink",
+                                           "read",
+                                           "sleep",
+                                           "start"
+                                       ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Мы встречаемся с друзьями в субботу.»",
+                          "questionText":  "Мы встречаемся с друзьями в субботу.",
+                          "phraseTokens":  [
+                                               "We",
+                                               "meet",
+                                               "friends",
+                                               "on",
+                                               "Saturday."
+                                           ],
+                          "extraTokens":  [
+                                              "are",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L06",
+        "order":  52,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L05"
+                          ],
+        "titleEn":  "Daily Routine Phrases",
+        "titleRu":  "Распорядок дня (устойчивые фразы)",
+        "subtitleRu":  "wake up, get up, have breakfast/lunch/dinner, go to work, go home, go to bed",
+        "coreGoalRu":  "10 устойчивых фраз распорядка дня и ловушки go home / have breakfast / go to bed без лишних слов",
+        "wordsCount":  10,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи утренние и дневные фразы распорядка дня",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "☀️ Распорядок • 1 из 2",
+                                             "titleRu":  "Утро и приёмы пищи",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "⏰",
+                                                                    "wordEn":  "wake up / get up",
+                                                                    "translationRu":  "проснуться / встать с кровати",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/weɪk ʌp/ • /ɡet ʌp/",
+                                                                    "exampleEn":  "I wake up at 7 and get up at 7:15.",
+                                                                    "ttsText":  "wake up. get up."
+                                                                },
+                                                                {
+                                                                    "badge":  "🥐",
+                                                                    "wordEn":  "have breakfast",
+                                                                    "translationRu":  "завтракать",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/hæv ˈbrekfəst/",
+                                                                    "exampleEn":  "We have breakfast at eight.",
+                                                                    "noteRu":  "БЕЗ артикля a/the перед breakfast, lunch, dinner!",
+                                                                    "ttsText":  "have breakfast"
+                                                                },
+                                                                {
+                                                                    "badge":  "🥗",
+                                                                    "wordEn":  "have lunch / have dinner",
+                                                                    "translationRu":  "обедать / ужинать",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/hæv lʌntʃ/ • /hæv ˈdɪnə/",
+                                                                    "exampleEn":  "I have lunch at one and dinner at seven.",
+                                                                    "ttsText":  "have lunch. have dinner."
+                                                                },
+                                                                {
+                                                                    "badge":  "🏢",
+                                                                    "wordEn":  "go to work",
+                                                                    "translationRu":  "идти/ехать на работу",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɡəʊ tuː wɜːk/",
+                                                                    "exampleEn":  "They go to work at eight-thirty.",
+                                                                    "ttsText":  "go to work"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи вечерние фразы и запомни особую фразу go home!",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🌙 Распорядок • 2 из 2",
+                                             "titleRu":  "Конец рабочего дня и вечер",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🏁",
+                                                                    "wordEn":  "finish work",
+                                                                    "translationRu":  "заканчивать работу",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈfɪnɪʃ wɜːk/",
+                                                                    "exampleEn":  "We finish work at five.",
+                                                                    "ttsText":  "finish work"
+                                                                },
+                                                                {
+                                                                    "badge":  "🏡",
+                                                                    "wordEn":  "go home",
+                                                                    "translationRu":  "идти/ехать домой",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɡəʊ həʊm/",
+                                                                    "exampleEn":  "I go home at half past five.",
+                                                                    "noteRu":  "ЛОBУШКА: БЕЗ предлога to! Не «go to home», а «go home»!",
+                                                                    "ttsText":  "go home"
+                                                                },
+                                                                {
+                                                                    "badge":  "📺",
+                                                                    "wordEn":  "watch TV",
+                                                                    "translationRu":  "смотреть телевизор",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/wɒtʃ ˌtiː ˈviː/",
+                                                                    "exampleEn":  "We watch TV in the evening.",
+                                                                    "ttsText":  "watch TV"
+                                                                },
+                                                                {
+                                                                    "badge":  "🛏️",
+                                                                    "wordEn":  "go to bed",
+                                                                    "translationRu":  "ложиться спать",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɡəʊ tuː bed/",
+                                                                    "exampleEn":  "I go to bed at eleven.",
+                                                                    "noteRu":  "БЕЗ артикля the: просто go to bed!",
+                                                                    "ttsText":  "go to bed"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини утренние фразы с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "wake up",
+                                            "ru":  "проснуться"
+                                        },
+                                        {
+                                            "en":  "get up",
+                                            "ru":  "встать с кровати"
+                                        },
+                                        {
+                                            "en":  "have breakfast",
+                                            "ru":  "завтракать"
+                                        },
+                                        {
+                                            "en":  "go to work",
+                                            "ru":  "идти на работу"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вечерние фразы с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "finish work",
+                                            "ru":  "заканчивать работу"
+                                        },
+                                        {
+                                            "en":  "go home",
+                                            "ru":  "идти домой"
+                                        },
+                                        {
+                                            "en":  "have dinner",
+                                            "ru":  "ужинать"
+                                        },
+                                        {
+                                            "en":  "go to bed",
+                                            "ru":  "ложиться спать"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «идти домой»?",
+                          "options":  [
+                                          {
+                                              "label":  "go home"
+                                          },
+                                          {
+                                              "label":  "go to home"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Со словом home предлог to НЕ ставится: go home!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верную фразу для «завтракать»:",
+                          "options":  [
+                                          {
+                                              "label":  "have breakfast"
+                                          },
+                                          {
+                                              "label":  "have a breakfast"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Слова breakfast, lunch, dinner в обычном распорядке дня идут БЕЗ артикля!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу о распорядке и выбери, что происходит в 13:00",
+                          "ttsText":  "We have lunch at one o\u0027clock.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "обедаем в 1:00"
+                                          },
+                                          {
+                                              "label":  "завтракаем в 1:00"
+                                          },
+                                          {
+                                              "label":  "ужинаем в 1:00"
+                                          },
+                                          {
+                                              "label":  "идём домой в 1:00"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Распредели дела: утро или вечер?",
+                          "buckets":  [
+                                          "🌅 Утро (Morning)",
+                                          "🌙 Вечер (Evening)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "wake up",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "go to bed",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "have breakfast",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "have dinner",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "go to work",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "watch TV",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Убери лишнее слово во фразе про дорогу домой!",
+                          "sentenceTokens":  [
+                                                 "I",
+                                                 "finish",
+                                                 "work",
+                                                 "and",
+                                                 "go",
+                                                 "to",
+                                                 "home."
+                                             ],
+                          "errorTokenIndex":  5,
+                          "fixOptions":  [
+                                             "straight",
+                                             "back",
+                                             "early"
+                                         ],
+                          "correctFixIndex":  1,
+                          "correctedSentence":  "I finish work and go back home."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я ложусь спать в 10:30.»",
+                          "questionText":  "Я ложусь спать в 10:30.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "go",
+                                               "to",
+                                               "bed",
+                                               "at",
+                                               "half",
+                                               "past",
+                                               "ten."
+                                           ],
+                          "extraTokens":  [
+                                              "the",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L07",
+        "order":  53,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L05",
+                              "U05-L06"
+                          ],
+        "titleEn":  "Present Simple: Positive",
+        "titleRu":  "Present Simple (I/you/we/they): утверждение",
+        "subtitleRu":  "Привычки и факты: I work, we live, they study — без лишнего am/are!",
+        "coreGoalRu":  "Строить утверждения в Present Simple (I/you/we/they + V1) и не вставлять am/are перед действием",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Прочитай диалог — заметь, что перед глаголом действия НЕТ am/are!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "⚡ Present Simple • Утверждение",
+                                             "titleRu":  "Обычный день и привычки",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "I live in Rome and I work in a school.",
+                                                                       "textRu":  "Я живу в Риме и работаю в школе."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Nice! We start work at nine and have lunch at one.",
+                                                                       "textRu":  "Здорово! Мы начинаем работу в 9 и обедаем в час."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "They play tennis on Sundays.",
+                                                                       "textRu":  "Они играют в теннис по воскресеньям."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Собери формулу Present Simple из двух кирпичиков LEGO",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Формула: Подлежащее + V1",
+                                             "titleRu":  "Для I / you / we / they глагол не меняется!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "I / You",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I / You",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "work / live / eat",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "базовый глагол (V1)"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "in London.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "где / когда"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I work in an office. You speak English.",
+                                                                      "translationRu":  "Я работаю в офисе. Ты говоришь по-английски.",
+                                                                      "noteRu":  "Никаких окончаний! Берём чистую форму глагола из словаря."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "We / They",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "We / They",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "get up / study",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "базовый глагол (V1)"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "at seven.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "когда"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "We get up at seven. They study Spanish.",
+                                                                      "translationRu":  "Мы встаём в семь. Они учат испанский.",
+                                                                      "noteRu":  "Для привычек, расписания и фактов о себе."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Главная ошибка после темы to be: НЕ ставь am/are перед глаголом!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: am/are + глагол",
+                                             "titleRu":  "I work — БЕЗ «am»!",
+                                             "tipRu":  "Профессия/прилагательное -\u003e am/are. Действие -\u003e сразу глагол!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I am work in a bank. / We are live here.",
+                                                               "rightEn":  "I work in a bank. / We live here.",
+                                                               "reasonRu":  "am / are нужны, когда НЕТ глагола действия (I am a teacher. We are happy.). Если есть действие (work, live, eat) — am/are НЕ нужны!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильное предложение о работе:",
+                          "options":  [
+                                          {
+                                              "label":  "I work in a hospital."
+                                          },
+                                          {
+                                              "label":  "I am work in a hospital."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "work — глагол действия, поэтому am здесь лишнее!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Сравни две фразы! Какая правильная для «Мы живём в Испании»?",
+                          "options":  [
+                                          {
+                                              "label":  "We live in Spain."
+                                          },
+                                          {
+                                              "label":  "We are live in Spain."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "We + чистый глагол live -\u003e We live in Spain."
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Где нужен глагол be (am/are), а где действие (без am/are)?",
+                          "buckets":  [
+                                          "🧩 Нужен am / are",
+                                          "🏃 Только глагол действия"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ a doctor.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I ___ in Rome.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "We ___ happy.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We ___ coffee.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "They ___ from Poland.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "They ___ tennis.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни пропуски правильными глаголами",
+                          "questionText":  "I ___ up at seven, and we ___ breakfast at half past seven.",
+                          "gapAnswers":  [
+                                             "get",
+                                             "have"
+                                         ],
+                          "wordBank":  [
+                                           "get",
+                                           "have",
+                                           "am",
+                                           "are"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди лишнее слово из темы to be!",
+                          "sentenceTokens":  [
+                                                 "They",
+                                                 "are",
+                                                 "study",
+                                                 "English",
+                                                 "on",
+                                                 "Mondays."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "always",
+                                             "is",
+                                             "am"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "They always study English on Mondays."
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Совмести Present Simple и предлоги времени at/on!",
+                          "questionText":  "We ___ work ___ Friday ___ five o\u0027clock.",
+                          "gapAnswers":  [
+                                             "finish",
+                                             "on",
+                                             "at"
+                                         ],
+                          "wordBank":  [
+                                           "finish",
+                                           "on",
+                                           "at",
+                                           "are"
+                                       ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я пью чай и читаю книги вечером.»",
+                          "questionText":  "Я пью чай и читаю книги вечером.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "drink",
+                                               "tea",
+                                               "and",
+                                               "read",
+                                               "books",
+                                               "in",
+                                               "the",
+                                               "evening."
+                                           ],
+                          "extraTokens":  [
+                                              "am",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L08",
+        "order":  54,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L07"
+                          ],
+        "titleEn":  "Present Simple: Negative",
+        "titleRu":  "Present Simple (I/you/we/they): отрицание (don\u0027t)",
+        "subtitleRu":  "don\u0027t + V1: I don\u0027t drink coffee, we don\u0027t work on Sunday",
+        "coreGoalRu":  "Строить отрицания с don\u0027t + V1 и избегать ошибок «I no work» / «I am not work»",
+        "wordsCount":  3,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как в живой речи работает помощник don\u0027t",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🚫 Present Simple • don\u0027t",
+                                             "titleRu":  "Чего мы НЕ делаем",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "I don\u0027t drink coffee. I drink green tea.",
+                                                                       "textRu":  "Я не пью кофе. Я пью зелёный чай."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "We don\u0027t work on Saturdays or Sundays.",
+                                                                       "textRu":  "Мы не работаем по субботам и воскресеньям."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "And I don\u0027t watch TV at night!",
+                                                                       "textRu":  "А я не смотрю телевизор ночью!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Разбери формулу отрицания: don\u0027t = do not",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Формула отрицания (don\u0027t)",
+                                             "titleRu":  "Подлежащее + don\u0027t + чистый глагол (V1)",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "I / You don\u0027t",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I / You",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "don\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "помощник НЕ"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "like / eat",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "глагол (V1)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I don\u0027t eat meat. You don\u0027t live here.",
+                                                                      "translationRu":  "Я не ем мясо. Ты здесь не живёшь.",
+                                                                      "noteRu":  "В речи почти всегда говорим коротко: don\u0027t (/dəʊnt/)."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "We / They don\u0027t",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "We / They",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "don\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "помощник НЕ"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "work / play",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "глагол (V1)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "We don\u0027t start at eight. They don\u0027t have a car.",
+                                                                      "translationRu":  "Мы не начинаем в восемь. У них нет машины.",
+                                                                      "noteRu":  "Полная форма — do not (для официального письма)."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни: НЕ «I no work» и НЕ «I am not work»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка отрицания",
+                                             "titleRu":  "Перед глаголом действия ставим don\u0027t!",
+                                             "tipRu":  "Нет действия (I\u0027m not sad) -\u003e am not / aren\u0027t. Есть действие (I don\u0027t sleep) -\u003e don\u0027t!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I no drink coffee. / I\u0027m not work here.",
+                                                               "rightEn":  "I don\u0027t drink coffee. / I don\u0027t work here.",
+                                                               "reasonRu":  "Слова «no» и «am not» не умеют отрицать глаголы действия! Для этого всегда приходит помощник don\u0027t."
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотное отрицание: «Я не работаю в воскресенье.»",
+                          "options":  [
+                                          {
+                                              "label":  "I don\u0027t work on Sunday."
+                                          },
+                                          {
+                                              "label":  "I am not work on Sunday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "work — глагол действия, поэтому отрицание через don\u0027t!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Они не смотрят телевизор»?",
+                          "options":  [
+                                          {
+                                              "label":  "They don\u0027t watch TV."
+                                          },
+                                          {
+                                              "label":  "They no watch TV."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Никогда не говори «no + глагол» — всегда ставь don\u0027t!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Куда ставим am not / aren\u0027t, а куда don\u0027t?",
+                          "buckets":  [
+                                          "🧩 am not / aren\u0027t (нет действия)",
+                                          "🏃 don\u0027t (глагол действия)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ a student.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I ___ drink tea.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "We ___ tired.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We ___ go to bed early.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "They ___ from France.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "They ___ play football.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь don\u0027t или aren\u0027t (смотри, есть ли глагол действия!)",
+                          "questionText":  "We ___ Italian, and we ___ live in Italy.",
+                          "gapAnswers":  [
+                                             "aren\u0027t",
+                                             "don\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "aren\u0027t",
+                                           "don\u0027t",
+                                           "not",
+                                           "no"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь неверное отрицание!",
+                          "sentenceTokens":  [
+                                                 "I",
+                                                 "no",
+                                                 "have",
+                                                 "breakfast",
+                                                 "at",
+                                                 "six."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "don\u0027t",
+                                             "am not",
+                                             "isn\u0027t"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "I don\u0027t have breakfast at six."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Сделай предложение отрицательным!",
+                          "sourceSentence":  "We study German on Tuesdays.",
+                          "transformGoalRu":  "Сделай отрицание (don\u0027t)",
+                          "phraseTokens":  [
+                                               "We",
+                                               "don\u0027t",
+                                               "study",
+                                               "German",
+                                               "on",
+                                               "Tuesdays."
+                                           ],
+                          "extraTokens":  [
+                                              "aren\u0027t",
+                                              "no"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Они не встают рано на выходных.»",
+                          "questionText":  "Они не встают рано на выходных.",
+                          "phraseTokens":  [
+                                               "They",
+                                               "don\u0027t",
+                                               "get",
+                                               "up",
+                                               "early",
+                                               "at",
+                                               "the",
+                                               "weekend."
+                                           ],
+                          "extraTokens":  [
+                                              "aren\u0027t",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L09",
+        "order":  55,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L08"
+                          ],
+        "titleEn":  "Present Simple: Questions",
+        "titleRu":  "Present Simple (I/you/we/they): вопросы (Do...?)",
+        "subtitleRu":  "Do you/they + V1? и краткие ответы Yes, I do. / No, I don\u0027t.",
+        "coreGoalRu":  "Задавать общие вопросы с Do...? и отвечать кратко Yes, I do / No, I don\u0027t",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как в вопросах вперёд выходит помощник Do",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "❓ Present Simple • Do...?",
+                                             "titleRu":  "Вопросы о жизни и привычках",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Sofia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Do you live near here?",
+                                                                       "textRu":  "Ты живёшь рядом с этим местом?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Alex",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, I do. I live on Green Street.",
+                                                                       "textRu":  "Да. Я живу на Грин-стрит."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Sofia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Do you work on Saturdays?",
+                                                                       "textRu":  "Ты работаешь по субботам?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Alex",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "No, I don\u0027t!",
+                                                                       "textRu":  "Нет!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи схему вопроса и краткого ответа",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Вопрос: Do + кто + V1?",
+                                             "titleRu":  "С чего начинается вопрос — тем и отвечаем!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Вопрос (Do...?)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Do",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "помощник"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "you / we / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "work / live?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "глагол (V1)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Do you drink coffee? Do they study English?",
+                                                                      "translationRu":  "Ты пьёшь кофе? Они учат английский?",
+                                                                      "noteRu":  "Без Do в начале вопрос звучит неправильно!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Краткий ответ",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Yes / No,",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "ответ"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "I / we / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "местоимение"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "do. / don\u0027t.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "помощник"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Yes, I do. / No, I don\u0027t. • Yes, they do. / No, they don\u0027t.",
+                                                                      "translationRu":  "Да. / Нет.",
+                                                                      "noteRu":  "Не повторяй основной глагол (НЕ «Yes, I work» — говори «Yes, I do»!)."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Отличай «Are you...?» от «Do you...?»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: Are you vs Do you",
+                                             "titleRu":  "Are you a student? vs Do you study?",
+                                             "tipRu":  "Есть действие -\u003e Do you...? • Нет действия (кто/какой/где) -\u003e Are you...?",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "You work here? / Are you work here? / Yes, I work.",
+                                                               "rightEn":  "Do you work here? — Yes, I do.",
+                                                               "reasonRu":  "Если в вопросе есть глагол действия (work, live, eat, play) — в начало ставим DO! А в кратком ответе звучит do / don\u0027t."
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно спросить «Ты любишь чай?» (глагол like)",
+                          "options":  [
+                                          {
+                                              "label":  "Do you like tea?"
+                                          },
+                                          {
+                                              "label":  "Are you like tea?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "like — глагол действия/чувства, поэтому вопрос начинается с Do!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотный краткий ответ на вопрос: \"Do they live in Madrid?\"",
+                          "options":  [
+                                          {
+                                              "label":  "Yes, they do."
+                                          },
+                                          {
+                                              "label":  "Yes, they live."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Вопрос начался с Do — краткий ответ заканчивается на do: Yes, they do!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели вопросы: начинаются с DO или с ARE?",
+                          "buckets":  [
+                                          "🏃 Do ...? (есть действие)",
+                                          "🧩 Are ...? (кто / какой / откуда)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ you work in a bank?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ you from Spain?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ they play tennis?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ they teachers?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ you have breakfast at 8?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ you happy today?",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни вопрос и краткий ответ",
+                          "questionText":  "___ you get up early on Mondays? — No, I ___.",
+                          "gapAnswers":  [
+                                             "Do",
+                                             "don\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "Do",
+                                           "don\u0027t",
+                                           "Are",
+                                           "aren\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в начале вопроса!",
+                          "sentenceTokens":  [
+                                                 "Are",
+                                                 "you",
+                                                 "watch",
+                                                 "TV",
+                                                 "at",
+                                                 "night?"
+                                             ],
+                          "errorTokenIndex":  0,
+                          "fixOptions":  [
+                                             "Do",
+                                             "Is",
+                                             "Have"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Do you watch TV at night?"
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Преврати утверждение в вопрос!",
+                          "sourceSentence":  "They finish work at six.",
+                          "transformGoalRu":  "Сделай вопрос (Do...?)",
+                          "phraseTokens":  [
+                                               "Do",
+                                               "they",
+                                               "finish",
+                                               "work",
+                                               "at",
+                                               "six?"
+                                           ],
+                          "extraTokens":  [
+                                              "Are",
+                                              "Does"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери вопрос: «Вы обедаете в час?»",
+                          "questionText":  "Вы обедаете в час?",
+                          "phraseTokens":  [
+                                               "Do",
+                                               "you",
+                                               "have",
+                                               "lunch",
+                                               "at",
+                                               "one",
+                                               "o\u0027clock?"
+                                           ],
+                          "extraTokens":  [
+                                              "Are",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L10",
+        "order":  56,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "function",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L03",
+                              "U05-L09"
+                          ],
+        "titleEn":  "Telling Time \u0026 Typical Day",
+        "titleRu":  "Который час и мой обычный день",
+        "subtitleRu":  "Excuse me, what time is it? • порядок слов в вопросе и беседа о распорядке",
+        "coreGoalRu":  "Вежливо спрашивать и называть время, обсуждать свой день в живом диалоге",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как вежливо спросить время и обсудить обычный день",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🗣️ Диалог • Время и день",
+                                             "titleRu":  "Утром на остановке",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Kate",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Excuse me, what time is it?",
+                                                                       "textRu":  "Извините, который сейчас час?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Liam",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "It\u0027s quarter past eight.",
+                                                                       "textRu":  "Сейчас четверть девятого (8:15)."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Kate",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Thanks! Do you start work at nine?",
+                                                                       "textRu":  "Спасибо! Вы начинаете работу в 9?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Liam",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, I do. And I finish at five.",
+                                                                       "textRu":  "Да. А заканчиваю в пять."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Обрати внимание на порядок слов в вопросе «What time is it?»",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка порядка слов",
+                                             "titleRu":  "What time IS IT? (НЕ «what time it is?»)",
+                                             "tipRu":  "Вопрос: ...is it? • Ответ: It\u0027s ...!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "Excuse me, what time it is?",
+                                                               "rightEn":  "Excuse me, what time is it?",
+                                                               "reasonRu":  "В вопросе глагол is стоит ПЕРЕД it! А в ответе возвращается обратно: It is (It\u0027s) half past eight."
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно спросить «Который час?»",
+                          "options":  [
+                                          {
+                                              "label":  "What time is it?"
+                                          },
+                                          {
+                                              "label":  "What time it is?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В вопросе глагол is всегда перед it -\u003e What time is it?"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай ответ прохожего и выбери точное время",
+                          "ttsText":  "It\u0027s quarter to nine. Hurry up!",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "8:45"
+                                          },
+                                          {
+                                              "label":  "9:15"
+                                          },
+                                          {
+                                              "label":  "9:45"
+                                          },
+                                          {
+                                              "label":  "8:15"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Подскажи прохожему время: 7:30",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Anna",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "Excuse me, what time is it?"
+                                            },
+                                            {
+                                                "speakerName":  "Tom",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Сейчас 7:30.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "It\u0027s half past seven.",
+                                               "It\u0027s half past eight.",
+                                               "Is half past seven."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Ответь на вопрос о субботнем утре",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Do you get up early on Saturdays?"
+                                            },
+                                            {
+                                                "speakerName":  "Clara",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Нет. Я встаю в 10 часов.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "No, I don\u0027t. I get up at ten o\u0027clock.",
+                                               "No, I am not. I am get up in ten.",
+                                               "No, I no get up on ten o\u0027clock."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай рассказ о рабочем дне и выбери верное расписание",
+                          "ttsText":  "I wake up at seven, go to work at eight-thirty, and go home at six.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "подъём 7:00 • работа 8:30 • домой 6:00"
+                                          },
+                                          {
+                                              "label":  "подъём 7:30 • работа 8:00 • домой 6:00"
+                                          },
+                                          {
+                                              "label":  "подъём 7:00 • работа 9:30 • домой 5:00"
+                                          },
+                                          {
+                                              "label":  "подъём 6:00 • работа 8:30 • домой 7:00"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вопросы и естественные ответы",
+                          "pairInstructionRu":  "Нажми на вопрос слева, затем на подходящий ответ справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "What time is it?",
+                                            "ru":  "It\u0027s ten past four."
+                                        },
+                                        {
+                                            "en":  "Do you work on Sundays?",
+                                            "ru":  "No, I don\u0027t."
+                                        },
+                                        {
+                                            "en":  "Are you tired?",
+                                            "ru":  "Yes, I am!"
+                                        },
+                                        {
+                                            "en":  "See you on Monday!",
+                                            "ru":  "Have a nice weekend!"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в вежливом вопросе о времени!",
+                          "sentenceTokens":  [
+                                                 "Excuse",
+                                                 "me,",
+                                                 "what",
+                                                 "time",
+                                                 "it",
+                                                 "is?"
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "is",
+                                             "do",
+                                             "are"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Excuse me, what time is it?"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я заканчиваю работу в пять и иду домой.»",
+                          "questionText":  "Я заканчиваю работу в пять и иду домой.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "finish",
+                                               "work",
+                                               "at",
+                                               "five",
+                                               "and",
+                                               "go",
+                                               "home."
+                                           ],
+                          "extraTokens":  [
+                                              "to",
+                                              "am"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U05-L11",
+        "order":  57,
+        "unitId":  "unit_05",
+        "unitNumber":  5,
+        "kind":  "review",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L10"
+                          ],
+        "titleEn":  "Checkpoint Unit 5",
+        "titleRu":  "Финальный чек-поинт Unit 5 (20 заданий)",
+        "subtitleRu":  "Время, дни недели, at/on, Present Simple (I/you/we/they) + спираль из Units 1–4",
+        "coreGoalRu":  "Проверить все навыки Unit 5 на 20 заданиях и чётко отличать Are you...? от Do you...?",
+        "wordsCount":  20,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Повтори главную шпаргалку Unit 5 перед 20 заданиями!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🏆 Шпаргалка Unit 5",
+                                             "titleRu":  "Время, предлоги и Present Simple",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Время + at/on",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "AT 7:30 / night",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "часы"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "ON Monday(s)",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "дни"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "half past / quarter to",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "циферблат"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "half past two = 2:30 • quarter to ten = 9:45 • on Fridays at 6 o\u0027clock",
+                                                                      "translationRu":  "Никаких «in Monday» и «go to home»!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Present Simple",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I/you/we/they + V1",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "+"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "don\u0027t + V1",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "–"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Do ... + V1?",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "?"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I work -\u003e I don\u0027t work -\u003e Do you work? — Yes, I do.",
+                                                                      "translationRu":  "Действие -\u003e Do/don\u0027t. Кто/какой -\u003e Are/aren\u0027t!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 1/20 • Соедини дни недели с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Tuesday",
+                                            "ru":  "вторник"
+                                        },
+                                        {
+                                            "en":  "Wednesday",
+                                            "ru":  "среда"
+                                        },
+                                        {
+                                            "en":  "Thursday",
+                                            "ru":  "четверг"
+                                        },
+                                        {
+                                            "en":  "Saturday",
+                                            "ru":  "суббота"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 2/20 • Какое время означает \"half past six\"?",
+                          "options":  [
+                                          {
+                                              "label":  "6:30"
+                                          },
+                                          {
+                                              "label":  "5:30"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "half past six = половина после шести = 6:30!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 3/20 • Какое время означает \"quarter to twelve\"?",
+                          "options":  [
+                                          {
+                                              "label":  "11:45"
+                                          },
+                                          {
+                                              "label":  "12:15"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "quarter to twelve = 15 минут ДО двенадцати = 11:45!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 4/20 • Послушай время и выбери циферблат",
+                          "ttsText":  "It\u0027s twenty past four.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "4:20"
+                                          },
+                                          {
+                                              "label":  "3:40"
+                                          },
+                                          {
+                                              "label":  "4:40"
+                                          },
+                                          {
+                                              "label":  "5:20"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 5/20 • Вставь предлоги at и on",
+                          "questionText":  "We meet ___ Thursday ___ half past seven, not ___ night.",
+                          "gapAnswers":  [
+                                             "on",
+                                             "at",
+                                             "at"
+                                         ],
+                          "wordBank":  [
+                                           "on",
+                                           "at",
+                                           "at",
+                                           "in"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 6/20 • Исправь неверный предлог перед днём недели!",
+                          "sentenceTokens":  [
+                                                 "They",
+                                                 "play",
+                                                 "football",
+                                                 "in",
+                                                 "Sundays."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "on",
+                                             "at",
+                                             "to"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "They play football on Sundays."
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 7/20 • Соедини фразы распорядка дня",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "wake up",
+                                            "ru":  "проснуться"
+                                        },
+                                        {
+                                            "en":  "have lunch",
+                                            "ru":  "обедать"
+                                        },
+                                        {
+                                            "en":  "go home",
+                                            "ru":  "идти домой"
+                                        },
+                                        {
+                                            "en":  "go to bed",
+                                            "ru":  "ложиться спать"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 8/20 • Выбери правильную фразу без лишних слов:",
+                          "options":  [
+                                          {
+                                              "label":  "I have breakfast and go home."
+                                          },
+                                          {
+                                              "label":  "I have a breakfast and go to home."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "have breakfast (без артикля) и go home (без предлога to)!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 9/20 • Выбери верное утверждение в Present Simple:",
+                          "options":  [
+                                          {
+                                              "label":  "We live in a big city."
+                                          },
+                                          {
+                                              "label":  "We are live in a big city."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед глаголом действия live НЕ ставим are!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 10/20 • Спираль (Unit 2/5): выбери верную фразу о профессии!",
+                          "options":  [
+                                          {
+                                              "label":  "We are engineers."
+                                          },
+                                          {
+                                              "label":  "We do engineers."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Глагола действия нет — перед профессией нужен глагол be (are)!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 11/20 • Контраст don\u0027t vs aren\u0027t!",
+                          "questionText":  "I ___ drink coffee, and we ___ tired today.",
+                          "gapAnswers":  [
+                                             "don\u0027t",
+                                             "aren\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "don\u0027t",
+                                           "aren\u0027t",
+                                           "not",
+                                           "no"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 12/20 • Исправь ошибку в отрицании!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "no",
+                                                 "work",
+                                                 "at",
+                                                 "the",
+                                                 "weekend."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "don\u0027t",
+                                             "aren\u0027t",
+                                             "not"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We don\u0027t work at the weekend."
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 13/20 • Главный тест: Are you...? или Do you...?",
+                          "buckets":  [
+                                          "🧩 Are you...?",
+                                          "🏃 Do you...?"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ a teacher?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ live in Moscow?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ from France?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ eat fish?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ happy?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ start at 9?",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 14/20 • Заполни вопрос и краткий ответ",
+                          "questionText":  "___ they study English? — Yes, they ___.",
+                          "gapAnswers":  [
+                                             "Do",
+                                             "do"
+                                         ],
+                          "wordBank":  [
+                                           "Do",
+                                           "do",
+                                           "Are",
+                                           "study"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 15/20 • Исправь краткий ответ!",
+                          "sentenceTokens":  [
+                                                 "Do",
+                                                 "you",
+                                                 "read",
+                                                 "books?",
+                                                 "—",
+                                                 "Yes,",
+                                                 "I",
+                                                 "read."
+                                             ],
+                          "errorTokenIndex":  7,
+                          "fixOptions":  [
+                                             "do.",
+                                             "am.",
+                                             "have."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Do you read books? — Yes, I do."
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 16/20 • Послушай мини-рассказ о выходных и выбери верный факт",
+                          "ttsText":  "On Saturdays I don\u0027t work. I meet my parents at eleven and we have lunch together.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "не работает в сб • встреча с родителями в 11 • обед вместе"
+                                          },
+                                          {
+                                              "label":  "работает в сб до 11 • ужинает дома"
+                                          },
+                                          {
+                                              "label":  "не работает в вс • завтрак в 11"
+                                          },
+                                          {
+                                              "label":  "встречается с друзьями в 7 утра"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 17/20 • Спираль (Unit 4): у нас есть новая машина. Как сказать?",
+                          "options":  [
+                                          {
+                                              "label":  "We\u0027ve got a new car."
+                                          },
+                                          {
+                                              "label":  "We\u0027ve got a car new."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Прилагательное всегда стоит ПЕРЕД существительным: a new car!"
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 18/20 • Ответь на вопрос о времени и работе",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Sofia",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "Excuse me, what time is it?"
+                                            },
+                                            {
+                                                "speakerName":  "Mark",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Без четверти восемь (7:45).»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "It\u0027s quarter to eight.",
+                                               "It\u0027s quarter past eight.",
+                                               "What time is quarter to eight."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 19/20 • Преврати утверждение в вопрос",
+                          "sourceSentence":  "You finish work at six.",
+                          "transformGoalRu":  "Сделай вопрос (Do...?)",
+                          "phraseTokens":  [
+                                               "Do",
+                                               "you",
+                                               "finish",
+                                               "work",
+                                               "at",
+                                               "six?"
+                                           ],
+                          "extraTokens":  [
+                                              "Are",
+                                              "Have"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 20/20 • Финальный шаг Unit 5! Собери фразу о пятнице",
+                          "questionText":  "Мы не работаем в пятницу вечером.",
+                          "phraseTokens":  [
+                                               "We",
+                                               "don\u0027t",
+                                               "work",
+                                               "on",
+                                               "Friday",
+                                               "evening."
+                                           ],
+                          "extraTokens":  [
+                                              "aren\u0027t",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    }
+]

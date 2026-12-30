@@ -1,0 +1,2271 @@
+[
+    {
+        "id":  "U13-L01",
+        "order":  138,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L05"
+                          ],
+        "titleEn":  "Actions Right Now",
+        "titleRu":  "Действия прямо сейчас (10 фраз)",
+        "subtitleRu":  "talk on the phone, wait for, sit, stand, wear, carry, write, drive, walk, cook dinner",
+        "coreGoalRu":  "10 глаголов и фраз для описания происходящего прямо сейчас + отличие wear от put on",
+        "wordsCount":  10,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 5 фраз: звонок, ожидание и позы",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "📱 Прямо сейчас • 1 из 2",
+                                             "titleRu":  "Звонить, ждать, сидеть и стоять",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📞",
+                                                                    "wordEn":  "talk on the phone",
+                                                                    "translationRu":  "разговаривать по телефону",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/tɔːk ɒn ðə fəʊn/",
+                                                                    "exampleEn":  "Talk on the phone with a friend.",
+                                                                    "noteRu":  "Предлог ON: talk ON the phone!",
+                                                                    "ttsText":  "talk on the phone"
+                                                                },
+                                                                {
+                                                                    "badge":  "🚏",
+                                                                    "wordEn":  "wait for",
+                                                                    "translationRu":  "ждать кого-то / что-то",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/weɪt fɔː/",
+                                                                    "exampleEn":  "Wait for a bus, wait for Anna.",
+                                                                    "noteRu":  "Всегда с FOR: wait FOR the bus!",
+                                                                    "ttsText":  "wait for a bus"
+                                                                },
+                                                                {
+                                                                    "badge":  "🪑",
+                                                                    "wordEn":  "sit / stand",
+                                                                    "translationRu":  "сидеть / стоять",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/sɪt/ • /stænd/",
+                                                                    "exampleEn":  "Sit on a chair, stand near the door.",
+                                                                    "ttsText":  "sit. stand."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи ещё 5 действий: одежда, сумки, письмо и кухня",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🧥 Прямо сейчас • 2 из 2",
+                                             "titleRu":  "Быть одетым (wear), нести (carry), писать и готовить",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🧥",
+                                                                    "wordEn":  "wear / carry",
+                                                                    "translationRu":  "быть одетым в (носить) / нести в руках",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/weə/ • /ˈkæri/",
+                                                                    "exampleEn":  "Wear a coat, carry a big bag.",
+                                                                    "noteRu":  "wear = уже быть одетым в вещь; put on = процесс надевания!",
+                                                                    "ttsText":  "wear a coat. carry a bag."
+                                                                },
+                                                                {
+                                                                    "badge":  "✍️",
+                                                                    "wordEn":  "write / cook dinner",
+                                                                    "translationRu":  "писать / готовить ужин",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/raɪt/ • /kʊk ˈdɪnə/",
+                                                                    "exampleEn":  "Write an email, cook dinner.",
+                                                                    "noteRu":  "В слове write буква w немая: /raɪt/!",
+                                                                    "ttsText":  "write. cook dinner."
+                                                                },
+                                                                {
+                                                                    "badge":  "🚶",
+                                                                    "wordEn":  "drive / walk",
+                                                                    "translationRu":  "вести машину / идти пешком",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/draɪv/ • /wɔːk/",
+                                                                    "exampleEn":  "Drive to work, walk in the park.",
+                                                                    "ttsText":  "drive. walk."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини действия с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "talk on the phone",
+                                            "ru":  "говорить по телефону"
+                                        },
+                                        {
+                                            "en":  "wait for a bus",
+                                            "ru":  "ждать автобус"
+                                        },
+                                        {
+                                            "en":  "wear a coat",
+                                            "ru":  "быть в пальто"
+                                        },
+                                        {
+                                            "en":  "carry a bag",
+                                            "ru":  "нести сумку"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ещё 4 глагола с переводом",
+                          "pairInstructionRu":  "Нажми на глагол слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "sit",
+                                            "ru":  "сидеть"
+                                        },
+                                        {
+                                            "en":  "stand",
+                                            "ru":  "стоять"
+                                        },
+                                        {
+                                            "en":  "write",
+                                            "ru":  "писать"
+                                        },
+                                        {
+                                            "en":  "cook dinner",
+                                            "ru":  "готовить ужин"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай слово (заметь немую букву w!) и выбери его",
+                          "ttsText":  "write",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "write (писать)"
+                                          },
+                                          {
+                                              "label":  "wait (ждать)"
+                                          },
+                                          {
+                                              "label":  "wear (носить)"
+                                          },
+                                          {
+                                              "label":  "walk (идти пешком)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу и выбери верную картинку-описание",
+                          "ttsText":  "Wait for the train and carry your umbrella!",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "ждать поезд и нести зонт"
+                                          },
+                                          {
+                                              "label":  "говорить по телефону и сидеть"
+                                          },
+                                          {
+                                              "label":  "готовить ужин и стоять"
+                                          },
+                                          {
+                                              "label":  "вести машину и надевать куртку"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой предлог нужен после глагола wait («ждать автобус»)?",
+                          "options":  [
+                                          {
+                                              "label":  "wait for a bus"
+                                          },
+                                          {
+                                              "label":  "wait a bus"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После wait перед тем, кого/что мы ждём, всегда стоит FOR!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как сказать «разговаривать по телефону»?",
+                          "options":  [
+                                          {
+                                              "label":  "talk on the phone"
+                                          },
+                                          {
+                                              "label":  "talk in the phone"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Устойчивое выражение — talk ON the phone!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь нужные глаголы по смыслу",
+                          "questionText":  "She likes to ___ a warm coat and ___ a small bag.",
+                          "gapAnswers":  [
+                                             "wear",
+                                             "carry"
+                                         ],
+                          "wordBank":  [
+                                           "wear",
+                                           "carry",
+                                           "sit",
+                                           "stand"
+                                       ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Подожди автобус и неси эту сумку!»",
+                          "questionText":  "Подожди автобус и неси эту сумку.",
+                          "phraseTokens":  [
+                                               "Wait",
+                                               "for",
+                                               "the",
+                                               "bus",
+                                               "and",
+                                               "carry",
+                                               "this",
+                                               "bag."
+                                           ],
+                          "extraTokens":  [
+                                              "to",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U13-L02",
+        "order":  139,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U10-L08",
+                              "U13-L01"
+                          ],
+        "titleEn":  "-ing Spelling Rules",
+        "titleRu":  "Орфография -ing (write -\u003e writing, sit -\u003e sitting)",
+        "subtitleRu":  "3 чётких правила: обычное +ing • немое -e пропадает • удвоение согласной (CVC)",
+        "coreGoalRu":  "Безошибочно образовывать -ing форму глаголов без ошибок writeing и siting",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни 3 простых правила добавления -ing в схеме LEGO!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Орфография -ing",
+                                             "titleRu":  "Три группы глаголов с окончанием -ing",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "1. Просто +ing",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "wait -\u003e waiting",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "+ing"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "wear -\u003e wearing",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "+ing"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "carry -\u003e carrying",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "y НЕ меняется!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "waiting • wearing • cooking • standing • studying • carrying",
+                                                                      "translationRu":  "Важно: в отличие от -ed, буква y перед -ing НИКОГДА не исчезает (study -\u003e studying)!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "2. -e пропадает и 3. Удвоение",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "write -\u003e writing",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "убираем немое -e!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "make / drive -\u003e making / driving",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "без -e!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "sit / run / swim -\u003e sitting / running / swimming",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "удвоение!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "write -\u003e writing • have -\u003e having • sit -\u003e sitting • shop -\u003e shopping",
+                                                                      "translationRu":  "Короткое слово «согл.+гл.+согл.» (sit, run, swim, stop, get) удваивает последнюю букву!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Остерегайся двух главных орфографических ловушек!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки орфографии -ing",
+                                             "titleRu":  "writing (без e!) и sitting (две t!)",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "writeing / driveing / haveing",
+                                                               "rightEn":  "writing / driving / having",
+                                                               "reasonRu":  "Немая буква -e на конце глагола всегда исчезает перед -ing!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "siting / runing / swiming",
+                                                               "rightEn":  "sitting / running / swimming",
+                                                               "reasonRu":  "В коротких словах на «1 гласная + 1 согласная» конечная согласная удваивается!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини глагол с его правильной формой -ing",
+                          "pairInstructionRu":  "Нажми на глагол слева, затем на -ing форму справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "write",
+                                            "ru":  "writing"
+                                        },
+                                        {
+                                            "en":  "drive",
+                                            "ru":  "driving"
+                                        },
+                                        {
+                                            "en":  "sit",
+                                            "ru":  "sitting"
+                                        },
+                                        {
+                                            "en":  "carry",
+                                            "ru":  "carrying"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно написать -ing от глагола write (писать)?",
+                          "options":  [
+                                          {
+                                              "label":  "writing (без e)"
+                                          },
+                                          {
+                                              "label":  "writeing"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Немое -e уходит перед -ing: write -\u003e writing!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно написать -ing от глагола sit (сидеть)?",
+                          "options":  [
+                                          {
+                                              "label":  "sitting (две t)"
+                                          },
+                                          {
+                                              "label":  "siting (одна t)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Короткое слово sit (s-i-t) удваивает конечную согласную: sitting!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "А от глагола wait (две гласные a+i перед t!)?",
+                          "options":  [
+                                          {
+                                              "label":  "waiting (одна t)"
+                                          },
+                                          {
+                                              "label":  "waitting (две t)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед t стоят ДВЕ гласные (ai), поэтому удвоения нет: просто waiting!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Какое правило сработало: убрали -e или удвоили согласную?",
+                          "buckets":  [
+                                          "✂️ Убрали немое -e",
+                                          "👯 Удвоили согласную"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "writing",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "sitting",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "driving",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "running",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "having",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "getting",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Подставь правильные -ing формы (have -\u003e ..., sit -\u003e ...)",
+                          "questionText":  "She is ___ lunch and ___ near the window.",
+                          "gapAnswers":  [
+                                             "having",
+                                             "sitting"
+                                         ],
+                          "wordBank":  [
+                                           "having",
+                                           "sitting",
+                                           "haveing",
+                                           "siting"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в орфографии -ing!",
+                          "sentenceTokens":  [
+                                                 "Tom",
+                                                 "is",
+                                                 "driveing",
+                                                 "his",
+                                                 "new",
+                                                 "car",
+                                                 "now."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "driving",
+                                             "drive",
+                                             "drove"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Tom is driving his new car now."
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь орфографию глагола run!",
+                          "sentenceTokens":  [
+                                                 "Look!",
+                                                 "They",
+                                                 "are",
+                                                 "runing",
+                                                 "in",
+                                                 "the",
+                                                 "park."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "running",
+                                             "run",
+                                             "ran"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Look! They are running in the park."
+                      }
+                  ]
+    },
+    {
+        "id":  "U13-L03",
+        "order":  140,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U02-L08",
+                              "U13-L02"
+                          ],
+        "titleEn":  "Present Continuous (+)",
+        "titleRu":  "Present Continuous: действие прямо сейчас (+)",
+        "subtitleRu":  "am / is / are + V-ing • I\u0027m waiting for the bus • She\u0027s wearing a red dress (now!)",
+        "coreGoalRu":  "Строить утверждения о действии в момент речи через am/is/are + V-ing (не теряя be и -ing!)",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы описываем то, что происходит прямо в эту секунду!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🎬 Прямо сейчас • am/is/are + -ing",
+                                             "titleRu":  "Что происходит прямо сейчас?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Hi, Mark! I\u0027m waiting for the bus right now.",
+                                                                       "textRu":  "Привет, Марк! Я прямо сейчас жду автобус."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Oh, I\u0027m sitting in a cafe and having lunch at the moment.",
+                                                                       "textRu":  "О, я сижу в кафе и обедаю в данный момент."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Look — Sofia is wearing a great red dress today!",
+                                                                       "textRu":  "Смотри — на Софии сегодня классное красное платье!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Собери формулу LEGO из 2 обязательных частей: BE + V-ing!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Формула: am / is / are + V-ing",
+                                             "titleRu":  "ОБЕ детали обязательны: связка be И хвостик -ing!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "I / He / She / It",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I\u0027m / He\u0027s / She\u0027s / It\u0027s",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто + be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "waiting / wearing / raining",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "глагол + -ing"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "now / right now.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "сейчас"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I\u0027m writing an email now. It\u0027s raining at the moment.",
+                                                                      "translationRu":  "Я пишу письмо сейчас. В данный момент идёт дождь."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "You / We / They",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "You\u0027re / We\u0027re / They\u0027re",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто + be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "sitting / cooking / talking",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "глагол + -ing"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "right now.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "сейчас"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "We\u0027re cooking dinner. They\u0027re talking on the phone.",
+                                                                      "translationRu":  "Мы готовим ужин. Они разговаривают по телефону."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не теряй ни be (am/is/are), ни хвостик -ing!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки Present Continuous",
+                                             "titleRu":  "Всегда 2 элемента вместе: BE + V-ing!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I waiting for the bus.",
+                                                               "rightEn":  "I\u0027m waiting for the bus.",
+                                                               "reasonRu":  "Забыли глагол be (am) — без него предложение «сломано»!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "She is cook dinner now.",
+                                                               "rightEn":  "She is cooking dinner now.",
+                                                               "reasonRu":  "Забыли окончание -ing! После is/am/are действие прямо сейчас всегда с -ing."
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотную фразу: «Я жду автобус прямо сейчас.»",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027m waiting for the bus right now."
+                                          },
+                                          {
+                                              "label":  "I waiting for the bus right now."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В Present Continuous глагол be (am / \u0027m) обязателен!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Они сейчас обедают»?",
+                          "options":  [
+                                          {
+                                              "label":  "They\u0027re having lunch now."
+                                          },
+                                          {
+                                              "label":  "They\u0027re have lunch now."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После are глагол действия прямо сейчас обязательно берёт -ing: having!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верную связку для Present Continuous: am, is или are?",
+                          "buckets":  [
+                                          "1️⃣ am / is",
+                                          "2️⃣ are"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ cooking dinner.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We ___ walking home.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "She ___ wearing jeans.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "They ___ talking on the phone.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "It ___ raining right now.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "You ___ sitting on my chair!",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери два предложения (be + V-ing)",
+                          "questionText":  "Tom ___ ___ his car, and we ___ ___ for him near the bank.",
+                          "gapAnswers":  [
+                                             "is",
+                                             "driving",
+                                             "are",
+                                             "waiting"
+                                         ],
+                          "wordBank":  [
+                                           "is",
+                                           "driving",
+                                           "are",
+                                           "waiting"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь глагол — забыли окончание -ing!",
+                          "sentenceTokens":  [
+                                                 "Look!",
+                                                 "Anna",
+                                                 "is",
+                                                 "carry",
+                                                 "three",
+                                                 "big",
+                                                 "bags."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "carrying",
+                                             "carries",
+                                             "carried"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Look! Anna is carrying three big bags."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Прямо сейчас она разговаривает по телефону.»",
+                          "questionText":  "Прямо сейчас она разговаривает по телефону.",
+                          "phraseTokens":  [
+                                               "She\u0027s",
+                                               "talking",
+                                               "on",
+                                               "the",
+                                               "phone",
+                                               "right",
+                                               "now."
+                                           ],
+                          "extraTokens":  [
+                                              "talk",
+                                              "in"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «На нём сегодня тёплый серый свитер.»",
+                          "questionText":  "Он сегодня одет в тёплый серый свитер.",
+                          "phraseTokens":  [
+                                               "He\u0027s",
+                                               "wearing",
+                                               "a",
+                                               "warm",
+                                               "grey",
+                                               "sweater",
+                                               "today."
+                                           ],
+                          "extraTokens":  [
+                                              "wear",
+                                              "are"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U13-L04",
+        "order":  141,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U13-L03"
+                          ],
+        "titleEn":  "Present Continuous (–)",
+        "titleRu":  "Present Continuous: отрицание (I\u0027m not / isn\u0027t / aren\u0027t + -ing)",
+        "subtitleRu":  "I\u0027m not working now • He isn\u0027t driving • We aren\u0027t watching TV (БЕЗ don\u0027t/doesn\u0027t!)",
+        "coreGoalRu":  "Строить отрицания прямо сейчас через am not / isn\u0027t / aren\u0027t + V-ing",
+        "wordsCount":  3,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как в отрицании Present Continuous работает только be + not!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🚫 Отрицание сейчас • be + not + V-ing",
+                                             "titleRu":  "I\u0027m not / isn\u0027t / aren\u0027t + V-ing (НИКАКИХ don\u0027t / doesn\u0027t!)",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "I\u0027m not / isn\u0027t",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I\u0027m not / He isn\u0027t / She isn\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "отрицание be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "working / driving / raining",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "V-ing"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "now.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "сейчас"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I\u0027m not working now. He isn\u0027t driving. It isn\u0027t raining.",
+                                                                      "translationRu":  "Я сейчас не работаю. Он не за рулём. Дождь не идёт."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "aren\u0027t (you / we / they)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "You / We / They aren\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "отрицание be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "watching / waiting / sleeping",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "V-ing"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "at the moment.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "сейчас"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "We aren\u0027t watching TV. They aren\u0027t waiting for us.",
+                                                                      "translationRu":  "Мы не смотрим ТВ. Они нас не ждут."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "don\u0027t / doesn\u0027t НЕ дружат с -ing!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: doesn\u0027t driving ❌",
+                                             "titleRu":  "Видишь -ing -\u003e отрицай через isn\u0027t / aren\u0027t / I\u0027m not!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "He doesn\u0027t driving now. / We don\u0027t working.",
+                                                               "rightEn":  "He isn\u0027t driving now. / We aren\u0027t working.",
+                                                               "reasonRu":  "У Present Continuous уже есть глагол be — поэтому отрицание ВСЕГДА через am not / isn\u0027t / aren\u0027t!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотное отрицание: «Он сейчас не ведёт машину.»",
+                          "options":  [
+                                          {
+                                              "label":  "He isn\u0027t driving now."
+                                          },
+                                          {
+                                              "label":  "He doesn\u0027t driving now."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "С формой -ing отрицание строится только через глагол be: isn\u0027t driving!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Сейчас дождь не идёт»?",
+                          "options":  [
+                                          {
+                                              "label":  "It isn\u0027t raining right now."
+                                          },
+                                          {
+                                              "label":  "It doesn\u0027t raining right now."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "It + isn\u0027t + raining!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Подбери правильное отрицание: I\u0027m not / isn\u0027t или aren\u0027t?",
+                          "buckets":  [
+                                          "1️⃣ I\u0027m not / isn\u0027t",
+                                          "2️⃣ aren\u0027t"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ sleeping.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We ___ working today.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "She ___ wearing a hat.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "They ___ eating lunch.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "The bus ___ coming.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "You ___ listening!",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни отрицания (I\u0027m not / isn\u0027t / aren\u0027t)",
+                          "questionText":  "Tom ___ cooking — he\u0027s relaxing, and we ___ watching TV!",
+                          "gapAnswers":  [
+                                             "isn\u0027t",
+                                             "aren\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "isn\u0027t",
+                                           "aren\u0027t",
+                                           "doesn\u0027t",
+                                           "don\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь неверный помощник перед формой -ing!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "don\u0027t",
+                                                 "waiting",
+                                                 "for",
+                                                 "the",
+                                                 "bus",
+                                                 "now."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "aren\u0027t",
+                                             "isn\u0027t",
+                                             "wasn\u0027t"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We aren\u0027t waiting for the bus now."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Сделай фразу отрицательной!",
+                          "sourceSentence":  "She is writing an email right now.",
+                          "transformGoalRu":  "Сделай отрицание (isn\u0027t)",
+                          "phraseTokens":  [
+                                               "She",
+                                               "isn\u0027t",
+                                               "writing",
+                                               "an",
+                                               "email",
+                                               "right",
+                                               "now."
+                                           ],
+                          "extraTokens":  [
+                                              "doesn\u0027t",
+                                              "write"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я сейчас не работаю — я отдыхаю.»",
+                          "questionText":  "Я сейчас не работаю — я отдыхаю.",
+                          "phraseTokens":  [
+                                               "I\u0027m",
+                                               "not",
+                                               "working",
+                                               "now",
+                                               "—",
+                                               "I\u0027m",
+                                               "relaxing."
+                                           ],
+                          "extraTokens":  [
+                                              "don\u0027t",
+                                              "work"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «На них сегодня нет пальто, потому что тепло.»",
+                          "questionText":  "Они сегодня не в пальто, потому что тепло.",
+                          "phraseTokens":  [
+                                               "They",
+                                               "aren\u0027t",
+                                               "wearing",
+                                               "coats",
+                                               "today",
+                                               "because",
+                                               "it\u0027s",
+                                               "warm."
+                                           ],
+                          "extraTokens":  [
+                                              "don\u0027t",
+                                              "isn\u0027t"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U13-L05",
+        "order":  142,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U13-L04"
+                          ],
+        "titleEn":  "Present Continuous (?)",
+        "titleRu":  "Вопросы в Present Continuous (Are you... / What is she doing?)",
+        "subtitleRu":  "Am / Is / Are + кто + V-ing? • Yes, I am. / No, she isn\u0027t. (БЕЗ Do / Does!)",
+        "coreGoalRu":  "Задавать общие и Wh- вопросы о происходящем прямо сейчас и правильно давать краткие ответы",
+        "wordsCount":  3,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как легко задаются вопросы о текущем моменте",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "❓ Вопросы прямо сейчас",
+                                             "titleRu":  "Что ты делаешь?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Mia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Hi, Liam! Are you working right now?",
+                                                                       "textRu":  "Привет, Лиам! Ты сейчас работаешь?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Liam",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "No, I\u0027m not. I\u0027m walking in the park!",
+                                                                       "textRu":  "Нет. Я гуляю в парке!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Is it raining there? And what is Anna doing?",
+                                                                       "textRu":  "Там идёт дождь? А что делает Анна?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Liam",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "No, it isn\u0027t! Anna is taking photos.",
+                                                                       "textRu":  "Нет! Анна фотографирует."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Схема LEGO: Am / Is / Are просто перепрыгивает перед подлежащим!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Am / Is / Are + Кто + V-ing?",
+                                             "titleRu":  "И в Wh- вопросе порядок сохраняется: What + IS + she + doing?",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Общий вопрос + ответ",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Am / Is / Are",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "1. be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "you / she / it / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "2. кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "working / raining?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "3. V-ing"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Are you waiting? — Yes, I am. / No, I\u0027m not. • Is it raining? — Yes, it is.",
+                                                                      "translationRu":  "В кратком ответе повторяем только be (НЕ «Yes, I waiting»)!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Специальный вопрос (Wh-)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "What / Where",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "1. вопрос"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "is / are",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "2. be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "she / you",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "3. кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "doing / going?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "4. V-ing"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "What are you doing? Where is he going? What is she wearing?",
+                                                                      "translationRu":  "Что ты делаешь? Куда он идёт? Во что она одета?"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Остерегайся двух ловушек: «Do you waiting?» и «What you are doing?»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки вопросов Present Continuous",
+                                             "titleRu":  "Are you waiting? • What ARE YOU doing?",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "Do you waiting for the bus?",
+                                                               "rightEn":  "Are you waiting for the bus?",
+                                                               "reasonRu":  "Для -ing никогда не используем Do/Does — в начало выходит Am/Is/Are!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "What you are doing?",
+                                                               "rightEn":  "What are you doing?",
+                                                               "reasonRu":  "В вопросе глагол are/is всегда стоит ПЕРЕД подлежащим (you/he/she)!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно спросить «Что ты сейчас делаешь?»",
+                          "options":  [
+                                          {
+                                              "label":  "What are you doing?"
+                                          },
+                                          {
+                                              "label":  "What you are doing?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В вопросе глагол are стоит ПЕРЕД you -\u003e What are you doing?"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верный вопрос: «Он сейчас готовит ужин?»",
+                          "options":  [
+                                          {
+                                              "label":  "Is he cooking dinner now?"
+                                          },
+                                          {
+                                              "label":  "Does he cooking dinner now?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед cooking (-ing) всегда стоит Is (не Does)!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни вопрос и краткий ответ про дождь",
+                          "questionText":  "___ it raining right now? — No, it ___!",
+                          "gapAnswers":  [
+                                             "Is",
+                                             "isn\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "Is",
+                                           "isn\u0027t",
+                                           "Does",
+                                           "doesn\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни два специальных вопроса прямо сейчас",
+                          "questionText":  "Where ___ they going, and what ___ your sister wearing?",
+                          "gapAnswers":  [
+                                             "are",
+                                             "is"
+                                         ],
+                          "wordBank":  [
+                                           "are",
+                                           "is",
+                                           "do",
+                                           "does"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в начале вопроса с -ing!",
+                          "sentenceTokens":  [
+                                                 "Do",
+                                                 "you",
+                                                 "waiting",
+                                                 "for",
+                                                 "Anna?"
+                                             ],
+                          "errorTokenIndex":  0,
+                          "fixOptions":  [
+                                             "Are",
+                                             "Is",
+                                             "Can"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Are you waiting for Anna?"
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Преврати утверждение в вопрос!",
+                          "sourceSentence":  "They are sitting in the cafe.",
+                          "transformGoalRu":  "Сделай вопрос (Are...?)",
+                          "phraseTokens":  [
+                                               "Are",
+                                               "they",
+                                               "sitting",
+                                               "in",
+                                               "the",
+                                               "cafe?"
+                                           ],
+                          "extraTokens":  [
+                                              "Do",
+                                              "Is"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери вопрос: «Что твоя мама готовит прямо сейчас?»",
+                          "questionText":  "Что твоя мама готовит прямо сейчас?",
+                          "phraseTokens":  [
+                                               "What",
+                                               "is",
+                                               "your",
+                                               "mother",
+                                               "cooking",
+                                               "right",
+                                               "now?"
+                                           ],
+                          "extraTokens":  [
+                                              "does",
+                                              "are"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U13-L06",
+        "order":  143,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U06-L06",
+                              "U13-L05"
+                          ],
+        "titleEn":  "Contrast: always vs now",
+        "titleRu":  "Контраст: привычка (Simple) vs прямо сейчас (Continuous)",
+        "subtitleRu":  "I usually wear jeans, but today I\u0027m wearing a dress — два настоящих времени рядом!",
+        "coreGoalRu":  "Осознанно выбирать Present Simple (привычки, факты) vs Present Continuous (прямо сейчас, сегодня)",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как оба настоящих времени работают в паре в одном предложении!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "⚔️ Контраст • Обычно vs Сейчас",
+                                             "titleRu":  "Обычный день vs необычное сегодня!",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Clara",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "I usually wear jeans, but today I\u0027m wearing a nice dress!",
+                                                                       "textRu":  "Я обычно ношу джинсы, но сегодня я в красивом платье!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Ben",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "And my brother normally works at home, but right now he\u0027s sitting in a cafe.",
+                                                                       "textRu":  "А мой брат обычно работает дома, но прямо сейчас он сидит в кафе."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Clara",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "We always walk to work, but today we\u0027re taking a taxi because it\u0027s raining!",
+                                                                       "textRu":  "Мы всегда ходим на работу пешком, но сегодня едем на такси, потому что идёт дождь!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Сравни сигнальные слова обоих времён на схеме LEGO!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Present Simple vs Present Continuous",
+                                             "titleRu":  "Смотри на маркер времени — он сразу подскажет форму!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "🔁 Present Simple (обычно)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "always / usually / every day / on Mondays",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "маркер привычки"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "work(s) / don\u0027t / Do...?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "V1 (+s)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I work in a bank. She always drinks tea. Do you play tennis?",
+                                                                      "translationRu":  "Постоянные факты, расписание и регулярные привычки!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "🎬 Present Continuous (сейчас)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "now / right now / at the moment / today",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "маркер момента"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "am/is/are + V-ing",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "BE + -ing"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I\u0027m working at home today. She\u0027s drinking coffee right now. Look, it\u0027s snowing!",
+                                                                      "translationRu":  "То, что происходит прямо в эту секунду или временно сегодня!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не смешивай маркер привычки (always) с формой -ing!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: I am always working at a bank ❌",
+                                             "titleRu":  "Постоянный факт = Simple • Прямо сейчас = Continuous!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I\u0027m always working at a bank.",
+                                                               "rightEn":  "I work at a bank.",
+                                                               "reasonRu":  "Постоянная работа — это факт (Present Simple), а НЕ временное действие в эту секунду!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "Look! It rains right now!",
+                                                               "rightEn":  "Look! It\u0027s raining right now!",
+                                                               "reasonRu":  "Прямо сейчас за окном -\u003e обязательно Present Continuous: It\u0027s raining!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели маркеры: это Present Simple (обычно) или Present Continuous (сейчас)?",
+                          "buckets":  [
+                                          "🔁 Present Simple (привычка)",
+                                          "🎬 Present Continuous (сейчас)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "usually",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "right now",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "every day",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "at the moment",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "on Saturdays",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Look! ...",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верное время: \"Look out the window! It ___!\"",
+                          "options":  [
+                                          {
+                                              "label":  "is snowing"
+                                          },
+                                          {
+                                              "label":  "snows"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "«Посмотри в окно!» — действие прямо сейчас -\u003e is snowing!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верное время: \"She ___ in a hospital every weekday.\"",
+                          "options":  [
+                                          {
+                                              "label":  "works"
+                                          },
+                                          {
+                                              "label":  "is working"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "every weekday — регулярная привычка -\u003e Present Simple: works!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь обе формы в один контраст (обычно vs сегодня)!",
+                          "questionText":  "Tom usually ___ to work, but today he ___ the bus because it\u0027s raining.",
+                          "gapAnswers":  [
+                                             "walks",
+                                             "is taking"
+                                         ],
+                          "wordBank":  [
+                                           "walks",
+                                           "is taking",
+                                           "is walking",
+                                           "takes"
+                                       ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Контраст вопросов: «Кем она работает?» vs «Что она делает сейчас?»",
+                          "questionText":  "What ___ your sister do? — She is a chef. What ___ she doing right now?",
+                          "gapAnswers":  [
+                                             "does",
+                                             "is"
+                                         ],
+                          "wordBank":  [
+                                           "does",
+                                           "is",
+                                           "do",
+                                           "are"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в форме глагола для регулярной привычки!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "usually",
+                                                 "drinking",
+                                                 "coffee",
+                                                 "every",
+                                                 "morning."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "drink",
+                                             "drank",
+                                             "drinks"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We usually drink coffee every morning."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери контраст: «Я обычно ношу джинсы, но сегодня я в брюках.»",
+                          "questionText":  "Я обычно ношу джинсы, но сегодня я в брюках.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "usually",
+                                               "wear",
+                                               "jeans,",
+                                               "but",
+                                               "today",
+                                               "I\u0027m",
+                                               "wearing",
+                                               "trousers."
+                                           ],
+                          "extraTokens":  [
+                                              "wearing",
+                                              "wear"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U13-L07",
+        "order":  144,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "function",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U13-L06"
+                          ],
+        "titleEn":  "Phone Call: What are you doing?",
+        "titleRu":  "Короткий звонок: что ты сейчас делаешь?",
+        "subtitleRu":  "Hi! Are you busy? • I\u0027m just cooking dinner • Is it raining there? • Call me later!",
+        "coreGoalRu":  "Вести короткий телефонный разговор с описанием текущего момента и погоды",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Прочитай живой короткий звонок двух друзей!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "📞 Диалог • Звонок другу",
+                                             "titleRu":  "Не отвлекаю?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Hi, Tom! Are you busy? What are you doing?",
+                                                                       "textRu":  "Привет, Том! Ты занят? Что ты делаешь?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Hi, Anna! I\u0027m just cooking dinner in the kitchen.",
+                                                                       "textRu":  "Привет, Анна! Я как раз готовлю ужин на кухне."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Oh, nice! Is it raining there?",
+                                                                       "textRu":  "О, здорово! У вас там идёт дождь?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, it is! Can you call me later, at eight?",
+                                                                       "textRu":  "Да, идёт! Можешь перезвонить мне позже, в восемь?"
+                                                                   }
+                                                               ],
+                                             "tipRu":  "На вопрос «What are you doing?» отвечаем ТОЛЬКО через Present Continuous («I\u0027m cooking», а НЕ «I cook»!)."
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини полезные телефонные фразы с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Are you busy?",
+                                            "ru":  "Ты занят(а)?"
+                                        },
+                                        {
+                                            "en":  "I\u0027m just cooking.",
+                                            "ru":  "Я как раз готовлю."
+                                        },
+                                        {
+                                            "en":  "Call me later!",
+                                            "ru":  "Позвони мне позже!"
+                                        },
+                                        {
+                                            "en":  "Speak soon!",
+                                            "ru":  "Скоро созвонимся / поговорим!"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Друг звонит и спрашивает: «What are you doing?» Как ответить правильно?",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027m just making tea."
+                                          },
+                                          {
+                                              "label":  "I make tea."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Речь о том, что происходит прямо сейчас -\u003e I\u0027m just making tea!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай ответ по телефону и выбери, где и чем занят собеседник",
+                          "ttsText":  "Sorry, I can\u0027t talk right now! I\u0027m driving to the airport and it\u0027s raining.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "едет за рулём в аэропорт • идёт дождь"
+                                          },
+                                          {
+                                              "label":  "ждёт поезд на вокзале • солнечно"
+                                          },
+                                          {
+                                              "label":  "готовит ужин дома • смотрит ТВ"
+                                          },
+                                          {
+                                              "label":  "сидит в кафе • пьёт кофе"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Ответь на звонок подруги (ты сейчас ждёшь автобус)!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Elena",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "Hi, Mark! Are you busy? What are you doing?"
+                                            },
+                                            {
+                                                "speakerName":  "Mark",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Я сейчас жду автобус. Позвони мне позже!»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "I\u0027m waiting for the bus right now. Call me later!",
+                                               "I wait the bus now. Call I later!",
+                                               "I am wait for bus. Later call!"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Спроси у друга по телефону, какая у него сейчас погода (идёт ли дождь)!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Спроси: «У вас там сейчас идёт дождь?»",
+                                                "isMissing":  true
+                                            },
+                                            {
+                                                "speakerName":  "Sofia",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "No, it isn\u0027t! It\u0027s sunny and warm."
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Is it raining there right now?",
+                                               "Does it raining there right now?",
+                                               "Are it rain there?"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай звонок и определи, во сколько друзья договорились созвониться",
+                          "ttsText":  "I\u0027m having lunch with my parents at the moment. Can I call you at half past two?",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "в 2:30 (сейчас обедает с родителями)"
+                                          },
+                                          {
+                                              "label":  "в 1:30 (сейчас на работе)"
+                                          },
+                                          {
+                                              "label":  "в 2:00 (сейчас в метро)"
+                                          },
+                                          {
+                                              "label":  "в 3:30 (сейчас гуляет)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни мини-диалог по телефону",
+                          "questionText":  "Hi! ___ you busy? — No, I\u0027m not, I ___ just relaxing at home!",
+                          "gapAnswers":  [
+                                             "Are",
+                                             "am"
+                                         ],
+                          "wordBank":  [
+                                           "Are",
+                                           "am",
+                                           "Do",
+                                           "is"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в ответе на телефонный звонок!",
+                          "sentenceTokens":  [
+                                                 "Sorry,",
+                                                 "I",
+                                                 "am",
+                                                 "drive",
+                                                 "right",
+                                                 "now!"
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "driving",
+                                             "drove",
+                                             "drives"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Sorry, I am driving right now!"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я как раз готовлю ужин — позвони мне позже!»",
+                          "questionText":  "Я как раз готовлю ужин — позвони мне позже!",
+                          "phraseTokens":  [
+                                               "I\u0027m",
+                                               "just",
+                                               "cooking",
+                                               "dinner",
+                                               "—",
+                                               "call",
+                                               "me",
+                                               "later!"
+                                           ],
+                          "extraTokens":  [
+                                              "cook",
+                                              "I"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U13-L08",
+        "order":  145,
+        "unitId":  "unit_13",
+        "unitNumber":  13,
+        "kind":  "review",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U13-L07"
+                          ],
+        "titleEn":  "Checkpoint Unit 13",
+        "titleRu":  "Финальный чек-поинт Unit 13 (20 заданий)",
+        "subtitleRu":  "Present Continuous (+/–/?), орфография -ing и контраст с Present Simple + спираль U05–U12",
+        "coreGoalRu":  "Проверить уверенное владение Present Continuous и его отличие от Present Simple на 20 заданиях",
+        "wordsCount":  20,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Повтори главную шпаргалку Unit 13 перед 20 заданиями!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🏆 Шпаргалка Unit 13",
+                                             "titleRu":  "Present Continuous vs Present Simple",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Present Continuous (сейчас)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "am / is / are + V-ing",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "+"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "I\u0027m not / isn\u0027t / aren\u0027t + V-ing",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "–"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Am / Is / Are + кто + V-ing?",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "?"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "writing (без e) • sitting / running (удвоение) • carrying (y остаётся!)",
+                                                                      "translationRu":  "wait FOR a bus • talk ON the phone!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Контраст: always vs now",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "usually / every day -\u003e V1 (+s) / do",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "привычка"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "now / today / Look! -\u003e be + V-ing",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "прямо сейчас"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "They usually walk, but today they\u0027re taking a taxi because it\u0027s raining!",
+                                                                      "translationRu":  "Никаких «I waiting» и «Does he working?»!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 1/20 • Соедини действия с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "wait for a bus",
+                                            "ru":  "ждать автобус"
+                                        },
+                                        {
+                                            "en":  "talk on the phone",
+                                            "ru":  "говорить по телефону"
+                                        },
+                                        {
+                                            "en":  "wear a coat",
+                                            "ru":  "быть в пальто"
+                                        },
+                                        {
+                                            "en":  "carry a bag",
+                                            "ru":  "нести сумку"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 2/20 • Орфография -ing: соедини пары",
+                          "pairInstructionRu":  "Нажми на глагол слева, затем на -ing форму справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "write",
+                                            "ru":  "writing"
+                                        },
+                                        {
+                                            "en":  "sit",
+                                            "ru":  "sitting"
+                                        },
+                                        {
+                                            "en":  "run",
+                                            "ru":  "running"
+                                        },
+                                        {
+                                            "en":  "drive",
+                                            "ru":  "driving"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 3/20 • Выбери правильное написание -ing:",
+                          "options":  [
+                                          {
+                                              "label":  "having and carrying"
+                                          },
+                                          {
+                                              "label":  "haveing and carring"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "У have убирается -e (having), а у carry буква y остаётся (carrying)!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 4/20 • Проверь оба элемента Present Continuous:",
+                          "options":  [
+                                          {
+                                              "label":  "She\u0027s waiting for the train right now."
+                                          },
+                                          {
+                                              "label":  "She waiting for the train right now."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Без глагола be (is / \u0027s) Present Continuous не работает!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 5/20 • Вставь be и -ing в описание сцены",
+                          "questionText":  "I ___ ___ an email, and my parents ___ ___ dinner.",
+                          "gapAnswers":  [
+                                             "am",
+                                             "writing",
+                                             "are",
+                                             "cooking"
+                                         ],
+                          "wordBank":  [
+                                           "am",
+                                           "writing",
+                                           "are",
+                                           "cooking"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 6/20 • Исправь ошибку в орфографии -ing!",
+                          "sentenceTokens":  [
+                                                 "Look!",
+                                                 "The",
+                                                 "cat",
+                                                 "is",
+                                                 "siting",
+                                                 "on",
+                                                 "the",
+                                                 "sofa."
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "sitting",
+                                             "sit",
+                                             "sits"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Look! The cat is sitting on the sofa."
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 7/20 • Выбери грамотное отрицание прямо сейчас:",
+                          "options":  [
+                                          {
+                                              "label":  "He isn\u0027t watching TV at the moment."
+                                          },
+                                          {
+                                              "label":  "He doesn\u0027t watching TV at the moment."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "С -ing всегда используем am not / isn\u0027t / aren\u0027t!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 8/20 • Исправь неверный помощник в отрицании!",
+                          "sentenceTokens":  [
+                                                 "They",
+                                                 "don\u0027t",
+                                                 "wearing",
+                                                 "warm",
+                                                 "jackets",
+                                                 "today."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "aren\u0027t",
+                                             "isn\u0027t",
+                                             "didn\u0027t"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "They aren\u0027t wearing warm jackets today."
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 9/20 • Заполни вопрос и краткий ответ прямо сейчас",
+                          "questionText":  "___ it snowing there? — No, it ___!",
+                          "gapAnswers":  [
+                                             "Is",
+                                             "isn\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "Is",
+                                           "isn\u0027t",
+                                           "Does",
+                                           "doesn\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 10/20 • Выбери верный порядок слов в Wh- вопросе:",
+                          "options":  [
+                                          {
+                                              "label":  "Where is your brother going now?"
+                                          },
+                                          {
+                                              "label":  "Where your brother is going now?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В вопросе глагол is стоит ПЕРЕД подлежащим (your brother)!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 11/20 • Исправь начало вопроса с -ing!",
+                          "sentenceTokens":  [
+                                                 "Do",
+                                                 "you",
+                                                 "talking",
+                                                 "on",
+                                                 "the",
+                                                 "phone?"
+                                             ],
+                          "errorTokenIndex":  0,
+                          "fixOptions":  [
+                                             "Are",
+                                             "Is",
+                                             "Can"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Are you talking on the phone?"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 12/20 • Выбери время по смыслу: Present Simple или Present Continuous?",
+                          "buckets":  [
+                                          "🔁 Simple (обычно / факт)",
+                                          "🎬 Continuous (прямо сейчас)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I work in a bank.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I\u0027m working at home today.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "She always wears black.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "She\u0027s wearing a red coat now.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "We drink tea every morning.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Look! It\u0027s raining!",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 13/20 • Контраст: обычно vs прямо сейчас!",
+                          "questionText":  "Anna usually ___ by metro, but right now she ___ to work because it\u0027s sunny.",
+                          "gapAnswers":  [
+                                             "goes",
+                                             "is walking"
+                                         ],
+                          "wordBank":  [
+                                           "goes",
+                                           "is walking",
+                                           "is going",
+                                           "walks"
+                                       ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 14/20 • Постоянный факт о работе — какое время?",
+                          "options":  [
+                                          {
+                                              "label":  "My father works at the airport."
+                                          },
+                                          {
+                                              "label":  "My father is always working at the airport."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Постоянный факт работы -\u003e Present Simple: works!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 15/20 • Послушай телефонный звонок и выбери, что делает Кейт сейчас",
+                          "ttsText":  "Hi! I\u0027m standing near the station and waiting for Tom. He\u0027s carrying two big bags!",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "стоит у вокзала • ждёт Тома • Том несёт 2 сумки"
+                                          },
+                                          {
+                                              "label":  "сидит в кафе • пьёт кофе • читает книгу"
+                                          },
+                                          {
+                                              "label":  "едет на автобусе • идёт снег"
+                                          },
+                                          {
+                                              "label":  "готовит ужин дома • говорит по телефону"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 16/20 • Послушай и отличи привычку от сегодняшнего дня!",
+                          "ttsText":  "Ben usually drinks coffee in the morning, but today he\u0027s drinking green tea.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "обычно кофе • сегодня зелёный чай"
+                                          },
+                                          {
+                                              "label":  "обычно чай • сегодня кофе"
+                                          },
+                                          {
+                                              "label":  "вчера пил чай • сегодня воду"
+                                          },
+                                          {
+                                              "label":  "никогда не пьёт кофе"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 17/20 • Спираль (Unit 12/13): вчера vs прямо сейчас!",
+                          "options":  [
+                                          {
+                                              "label":  "Yesterday it was sunny, and right now it\u0027s raining!"
+                                          },
+                                          {
+                                              "label":  "Yesterday it is sunny, and right now it rains!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Yesterday -\u003e Past Simple (was); right now -\u003e Present Continuous (is raining)!"
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 18/20 • Ответь другу на звонок по телефону",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Mia",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "Hi, David! Are you busy? What are you doing?"
+                                            },
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Я как раз пишу письмо. Позвони мне позже!»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "I\u0027m just writing an email. Call me later!",
+                                               "I write email now. Call I later!",
+                                               "I am writeing email. Later!"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 19/20 • Преврати утверждение в вопрос прямо сейчас",
+                          "sourceSentence":  "She is wearing her new trainers.",
+                          "transformGoalRu":  "Сделай вопрос (Is...?)",
+                          "phraseTokens":  [
+                                               "Is",
+                                               "she",
+                                               "wearing",
+                                               "her",
+                                               "new",
+                                               "trainers?"
+                                           ],
+                          "extraTokens":  [
+                                              "Does",
+                                              "wear"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 20/20 • Финальный шаг Unit 13! Собери контраст",
+                          "questionText":  "Они обычно ходят пешком, но сегодня они едут на такси.",
+                          "phraseTokens":  [
+                                               "They",
+                                               "usually",
+                                               "walk,",
+                                               "but",
+                                               "today",
+                                               "they\u0027re",
+                                               "taking",
+                                               "a",
+                                               "taxi."
+                                           ],
+                          "extraTokens":  [
+                                              "walking,",
+                                              "take"
+                                          ]
+                      }
+                  ]
+    }
+]
