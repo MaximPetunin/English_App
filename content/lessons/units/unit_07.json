@@ -1,0 +1,3173 @@
+[
+    {
+        "id":  "U07-L01",
+        "order":  69,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+
+                          ],
+        "titleEn":  "Colors",
+        "titleRu":  "Цвета (11 базовых цветов)",
+        "subtitleRu":  "red, blue, green, yellow, black, white, grey, brown, orange, pink, purple",
+        "coreGoalRu":  "Уверенно называть 11 цветов, отличать grey от green и не добавлять -s к цвету",
+        "wordsCount":  11,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 6 ярких цветов",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🎨 Цвета • 1 из 2",
+                                             "titleRu":  "Основные цвета",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🔴",
+                                                                    "wordEn":  "red / blue",
+                                                                    "translationRu":  "красный / синий",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/red/ • /bluː/",
+                                                                    "exampleEn":  "A red cup, a blue bag.",
+                                                                    "ttsText":  "red. blue."
+                                                                },
+                                                                {
+                                                                    "badge":  "🟢",
+                                                                    "wordEn":  "green / yellow",
+                                                                    "translationRu":  "зелёный / жёлтый",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɡriːn/ • /ˈjeləʊ/",
+                                                                    "exampleEn":  "Green tea, a yellow taxi.",
+                                                                    "ttsText":  "green. yellow."
+                                                                },
+                                                                {
+                                                                    "badge":  "⚫",
+                                                                    "wordEn":  "black / white",
+                                                                    "translationRu":  "чёрный / белый",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/blæk/ • /waɪt/",
+                                                                    "exampleEn":  "A black phone, white paper.",
+                                                                    "noteRu":  "У цветов (как у всех прилагательных) НЕТ окончания -s!",
+                                                                    "ttsText":  "black. white."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи ещё 5 цветов (не путай grey и green!)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🌈 Цвета • 2 из 2",
+                                             "titleRu":  "Оттенки и ловушка grey vs green",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "⚪",
+                                                                    "wordEn":  "grey",
+                                                                    "translationRu":  "серый",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɡreɪ/",
+                                                                    "exampleEn":  "A grey laptop.",
+                                                                    "noteRu":  "grey (/ɡreɪ/) = серый • green (/ɡriːn/) = зелёный!",
+                                                                    "ttsText":  "grey"
+                                                                },
+                                                                {
+                                                                    "badge":  "🟤",
+                                                                    "wordEn":  "brown / orange",
+                                                                    "translationRu":  "коричневый / оранжевый",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/braʊn/ • /ˈɒrɪndʒ/",
+                                                                    "exampleEn":  "A brown table, an orange umbrella.",
+                                                                    "ttsText":  "brown. orange."
+                                                                },
+                                                                {
+                                                                    "badge":  "🌸",
+                                                                    "wordEn":  "pink / purple",
+                                                                    "translationRu":  "розовый / фиолетовый",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/pɪŋk/ • /ˈpɜːpl/",
+                                                                    "exampleEn":  "A pink watch, a purple book.",
+                                                                    "ttsText":  "pink. purple."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини цвета с переводом",
+                          "pairInstructionRu":  "Нажми на цвет слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "red",
+                                            "ru":  "красный"
+                                        },
+                                        {
+                                            "en":  "yellow",
+                                            "ru":  "жёлтый"
+                                        },
+                                        {
+                                            "en":  "green",
+                                            "ru":  "зелёный"
+                                        },
+                                        {
+                                            "en":  "blue",
+                                            "ru":  "синий"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вторую четвёрку цветов",
+                          "pairInstructionRu":  "Нажми на цвет слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "grey",
+                                            "ru":  "серый"
+                                        },
+                                        {
+                                            "en":  "brown",
+                                            "ru":  "коричневый"
+                                        },
+                                        {
+                                            "en":  "pink",
+                                            "ru":  "розовый"
+                                        },
+                                        {
+                                            "en":  "purple",
+                                            "ru":  "фиолетовый"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай и отличи grey от green!",
+                          "ttsText":  "grey",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "grey (серый)"
+                                          },
+                                          {
+                                              "label":  "green (зелёный)"
+                                          },
+                                          {
+                                              "label":  "brown (коричневый)"
+                                          },
+                                          {
+                                              "label":  "black (чёрный)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай цвет и выбери перевод",
+                          "ttsText":  "purple",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "фиолетовый"
+                                          },
+                                          {
+                                              "label":  "розовый"
+                                          },
+                                          {
+                                              "label":  "оранжевый"
+                                          },
+                                          {
+                                              "label":  "жёлтый"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели цвета на тёплые и нейтральные/холодные",
+                          "buckets":  [
+                                          "🔥 Тёплые (red, yellow...)",
+                                          "❄️ Холодные / базовые"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "red",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "blue",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "orange",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "grey",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "yellow",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "black",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «две красные сумки»?",
+                          "options":  [
+                                          {
+                                              "label":  "two red bags"
+                                          },
+                                          {
+                                              "label":  "two reds bags"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Цвет — это прилагательное, оно никогда не берёт окончание -s!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай описание вещей и выбери верную пару",
+                          "ttsText":  "I have a brown wallet and a white umbrella.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "коричневый кошелёк • белый зонт"
+                                          },
+                                          {
+                                              "label":  "чёрный кошелёк • серый зонт"
+                                          },
+                                          {
+                                              "label":  "синий кошелёк • жёлтый зонт"
+                                          },
+                                          {
+                                              "label":  "зелёный кошелёк • красный зонт"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «У моей сестры зелёная машина.»",
+                          "questionText":  "У моей сестры зелёная машина.",
+                          "phraseTokens":  [
+                                               "My",
+                                               "sister",
+                                               "has",
+                                               "a",
+                                               "green",
+                                               "car."
+                                           ],
+                          "extraTokens":  [
+                                              "greens",
+                                              "have"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L02",
+        "order":  70,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U07-L01"
+                          ],
+        "titleEn":  "Clothes",
+        "titleRu":  "Одежда (12 предметов)",
+        "subtitleRu":  "shirt, T-shirt, dress, skirt, coat, jacket, sweater, hat, jeans, trousers, shoes, trainers",
+        "coreGoalRu":  "12 слов об одежде и важное правило: парная одежда (jeans, trousers, shoes, trainers) — всегда множественное число!",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи верхнюю одежду и предметы в ед. числе (с a)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🧥 Одежда • 1 из 2",
+                                             "titleRu":  "Рубашки, платья и верхняя одежда",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "👔",
+                                                                    "wordEn":  "shirt / T-shirt",
+                                                                    "translationRu":  "рубашка / футболка",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ʃɜːt/ • /ˈtiː ʃɜːt/",
+                                                                    "exampleEn":  "A white shirt, a blue T-shirt.",
+                                                                    "ttsText":  "shirt. T-shirt."
+                                                                },
+                                                                {
+                                                                    "badge":  "👗",
+                                                                    "wordEn":  "dress / skirt",
+                                                                    "translationRu":  "платье / юбка",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/dres/ • /skɜːt/",
+                                                                    "exampleEn":  "A red dress, a black skirt.",
+                                                                    "ttsText":  "dress. skirt."
+                                                                },
+                                                                {
+                                                                    "badge":  "🧥",
+                                                                    "wordEn":  "coat / jacket",
+                                                                    "translationRu":  "пальто / куртка",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/kəʊt/ • /ˈdʒækɪt/",
+                                                                    "exampleEn":  "A warm coat, a green jacket.",
+                                                                    "ttsText":  "coat. jacket."
+                                                                },
+                                                                {
+                                                                    "badge":  "🧶",
+                                                                    "wordEn":  "sweater / hat",
+                                                                    "translationRu":  "свитер / шапка (шляпа)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈswetə/ • /hæt/",
+                                                                    "exampleEn":  "A grey sweater, a yellow hat.",
+                                                                    "ttsText":  "sweater. hat."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи «парную» одежду — ВСЕГДА во множественном числе!",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "👖 Одежда • 2 из 2",
+                                             "titleRu":  "jeans, trousers, shoes, trainers — БЕЗ артикля a!",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "👖",
+                                                                    "wordEn":  "jeans / trousers",
+                                                                    "translationRu":  "джинсы / брюки",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/dʒiːnz/ • /ˈtraʊzəz/",
+                                                                    "exampleEn":  "Blue jeans, black trousers.",
+                                                                    "noteRu":  "ВСЕГДА множественное число: These jeans ARE nice (НЕ a jeans!)",
+                                                                    "ttsText":  "jeans. trousers."
+                                                                },
+                                                                {
+                                                                    "badge":  "👞",
+                                                                    "wordEn":  "shoes",
+                                                                    "translationRu":  "туфли / обувь",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ʃuːz/",
+                                                                    "exampleEn":  "My brown shoes are new.",
+                                                                    "ttsText":  "shoes"
+                                                                },
+                                                                {
+                                                                    "badge":  "👟",
+                                                                    "wordEn":  "trainers",
+                                                                    "translationRu":  "кроссовки",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈtreɪnəz/",
+                                                                    "exampleEn":  "White trainers.",
+                                                                    "noteRu":  "В США часто говорят sneakers, в Британии — trainers.",
+                                                                    "ttsText":  "trainers"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини предметы одежды с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "coat",
+                                            "ru":  "пальто"
+                                        },
+                                        {
+                                            "en":  "jacket",
+                                            "ru":  "куртка"
+                                        },
+                                        {
+                                            "en":  "skirt",
+                                            "ru":  "юбка"
+                                        },
+                                        {
+                                            "en":  "sweater",
+                                            "ru":  "свитер"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вторую четвёрку одежды",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "shirt",
+                                            "ru":  "рубашка"
+                                        },
+                                        {
+                                            "en":  "trousers",
+                                            "ru":  "брюки"
+                                        },
+                                        {
+                                            "en":  "shoes",
+                                            "ru":  "туфли"
+                                        },
+                                        {
+                                            "en":  "trainers",
+                                            "ru":  "кроссовки"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай слово и выбери предмет одежды",
+                          "ttsText":  "sweater",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "свитер (sweater)"
+                                          },
+                                          {
+                                              "label":  "юбка (skirt)"
+                                          },
+                                          {
+                                              "label":  "рубашка (shirt)"
+                                          },
+                                          {
+                                              "label":  "кроссовки (trainers)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай описание и выбери верный комплект",
+                          "ttsText":  "A black jacket and blue jeans.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "чёрная куртка и синие джинсы"
+                                          },
+                                          {
+                                              "label":  "чёрное пальто и серые брюки"
+                                          },
+                                          {
+                                              "label":  "синяя куртка и чёрные туфли"
+                                          },
+                                          {
+                                              "label":  "коричневый свитер и синие джинсы"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи одежду: ставим «a» (ед. число) или «these ... are» (всегда мн. число)?",
+                          "buckets":  [
+                                          "1️⃣ Ед. число (a ...)",
+                                          "2️⃣ Парные — всегда мн. число (БЕЗ a)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "coat",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "jeans",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "dress",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "trousers",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "hat",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "trainers",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «синие джинсы»?",
+                          "options":  [
+                                          {
+                                              "label":  "blue jeans"
+                                          },
+                                          {
+                                              "label":  "a blue jeans"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "jeans и trousers — всегда множественное число, артикль a с ними запрещён!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в согласовании со словом trousers!",
+                          "sentenceTokens":  [
+                                                 "These",
+                                                 "black",
+                                                 "trousers",
+                                                 "is",
+                                                 "new."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "are",
+                                             "am",
+                                             "be"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "These black trousers are new."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Его новые кроссовки белые.»",
+                          "questionText":  "Его новые кроссовки белые.",
+                          "phraseTokens":  [
+                                               "His",
+                                               "new",
+                                               "trainers",
+                                               "are",
+                                               "white."
+                                           ],
+                          "extraTokens":  [
+                                              "is",
+                                              "a"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L03",
+        "order":  71,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+
+                          ],
+        "titleEn":  "Body Parts",
+        "titleRu":  "Части тела (12 слов)",
+        "subtitleRu":  "head, face, eye, ear, nose, mouth, hand, arm, finger, leg, foot (feet!), back",
+        "coreGoalRu":  "12 базовых частей тела + повторение исключения foot -\u003e feet",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи 6 слов для головы и лица",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🙂 Голова и лицо • 1 из 2",
+                                             "titleRu":  "Голова, глаза, уши, нос и рот",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🗣️",
+                                                                    "wordEn":  "head / face",
+                                                                    "translationRu":  "голова / лицо",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/hed/ • /feɪs/",
+                                                                    "exampleEn":  "A hat on my head.",
+                                                                    "ttsText":  "head. face."
+                                                                },
+                                                                {
+                                                                    "badge":  "👀",
+                                                                    "wordEn":  "eye / ear",
+                                                                    "translationRu":  "глаз / ухо",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/aɪ/ • /ɪə/",
+                                                                    "exampleEn":  "Blue eyes, two ears.",
+                                                                    "ttsText":  "eye. ear."
+                                                                },
+                                                                {
+                                                                    "badge":  "👃",
+                                                                    "wordEn":  "nose / mouth",
+                                                                    "translationRu":  "нос / рот",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/nəʊz/ • /maʊθ/",
+                                                                    "exampleEn":  "A small nose, open your mouth.",
+                                                                    "ttsText":  "nose. mouth."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи руки, ноги и спину (вспомни foot -\u003e feet!)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🏃 Тело • 2 из 2",
+                                             "titleRu":  "Руки, пальцы, ноги и спина",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "✋",
+                                                                    "wordEn":  "hand / arm",
+                                                                    "translationRu":  "кисть руки / рука (от плеча)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/hænd/ • /ɑːm/",
+                                                                    "exampleEn":  "My right hand, two strong arms.",
+                                                                    "noteRu":  "В английском рука целиком = arm, а ладонь/кисть = hand!",
+                                                                    "ttsText":  "hand. arm."
+                                                                },
+                                                                {
+                                                                    "badge":  "☝️",
+                                                                    "wordEn":  "finger / back",
+                                                                    "translationRu":  "палец руки / спина",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈfɪŋɡə/ • /bæk/",
+                                                                    "exampleEn":  "Ten fingers, my back.",
+                                                                    "ttsText":  "finger. back."
+                                                                },
+                                                                {
+                                                                    "badge":  "🦶",
+                                                                    "wordEn":  "leg / foot (feet)",
+                                                                    "translationRu":  "нога / стопа (стопы)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/leɡ/ • /fʊt/ -\u003e /fiːt/",
+                                                                    "exampleEn":  "Long legs, two big feet.",
+                                                                    "noteRu":  "Множественное число от foot — FEET (НЕ foots)!",
+                                                                    "ttsText":  "leg. foot. feet."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини части лица с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "head",
+                                            "ru":  "голова"
+                                        },
+                                        {
+                                            "en":  "eye",
+                                            "ru":  "глаз"
+                                        },
+                                        {
+                                            "en":  "ear",
+                                            "ru":  "ухо"
+                                        },
+                                        {
+                                            "en":  "mouth",
+                                            "ru":  "рот"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини части тела с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "hand",
+                                            "ru":  "кисть руки"
+                                        },
+                                        {
+                                            "en":  "arm",
+                                            "ru":  "рука (от плеча)"
+                                        },
+                                        {
+                                            "en":  "leg",
+                                            "ru":  "нога"
+                                        },
+                                        {
+                                            "en":  "back",
+                                            "ru":  "спина"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай слово и выбери перевод",
+                          "ttsText":  "mouth",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "рот (mouth)"
+                                          },
+                                          {
+                                              "label":  "нос (nose)"
+                                          },
+                                          {
+                                              "label":  "ухо (ear)"
+                                          },
+                                          {
+                                              "label":  "лицо (face)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай и выбери нужную часть тела",
+                          "ttsText":  "finger",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "палец руки"
+                                          },
+                                          {
+                                              "label":  "спина"
+                                          },
+                                          {
+                                              "label":  "стопа"
+                                          },
+                                          {
+                                              "label":  "глаз"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели части тела: на голове или ниже шеи?",
+                          "buckets":  [
+                                          "🙂 Голова и лицо",
+                                          "🏃 Тело, руки и ноги"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "eye",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "hand",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "nose",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "leg",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "ear",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "foot",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Спираль (Unit 3): как правильно сказать «большие ступни (ноги)»?",
+                          "options":  [
+                                          {
+                                              "label":  "big feet"
+                                          },
+                                          {
+                                              "label":  "big foots"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "foot — слово-исключение: one foot, two feet!"
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "На какую часть тела мы надеваем эту вещь?",
+                          "pairInstructionRu":  "Соедини предмет одежды с частью тела.",
+                          "pairs":  [
+                                        {
+                                            "en":  "hat",
+                                            "ru":  "head"
+                                        },
+                                        {
+                                            "en":  "shoes",
+                                            "ru":  "feet"
+                                        },
+                                        {
+                                            "en":  "trousers",
+                                            "ru":  "legs"
+                                        },
+                                        {
+                                            "en":  "watch",
+                                            "ru":  "arm / hand"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «У неё большие зелёные глаза.»",
+                          "questionText":  "У неё большие зелёные глаза.",
+                          "phraseTokens":  [
+                                               "She",
+                                               "has",
+                                               "got",
+                                               "big",
+                                               "green",
+                                               "eyes."
+                                           ],
+                          "extraTokens":  [
+                                              "have",
+                                              "a"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L04",
+        "order":  72,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U04-L02"
+                          ],
+        "titleEn":  "Shopping \u0026 Prices",
+        "titleRu":  "Покупки, размеры и оценка вещей",
+        "subtitleRu":  "cheap, expensive, nice, great, warm, light, size, price, euro, pound",
+        "coreGoalRu":  "10 слов для магазина, отличие cheap от free и мн. число валют (twenty pounds)",
+        "wordsCount":  10,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи прилагательные для описания вещей в магазине",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🛍️ Оценка вещей • 1 из 2",
+                                             "titleRu":  "Цена, качество и ощущения",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "💰",
+                                                                    "wordEn":  "cheap / expensive",
+                                                                    "translationRu":  "дешёвый / дорогой",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/tʃiːp/ • /ɪkˈspensɪv/",
+                                                                    "exampleEn":  "A cheap hat, an expensive coat.",
+                                                                    "noteRu":  "cheap = дешёвый (не бесплатный! Бесплатный = free).",
+                                                                    "ttsText":  "cheap. expensive."
+                                                                },
+                                                                {
+                                                                    "badge":  "⭐",
+                                                                    "wordEn":  "nice / great",
+                                                                    "translationRu":  "милый (хороший) / отличный",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/naɪs/ • /ɡreɪt/",
+                                                                    "exampleEn":  "A nice dress! Great trainers!",
+                                                                    "ttsText":  "nice. great."
+                                                                },
+                                                                {
+                                                                    "badge":  "🧥",
+                                                                    "wordEn":  "warm / light",
+                                                                    "translationRu":  "тёплый / лёгкий",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/wɔːm/ • /laɪt/",
+                                                                    "exampleEn":  "A warm sweater, a light jacket.",
+                                                                    "ttsText":  "warm. light."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи слова о размере, цене и валюте",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🏷️ Цена и размер • 2 из 2",
+                                             "titleRu":  "size, price, euro, pound",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📏",
+                                                                    "wordEn":  "size / price",
+                                                                    "translationRu":  "размер / цена",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/saɪz/ • /praɪs/",
+                                                                    "exampleEn":  "Size medium. A good price!",
+                                                                    "ttsText":  "size. price."
+                                                                },
+                                                                {
+                                                                    "badge":  "💶",
+                                                                    "wordEn":  "euro / euros",
+                                                                    "translationRu":  "евро",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈjʊərəʊ/",
+                                                                    "exampleEn":  "Fifteen euros (€15).",
+                                                                    "noteRu":  "После числа больше 1 добавляем -s: twenty euros!",
+                                                                    "ttsText":  "euro. twenty euros."
+                                                                },
+                                                                {
+                                                                    "badge":  "💷",
+                                                                    "wordEn":  "pound / pounds",
+                                                                    "translationRu":  "фунт стерлингов",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/paʊnd/",
+                                                                    "exampleEn":  "Forty pounds (£40).",
+                                                                    "noteRu":  "НЕ «five pound» — всегда «five pounds»!",
+                                                                    "ttsText":  "pound. forty pounds."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини слова магазина с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "cheap",
+                                            "ru":  "дешёвый"
+                                        },
+                                        {
+                                            "en":  "expensive",
+                                            "ru":  "дорогой"
+                                        },
+                                        {
+                                            "en":  "warm",
+                                            "ru":  "тёплый"
+                                        },
+                                        {
+                                            "en":  "light",
+                                            "ru":  "лёгкий"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ещё 4 слова о покупках",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "size",
+                                            "ru":  "размер"
+                                        },
+                                        {
+                                            "en":  "price",
+                                            "ru":  "цена"
+                                        },
+                                        {
+                                            "en":  "great",
+                                            "ru":  "отличный"
+                                        },
+                                        {
+                                            "en":  "pound",
+                                            "ru":  "фунт"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай ценник и выбери правильную сумму",
+                          "ttsText":  "This warm jacket is thirty-five pounds.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "£35 (тёплая куртка)"
+                                          },
+                                          {
+                                              "label":  "£53 (лёгкая куртка)"
+                                          },
+                                          {
+                                              "label":  "€35 (пальто)"
+                                          },
+                                          {
+                                              "label":  "£30 (свитер)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай отзыв о туфлях и выбери смысл",
+                          "ttsText":  "These shoes are light and cheap.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "лёгкие и дешёвые"
+                                          },
+                                          {
+                                              "label":  "тёплые и дорогие"
+                                          },
+                                          {
+                                              "label":  "большие и дорогие"
+                                          },
+                                          {
+                                              "label":  "старые и маленькие"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели слова: оценка вещи (прилагательное) или данные ценника (существительное)?",
+                          "buckets":  [
+                                          "✨ Какая вещь?",
+                                          "🏷️ Ценник и валюта"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "expensive",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "price",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "warm",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "size",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "cheap",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "euros",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно написать «20 фунтов»?",
+                          "options":  [
+                                          {
+                                              "label":  "twenty pounds"
+                                          },
+                                          {
+                                              "label":  "twenty pound"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После любого числа кроме 1 ставим множественное число: twenty pounds, ten euros!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в ценнике!",
+                          "sentenceTokens":  [
+                                                 "That",
+                                                 "nice",
+                                                 "coat",
+                                                 "is",
+                                                 "sixty",
+                                                 "euro."
+                                             ],
+                          "errorTokenIndex":  5,
+                          "fixOptions":  [
+                                             "euros.",
+                                             "a euro.",
+                                             "euroes."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "That nice coat is sixty euros."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Этот тёплый свитер недорогой (дешёвый).»",
+                          "questionText":  "Этот тёплый свитер дешёвый.",
+                          "phraseTokens":  [
+                                               "This",
+                                               "warm",
+                                               "sweater",
+                                               "is",
+                                               "cheap."
+                                           ],
+                          "extraTokens":  [
+                                              "are",
+                                              "free."
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L05",
+        "order":  73,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U04-L03",
+                              "U07-L04"
+                          ],
+        "titleEn":  "Intensifiers: very \u0026 really",
+        "titleRu":  "Усилители very и really",
+        "subtitleRu":  "It\u0027s very expensive • a really nice jacket • почему НЕЛЬЗЯ «I very like it»!",
+        "coreGoalRu":  "Ставить very и really перед прилагательными и использовать только really перед глаголом like",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри в диалоге, как работают слова very и really",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🔥 Усилители • very / really",
+                                             "titleRu":  "Примеряем куртку",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Look at this jacket! It\u0027s really nice!",
+                                                                       "textRu":  "Посмотри на эту куртку! Она правда классная!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, it\u0027s a very warm jacket. What\u0027s the price?",
+                                                                       "textRu":  "Да, это очень тёплая куртка. Какая цена?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Ninety pounds! Oh, it\u0027s very expensive, but I really like it.",
+                                                                       "textRu":  "90 фунтов! Ой, она очень дорогая, но она мне правда нравится."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни место very и really в схеме LEGO",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Место усилителя",
+                                             "titleRu":  "very / really всегда стоят ПЕРЕД прилагательным!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "После be",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "It is",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто/что"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "very / really",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "усилитель"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "expensive.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "прилагательное"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "These shoes are really cheap. The coat is very warm.",
+                                                                      "translationRu":  "Эти туфли правда дешёвые. Пальто очень тёплое."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Внутри фразы с a/an",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "a",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "артикль"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "very / really",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "усилитель"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "nice",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "прилаг."
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "jacket",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "сущ."
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "It is a really nice hat. He has a very fast car.",
+                                                                      "translationRu":  "Это правда классная шапка. У него очень быстрая машина.",
+                                                                      "noteRu":  "Артикль a/an стоит в САМОМ начале, перед very/really!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Главная ловушка: с глаголом like работает really, а НЕ very!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: I very like ❌",
+                                             "titleRu":  "Перед глаголом like ставим REALLY!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I very like this dress.",
+                                                               "rightEn":  "I really like this dress.",
+                                                               "reasonRu":  "Слово very дружит только с прилагательными (very nice), но НЕ с глаголами! Перед like всегда ставь really."
+                                                           },
+                                                           {
+                                                               "wrongEn":  "It is very a good price.",
+                                                               "rightEn":  "It is a very good price.",
+                                                               "reasonRu":  "Артикль a/an всегда идёт ПЕРЕД very/really!"
+                                                           }
+                                                       ],
+                                             "tipRu":  "Прилагательное -\u003e very / really. Глагол (like, want) -\u003e ТОЛЬКО really!"
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильную фразу для «Мне очень нравится эта рубашка»:",
+                          "options":  [
+                                          {
+                                              "label":  "I really like this shirt."
+                                          },
+                                          {
+                                              "label":  "I very like this shirt."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед глаголом like можно ставить really (или в конце very much), но НЕ very!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Куда ставим артикль a во фразе «очень тёплое пальто»?",
+                          "options":  [
+                                          {
+                                              "label":  "a very warm coat"
+                                          },
+                                          {
+                                              "label":  "very a warm coat"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Порядок всегда: артикль (a) -\u003e усилитель (very) -\u003e прилагательное (warm) -\u003e вещь (coat)!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Где можно поставить VERY, а где подходит только REALLY (перед глаголом)?",
+                          "buckets":  [
+                                          "✅ Можно VERY (прилагательное)",
+                                          "🚫 Только REALLY (глагол)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ expensive",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ like it",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ warm",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ want these shoes",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ fast",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ love pizza",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь very и really в правильные пропуски!",
+                          "questionText":  "I ___ like these trainers — they are ___ light and cheap!",
+                          "gapAnswers":  [
+                                             "really",
+                                             "very"
+                                         ],
+                          "wordBank":  [
+                                           "really",
+                                           "very",
+                                           "a",
+                                           "much"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку перед глаголом like!",
+                          "sentenceTokens":  [
+                                                 "My",
+                                                 "sister",
+                                                 "very",
+                                                 "likes",
+                                                 "that",
+                                                 "pink",
+                                                 "dress."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "really",
+                                             "good",
+                                             "nice"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "My sister really likes that pink dress."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Это правда хорошая цена.»",
+                          "questionText":  "Это правда хорошая цена.",
+                          "phraseTokens":  [
+                                               "It\u0027s",
+                                               "a",
+                                               "really",
+                                               "good",
+                                               "price."
+                                           ],
+                          "extraTokens":  [
+                                              "very",
+                                              "an"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Эти синие джинсы очень дорогие.»",
+                          "questionText":  "Эти синие джинсы очень дорогие.",
+                          "phraseTokens":  [
+                                               "These",
+                                               "blue",
+                                               "jeans",
+                                               "are",
+                                               "very",
+                                               "expensive."
+                                           ],
+                          "extraTokens":  [
+                                              "is",
+                                              "a"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L06",
+        "order":  74,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L07",
+                              "U06-L02"
+                          ],
+        "titleEn":  "Object Pronouns",
+        "titleRu":  "Объектные местоимения (me, him, her, it, us, them)",
+        "subtitleRu":  "Кто действует (I, he, they) -\u003e На кого направлено действие (me, him, them)!",
+        "coreGoalRu":  "Уверенно использовать me, you, him, her, it, us, them после глаголов и предлогов",
+        "wordsCount":  7,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как меняются местоимения ПОСЛЕ глагола",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🎯 Объектные местоимения",
+                                             "titleRu":  "Обсуждаем покупки и друзей",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Mia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Do you like this coat? I really want it!",
+                                                                       "textRu":  "Тебе нравится это пальто? Я правда хочу его!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Liam",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, and look at those trainers! Do you like them?",
+                                                                       "textRu":  "Да, а посмотри на те кроссовки! Они тебе нравятся?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Sure! Call me at six, and meet us at the shop!",
+                                                                       "textRu":  "Конечно! Позвони мне в шесть и встреть нас в магазине!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи таблицу превращений в удобной схеме LEGO",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 До глагола -\u003e После глагола",
+                                             "titleRu":  "Подлежащее + Глагол + Объект!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Единственное число",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I -\u003e me",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "я -\u003e меня/мне"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "he -\u003e him",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "он -\u003e его/ему"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "she -\u003e her",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "она -\u003e её/ей"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "it -\u003e it",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "оно -\u003e его"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "She knows him. He calls her. I like it.",
+                                                                      "translationRu":  "Она знает его. Он звонит ей. Мне это нравится.",
+                                                                      "noteRu":  "you и it не меняются!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Множественное число",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "we -\u003e us",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "мы -\u003e нас/нам"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "you -\u003e you",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "вы -\u003e вас/вам"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "they -\u003e them",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "они -\u003e их/им"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Meet us at seven. I want them (these shoes).",
+                                                                      "translationRu":  "Встреть нас в семь. Я хочу их (эти туфли).",
+                                                                      "noteRu":  "Для джинсов/туфель (jeans, shoes) всегда THEM!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не ставь I / he / she / they после глагола!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка местоимений",
+                                             "titleRu":  "После глагола — ТОЛЬКО объектная форма!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I like they. / Call I at six.",
+                                                               "rightEn":  "I like them. / Call me at six.",
+                                                               "reasonRu":  "they и I умеют стоять только в начале (кто делает), а после глагола нужны them и me!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "I like these jeans. I want it.",
+                                                               "rightEn":  "I like these jeans. I want them.",
+                                                               "reasonRu":  "jeans и shoes — множественное число, поэтому заменяем их на THEM, а не it!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини «кто делает» с формой ПОСЛЕ глагола",
+                          "pairInstructionRu":  "Нажми на местоимение слева, затем на его объектную пару справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "I",
+                                            "ru":  "me"
+                                        },
+                                        {
+                                            "en":  "he",
+                                            "ru":  "him"
+                                        },
+                                        {
+                                            "en":  "we",
+                                            "ru":  "us"
+                                        },
+                                        {
+                                            "en":  "they",
+                                            "ru":  "them"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильную фразу для «Он знает её»:",
+                          "options":  [
+                                          {
+                                              "label":  "He knows her."
+                                          },
+                                          {
+                                              "label":  "He knows she."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После глагола knows ставим объектную форму her!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Речь про кроссовки (these trainers): «Мне они нравятся!»",
+                          "options":  [
+                                          {
+                                              "label":  "I like them!"
+                                          },
+                                          {
+                                              "label":  "I like it!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "trainers — множественное число -\u003e заменяем словом them!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи: в НАЧАЛО фразы (кто делает) или ПОСЛЕ глагола?",
+                          "buckets":  [
+                                          "🟢 До глагола (Subject)",
+                                          "🔵 После глагола (Object)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "he",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "him",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "we",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "us",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "they",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "them",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни пропуски объектными местоимениями (him / us / it)",
+                          "questionText":  "Tom is my friend — I often meet ___. Look at that hat — I really like ___!",
+                          "gapAnswers":  [
+                                             "him",
+                                             "it"
+                                         ],
+                          "wordBank":  [
+                                           "him",
+                                           "it",
+                                           "he",
+                                           "them"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь местоимение после глагола!",
+                          "sentenceTokens":  [
+                                                 "These",
+                                                 "shoes",
+                                                 "are",
+                                                 "great,",
+                                                 "I",
+                                                 "want",
+                                                 "they!"
+                                             ],
+                          "errorTokenIndex":  6,
+                          "fixOptions":  [
+                                             "them!",
+                                             "it!",
+                                             "us!"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "These shoes are great, I want them!"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Позвони мне в семь часов.»",
+                          "questionText":  "Позвони мне в семь часов.",
+                          "phraseTokens":  [
+                                               "Call",
+                                               "me",
+                                               "at",
+                                               "seven",
+                                               "o\u0027clock."
+                                           ],
+                          "extraTokens":  [
+                                              "I",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L07",
+        "order":  75,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L08"
+                          ],
+        "titleEn":  "Conjunctions: and \u0026 but",
+        "titleRu":  "Союзы and (и) и but (но)",
+        "subtitleRu":  "Сложение мыслей (+) через and • Контраст (+ / –) через but",
+        "coreGoalRu":  "Осознанно соединять две простые мысли с помощью and и but",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как and объединяет плюсы, а but показывает контраст",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🔗 Связки • and / but",
+                                             "titleRu":  "and = «плюс ещё» • but = «контраст / но»",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "AND (сложение +)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "nice / cheap",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "факт 1 (+)"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "and",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "и"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "warm",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "факт 2 (+)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "This sweater is warm and cheap. It is red and black.",
+                                                                      "translationRu":  "Этот свитер тёплый и дешёвый. Он красный и чёрный."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "BUT (контраст + / –)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I like this coat,",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "плюс (+)"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "but",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "но"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "it\u0027s expensive.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "минус (–)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I like this coat, but it\u0027s expensive. He works hard, but he likes it.",
+                                                                      "translationRu":  "Мне нравится это пальто, но оно дорогое. Он много работает, но ему это нравится.",
+                                                                      "noteRu":  "Когда первая часть про «+», а вторая про «–» (или наоборот) — нужен BUT!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери союз: \"This dress is very nice, ___ it is expensive.\"",
+                          "options":  [
+                                          {
+                                              "label":  "but"
+                                          },
+                                          {
+                                              "label":  "and"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Красивое (+), дорогое (–) -\u003e контраст, значит but!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери союз: \"My jacket is warm ___ light.\"",
+                          "options":  [
+                                          {
+                                              "label":  "and"
+                                          },
+                                          {
+                                              "label":  "but"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Оба качества хорошие (+) -\u003e складываем через and!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери союз: \"She speaks Spanish, ___ she doesn\u0027t speak French.\"",
+                          "options":  [
+                                          {
+                                              "label":  "but"
+                                          },
+                                          {
+                                              "label":  "and"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Утверждение + отрицание -\u003e контраст, ставим but!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "В какую пару просится AND, а в какую BUT?",
+                          "buckets":  [
+                                          "➕ AND (в одну сторону)",
+                                          "⚡ BUT (контраст)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "red ___ white",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "nice ___ expensive",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "fast ___ new",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "old ___ very good",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "tea ___ coffee",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I like it, ___ I don\u0027t buy it",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Подбери логичное продолжение для каждой фразы",
+                          "pairInstructionRu":  "Нажми на начало фразы слева, затем на её концовку справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "These shoes are cheap",
+                                            "ru":  "and very light."
+                                        },
+                                        {
+                                            "en":  "I like these jeans,",
+                                            "ru":  "but they are small."
+                                        },
+                                        {
+                                            "en":  "He lives in Rome",
+                                            "ru":  "and works in a cafe."
+                                        },
+                                        {
+                                            "en":  "She has a car,",
+                                            "ru":  "but she usually walks."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь and и but в одном описании куртки",
+                          "questionText":  "The jacket is green ___ warm, ___ the price is high!",
+                          "gapAnswers":  [
+                                             "and",
+                                             "but"
+                                         ],
+                          "wordBank":  [
+                                           "and",
+                                           "but",
+                                           "or",
+                                           "on"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Здесь явный контраст — замени неверный союз!",
+                          "sentenceTokens":  [
+                                                 "He",
+                                                 "likes",
+                                                 "coffee,",
+                                                 "and",
+                                                 "he",
+                                                 "never",
+                                                 "drinks",
+                                                 "it",
+                                                 "at",
+                                                 "night."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "but",
+                                             "too",
+                                             "very"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "He likes coffee, but he never drinks it at night."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Он старый, но очень быстрый.»",
+                          "questionText":  "Он старый, но очень быстрый.",
+                          "phraseTokens":  [
+                                               "It\u0027s",
+                                               "old,",
+                                               "but",
+                                               "it\u0027s",
+                                               "very",
+                                               "fast."
+                                           ],
+                          "extraTokens":  [
+                                              "and",
+                                              "are"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Мне нравятся эти туфли, но они дорогие.»",
+                          "questionText":  "Мне нравятся эти туфли, но они дорогие.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "like",
+                                               "these",
+                                               "shoes,",
+                                               "but",
+                                               "they\u0027re",
+                                               "expensive."
+                                           ],
+                          "extraTokens":  [
+                                              "and",
+                                              "it\u0027s"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L08",
+        "order":  76,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U07-L07"
+                          ],
+        "titleEn":  "Conjunction: because",
+        "titleRu":  "Союз because (потому что)",
+        "subtitleRu":  "Объясняем причину: I wear a coat because it\u0027s cold • отличие от and / but",
+        "coreGoalRu":  "Давать причину через because + подлежащее + глагол (без лишнего of)",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы объясняем причину в обычном диалоге",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "💡 Причина • because",
+                                             "titleRu":  "Почему ты это покупаешь?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Clara",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Why do you wear a sweater today?",
+                                                                       "textRu":  "Почему ты сегодня в свитере?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Ben",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Because it\u0027s cold! And I like it because it\u0027s warm.",
+                                                                       "textRu":  "Потому что холодно! И он мне нравится, потому что он тёплый."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Clara",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "I buy these trainers because they\u0027re cheap and light.",
+                                                                       "textRu":  "Я покупаю эти кроссовки, потому что они дешёвые и лёгкие."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Схема LEGO: Действие + because + Причина (подлежащее + глагол)",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Причина с because",
+                                             "titleRu":  "Результат + because + полная фраза причины",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Схема причины",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I buy these shoes",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "действие"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "because",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "потому что"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "they\u0027re cheap.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "причина"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "She wears a coat because it\u0027s cold. He walks because he lives near work.",
+                                                                      "translationRu":  "Она носит пальто, потому что холодно. Он ходит пешком, потому что живёт рядом с работой."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Три союза вместе",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "and",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "и (+)"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "but",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "но (контраст)"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "because",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "потому что (причина)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "It\u0027s warm and light, but I don\u0027t buy it because it\u0027s expensive.",
+                                                                      "translationRu":  "Оно тёплое и лёгкое, но я его не покупаю, потому что оно дорогое."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не добавляй лишнее «of» перед целым предложением!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: because vs because of",
+                                             "titleRu":  "Перед предложением (с глаголом) — просто because!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I wear a coat because of it\u0027s cold.",
+                                                               "rightEn":  "I wear a coat because it\u0027s cold.",
+                                                               "reasonRu":  "Если дальше есть подлежащее и глагол (it is cold), пишем только because — БЕЗ of!"
+                                                           }
+                                                       ],
+                                             "tipRu":  "Отвечая на вопрос «Why?» (Почему?), начинай с Because...!"
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильный союз: \"I buy this hat ___ it is warm.\"",
+                          "options":  [
+                                          {
+                                              "label":  "because"
+                                          },
+                                          {
+                                              "label":  "but"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Объясняем причину покупки -\u003e because!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой вариант грамматически верный?",
+                          "options":  [
+                                          {
+                                              "label":  "She likes black because it\u0027s nice."
+                                          },
+                                          {
+                                              "label":  "She likes black because of it\u0027s nice."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После because идёт целое предложение (it is nice), поэтому of не нужен!"
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини действие с его причиной!",
+                          "pairInstructionRu":  "Нажми на действие слева, затем на причину справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "I wear a coat",
+                                            "ru":  "because it\u0027s cold."
+                                        },
+                                        {
+                                            "en":  "We go by metro",
+                                            "ru":  "because it\u0027s fast."
+                                        },
+                                        {
+                                            "en":  "I don\u0027t buy this bag",
+                                            "ru":  "because it\u0027s expensive."
+                                        },
+                                        {
+                                            "en":  "Tom gets up at six",
+                                            "ru":  "because he starts work at seven."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери нужную связку: BUT (контраст) или BECAUSE (причина)?",
+                          "buckets":  [
+                                          "⚡ BUT (контраст)",
+                                          "💡 BECAUSE (причина)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I like it, ___ it is expensive.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I buy it ___ it is cheap.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "He has a car, ___ he walks.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "He walks ___ he lives near work.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "It is old, ___ it works well.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I wear trainers ___ they are light.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни оба союза: but и because!",
+                          "questionText":  "I like those trousers, ___ I don\u0027t buy them ___ they are very expensive.",
+                          "gapAnswers":  [
+                                             "but",
+                                             "because"
+                                         ],
+                          "wordBank":  [
+                                           "but",
+                                           "because",
+                                           "and",
+                                           "so"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь неверный союз в объяснении причины!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "like",
+                                                 "this",
+                                                 "shop",
+                                                 "for",
+                                                 "the",
+                                                 "prices",
+                                                 "are",
+                                                 "good."
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "because",
+                                             "but",
+                                             "very"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We like this shop because the prices are good."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я ношу куртку, потому что холодно.»",
+                          "questionText":  "Я ношу куртку, потому что холодно.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "wear",
+                                               "a",
+                                               "jacket",
+                                               "because",
+                                               "it\u0027s",
+                                               "cold."
+                                           ],
+                          "extraTokens":  [
+                                              "but",
+                                              "of"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L09",
+        "order":  77,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "phonetics",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U07-L02",
+                              "U02-L01"
+                          ],
+        "titleEn":  "Stress: Clothes \u0026 Prices",
+        "titleRu":  "Фонетика: ударение в одежде и цены на слух",
+        "subtitleRu":  "JACKet • SWEAter • TROUsers • exPENsive • цены £15.50 vs £50.15",
+        "coreGoalRu":  "Правильно ставить ударение в словах об одежде и точно различать цены на слух",
+        "wordsCount":  8,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Послушай ударные слоги в словах одежды и ценах!",
+                          "theoryCard":  {
+                                             "kind":  "phonetics_lab",
+                                             "badgeRu":  "🎧 Фонетика • Ударение и цены",
+                                             "titleRu":  "Куда падает ударение и как звучат ценники",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🧥",
+                                                                    "wordEn":  "JACKet • SWEAter • TROUsers",
+                                                                    "translationRu":  "ударение на 1-й слог!",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈdʒækɪt/ • /ˈswetə/ • /ˈtraʊzəz/",
+                                                                    "ttsText":  "jacket. sweater. trousers."
+                                                                },
+                                                                {
+                                                                    "badge":  "💎",
+                                                                    "wordEn":  "exPENsive",
+                                                                    "translationRu":  "ударение на 2-й слог (-ПЕН-)!",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɪkˈspensɪv/",
+                                                                    "exampleEn":  "НЕ «ЭКСпенсив», а «икс-ПЕН-сив»!",
+                                                                    "ttsText":  "expensive"
+                                                                },
+                                                                {
+                                                                    "badge":  "💷",
+                                                                    "wordEn":  "£15.50 vs £50.15",
+                                                                    "translationRu":  "fifteen pounds fifty • fifty pounds fifteen",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "fifTEEN vs FIFty",
+                                                                    "ttsText":  "fifteen pounds fifty. fifty pounds fifteen."
+                                                                }
+                                                            ],
+                                             "tipRu":  "На ценниках сначала называют фунты/евро, а потом копейки/пенсы: fourteen pounds fifty (£14.50)!"
+                                         }
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай цену и выбери точный ценник (не перепутай 15 и 50!)",
+                          "ttsText":  "Fifteen pounds fifty, please.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "£15.50"
+                                          },
+                                          {
+                                              "label":  "£50.15"
+                                          },
+                                          {
+                                              "label":  "£50.50"
+                                          },
+                                          {
+                                              "label":  "£15.15"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай цену куртки и выбери её",
+                          "ttsText":  "That jacket is forty pounds ninety.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "£40.90"
+                                          },
+                                          {
+                                              "label":  "£14.90"
+                                          },
+                                          {
+                                              "label":  "£40.19"
+                                          },
+                                          {
+                                              "label":  "£14.19"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай цену в евро и выбери нужную карточку",
+                          "ttsText":  "Thirteen euros thirty.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "€13.30"
+                                          },
+                                          {
+                                              "label":  "€30.13"
+                                          },
+                                          {
+                                              "label":  "€30.30"
+                                          },
+                                          {
+                                              "label":  "€13.13"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "На какой слог падает ударение в слове expensive?",
+                          "options":  [
+                                          {
+                                              "label":  "ex-PEN-sive (2-й слог)"
+                                          },
+                                          {
+                                              "label":  "EX-pen-sive (1-й слог)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Правильное ударение — на второй слог: exPENsive /ɪkˈspensɪv/!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно читается слово sweater (свитер)?",
+                          "options":  [
+                                          {
+                                              "label":  "/ˈswetə/ (СВЭ-тэ)"
+                                          },
+                                          {
+                                              "label":  "/ˈswiːtə/ (СВИ-тэ)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Буквы ea в слове sweater читаются коротко /e/: СВЭ-тэ!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Распредели слова по ударному слогу: 1-й слог или 2-й слог?",
+                          "buckets":  [
+                                          "1️⃣ Ударение на 1-й слог",
+                                          "2️⃣ Ударение на 2-й слог"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "JACKet",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "exPENsive",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "SWEAter",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "beCAUSE",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "TROUsers",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "hoTEL",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай диалог у кассы и определи общую сумму",
+                          "ttsText":  "The T-shirt is eighteen euros and the hat is twelve euros. Thirty euros total!",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "€30 (18 + 12)"
+                                          },
+                                          {
+                                              "label":  "€80 (60 + 20)"
+                                          },
+                                          {
+                                              "label":  "€20 (10 + 10)"
+                                          },
+                                          {
+                                              "label":  "€13 (8 + 5)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ценники с их прочтением",
+                          "pairInstructionRu":  "Нажми на ценник слева, затем на слова справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "£14.50",
+                                            "ru":  "fourteen pounds fifty"
+                                        },
+                                        {
+                                            "en":  "£40.15",
+                                            "ru":  "forty pounds fifteen"
+                                        },
+                                        {
+                                            "en":  "€19.20",
+                                            "ru":  "nineteen euros twenty"
+                                        },
+                                        {
+                                            "en":  "€90.00",
+                                            "ru":  "ninety euros"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу и выбери, про какую вещь говорят",
+                          "ttsText":  "These trainers are really comfortable and only twenty-nine pounds!",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "кроссовки за £29"
+                                          },
+                                          {
+                                              "label":  "брюки за £92"
+                                          },
+                                          {
+                                              "label":  "свитер за £29"
+                                          },
+                                          {
+                                              "label":  "туфли за £19"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L10",
+        "order":  78,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "function",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U07-L04",
+                              "U07-L06",
+                              "U07-L08"
+                          ],
+        "titleEn":  "At the Clothes Shop",
+        "titleRu":  "В магазине одежды",
+        "subtitleRu":  "How much is this / are these? • This one, please. • Here you are. • By card or cash?",
+        "coreGoalRu":  "Вести базовый диалог покупки одежды: спросить цену, выбрать вещь и оплатить",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри живой диалог покупателя и продавца в магазине",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🛍️ Диалог • Магазин одежды",
+                                             "titleRu":  "Покупаем куртку",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Excuse me, how much is this blue jacket?",
+                                                                       "textRu":  "Извините, сколько стоит эта синяя куртка?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "It\u0027s forty pounds.",
+                                                                       "textRu":  "Она стоит сорок фунтов."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Great, I really like it! This one, please.",
+                                                                       "textRu":  "Отлично, мне она правда нравится! Вот эту, пожалуйста."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "By card or cash? — Here you are!",
+                                                                       "textRu":  "Картой или наличными? — Вот, пожалуйста (держите)!"
+                                                                   }
+                                                               ],
+                                             "tipRu":  "Для одной вещи: How much IS THIS...? Для пары/мн. числа (jeans, shoes): How much ARE THESE...?"
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни 2 важные ловушки у кассы!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки в магазине",
+                                             "titleRu":  "is this vs are these • Here you are = «Вот, держите»",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "How much is these jeans?",
+                                                               "rightEn":  "How much are these jeans?",
+                                                               "reasonRu":  "Джинсы, туфли и кроссовки — множественное число, поэтому ВСЕГДА are these!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "Получая покупку, сказать «Here you are»",
+                                                               "rightEn":  "Сказать «Thank you!»",
+                                                               "reasonRu":  "Here you are говорит тот, кто ПРОТЯГИВАЕТ вещь или деньги («Вот, возьмите»)!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Спрашиваем цену кроссовок (trainers): как правильно?",
+                          "options":  [
+                                          {
+                                              "label":  "How much are these trainers?"
+                                          },
+                                          {
+                                              "label":  "How much is this trainers?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "trainers — множественное число -\u003e How much are these trainers?"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Продавец протягивает тебе пакет и говорит «Here you are!» Что ты отвечаешь?",
+                          "options":  [
+                                          {
+                                              "label":  "Thank you! Goodbye!"
+                                          },
+                                          {
+                                              "label":  "Here you are!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Here you are = «Вот, держите». В ответ вежливо благодарим: Thank you!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай продавца и выбери его вопрос",
+                          "ttsText":  "Forty-five pounds, please. By card or cash?",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "£45 • картой или наличными?"
+                                          },
+                                          {
+                                              "label":  "£54 • какой у вас размер?"
+                                          },
+                                          {
+                                              "label":  "£45 • какой цвет вам нравится?"
+                                          },
+                                          {
+                                              "label":  "£15 • пакет нужен?"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Спроси у продавца, сколько стоит этот зелёный свитер",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Sofia",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Спроси цену этого зелёного свитера",
+                                                "isMissing":  true
+                                            },
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "It\u0027s twenty-five pounds."
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Excuse me, how much is this green sweater?",
+                                               "Excuse me, how much are this green sweater?",
+                                               "How many is this green sweater?"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Выбери вежливый ответ продавцу: «Мне они нравятся! Картой, пожалуйста.»",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Liam",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Those brown shoes are thirty pounds. By card or cash?"
+                                            },
+                                            {
+                                                "speakerName":  "Kate",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Мне они нравятся! Картой, пожалуйста.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "I really like them! By card, please.",
+                                               "I very like it! In card, please.",
+                                               "I like they! Cash card, please."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини реплики в магазине с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "How much is this?",
+                                            "ru":  "Сколько это стоит?"
+                                        },
+                                        {
+                                            "en":  "This one, please.",
+                                            "ru":  "Вот эту (вещь), пожалуйста."
+                                        },
+                                        {
+                                            "en":  "Here you are.",
+                                            "ru":  "Вот, возьмите / держите."
+                                        },
+                                        {
+                                            "en":  "By card, please.",
+                                            "ru":  "Картой, пожалуйста."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь вопрос о цене джинсов!",
+                          "sentenceTokens":  [
+                                                 "Excuse",
+                                                 "me,",
+                                                 "how",
+                                                 "much",
+                                                 "is",
+                                                 "these",
+                                                 "jeans?"
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "are",
+                                             "do",
+                                             "does"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Excuse me, how much are these jeans?"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Мне нравится это пальто, но оно дорогое.»",
+                          "questionText":  "Мне нравится это пальто, но оно дорогое.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "like",
+                                               "this",
+                                               "coat,",
+                                               "but",
+                                               "it\u0027s",
+                                               "expensive."
+                                           ],
+                          "extraTokens":  [
+                                              "very",
+                                              "and"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U07-L11",
+        "order":  79,
+        "unitId":  "unit_07",
+        "unitNumber":  7,
+        "kind":  "review",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U07-L10"
+                          ],
+        "titleEn":  "Checkpoint Unit 7",
+        "titleRu":  "Финальный чек-поинт Unit 7 (20 заданий)",
+        "subtitleRu":  "Цвета, одежда, части тела, very/really, объектные местоимения, and/but/because + магазин",
+        "coreGoalRu":  "Закрепить все темы Unit 7 на 20 разноформатных заданиях со спиралью из Units 1–6",
+        "wordsCount":  20,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Повтори главную шпаргалку Unit 7 перед 20 заданиями!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🏆 Шпаргалка Unit 7",
+                                             "titleRu":  "Одежда, усилители, местоимения и союзы",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Одежда + усилители",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "a really nice coat",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "ед. ч."
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "blue jeans / shoes",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "всегда мн. ч.!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "I really like it",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "НЕ very like!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "How much is this hat? / How much are these shoes?",
+                                                                      "translationRu":  "Валюты во мн. ч.: twenty pounds, ten euros."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Местоимения + союзы",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "me / him / her / it / us / them",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "после глагола"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "and / but / because",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "связки"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I like these trainers, but I don\u0027t buy them because they\u0027re expensive.",
+                                                                      "translationRu":  "foot -\u003e feet • grey = серый, green = зелёный!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 1/20 • Соедини цвета с переводом",
+                          "pairInstructionRu":  "Нажми на цвет слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "grey",
+                                            "ru":  "серый"
+                                        },
+                                        {
+                                            "en":  "purple",
+                                            "ru":  "фиолетовый"
+                                        },
+                                        {
+                                            "en":  "brown",
+                                            "ru":  "коричневый"
+                                        },
+                                        {
+                                            "en":  "yellow",
+                                            "ru":  "жёлтый"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 2/20 • Соедини одежду с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "coat",
+                                            "ru":  "пальто"
+                                        },
+                                        {
+                                            "en":  "skirt",
+                                            "ru":  "юбка"
+                                        },
+                                        {
+                                            "en":  "trousers",
+                                            "ru":  "брюки"
+                                        },
+                                        {
+                                            "en":  "trainers",
+                                            "ru":  "кроссовки"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 3/20 • Выбери грамотную фразу о джинсах:",
+                          "options":  [
+                                          {
+                                              "label":  "These blue jeans are cheap."
+                                          },
+                                          {
+                                              "label":  "This a blue jeans is cheap."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "jeans — всегда множественное число, без артикля a!"
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 4/20 • Соедини части тела с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "head",
+                                            "ru":  "голова"
+                                        },
+                                        {
+                                            "en":  "arm",
+                                            "ru":  "рука (от плеча)"
+                                        },
+                                        {
+                                            "en":  "mouth",
+                                            "ru":  "рот"
+                                        },
+                                        {
+                                            "en":  "back",
+                                            "ru":  "спина"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 5/20 • Спираль (Unit 3/7): две ступни — это...",
+                          "options":  [
+                                          {
+                                              "label":  "two feet"
+                                          },
+                                          {
+                                              "label":  "two foots"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Исключение: one foot -\u003e two feet!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 6/20 • Исправь ошибку с валютой на ценнике!",
+                          "sentenceTokens":  [
+                                                 "This",
+                                                 "warm",
+                                                 "hat",
+                                                 "is",
+                                                 "twelve",
+                                                 "pound."
+                                             ],
+                          "errorTokenIndex":  5,
+                          "fixOptions":  [
+                                             "pounds.",
+                                             "a pound.",
+                                             "poundes."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "This warm hat is twelve pounds."
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 7/20 • Как правильно усилить глагол like?",
+                          "options":  [
+                                          {
+                                              "label":  "I really like this sweater."
+                                          },
+                                          {
+                                              "label":  "I very like this sweater."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "С глаголом like работает really, но НЕ very!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 8/20 • Вставь a и very в нужном порядке",
+                          "questionText":  "It\u0027s ___ ___ warm jacket!",
+                          "gapAnswers":  [
+                                             "a",
+                                             "very"
+                                         ],
+                          "wordBank":  [
+                                           "a",
+                                           "very",
+                                           "an",
+                                           "much"
+                                       ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 9/20 • Подбери объектное местоимение (после глагола)",
+                          "pairInstructionRu":  "Нажми на подлежащее слева, затем на объектную форму справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "I",
+                                            "ru":  "me"
+                                        },
+                                        {
+                                            "en":  "she",
+                                            "ru":  "her"
+                                        },
+                                        {
+                                            "en":  "we",
+                                            "ru":  "us"
+                                        },
+                                        {
+                                            "en":  "they",
+                                            "ru":  "them"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 10/20 • Вставь it или them (следи за числом одежды!)",
+                          "questionText":  "I like this shirt — I want ___. And look at these shoes — I really like ___!",
+                          "gapAnswers":  [
+                                             "it",
+                                             "them"
+                                         ],
+                          "wordBank":  [
+                                           "it",
+                                           "them",
+                                           "him",
+                                           "they"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 11/20 • Исправь местоимение после глагола!",
+                          "sentenceTokens":  [
+                                                 "Anna",
+                                                 "is",
+                                                 "my",
+                                                 "friend,",
+                                                 "I",
+                                                 "often",
+                                                 "call",
+                                                 "she."
+                                             ],
+                          "errorTokenIndex":  7,
+                          "fixOptions":  [
+                                             "her.",
+                                             "him.",
+                                             "us."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Anna is my friend, I often call her."
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 12/20 • Выбери верный союз: \"The dress is great, ___ it is expensive.\"",
+                          "options":  [
+                                          {
+                                              "label":  "but"
+                                          },
+                                          {
+                                              "label":  "and"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Отличное (+), но дорогое (–) -\u003e контраст, ставим but!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 13/20 • Вставь and, but и because в одну историю",
+                          "questionText":  "This coat is black ___ warm, ___ I buy it ___ it\u0027s cheap!",
+                          "gapAnswers":  [
+                                             "and",
+                                             "and",
+                                             "because"
+                                         ],
+                          "wordBank":  [
+                                           "and",
+                                           "and",
+                                           "because",
+                                           "but"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 14/20 • Исправь неверный союз в объяснении причины!",
+                          "sentenceTokens":  [
+                                                 "I",
+                                                 "buy",
+                                                 "this",
+                                                 "coat",
+                                                 "for",
+                                                 "it",
+                                                 "is",
+                                                 "warm."
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "because",
+                                             "but",
+                                             "and"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "I buy this coat because it is warm."
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 15/20 • Фонетика цен: послушай и выбери точную цену",
+                          "ttsText":  "These black trousers are forty pounds fifty.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "£40.50 (чёрные брюки)"
+                                          },
+                                          {
+                                              "label":  "£14.50 (чёрные брюки)"
+                                          },
+                                          {
+                                              "label":  "£40.15 (синие джинсы)"
+                                          },
+                                          {
+                                              "label":  "€40.50 (туфли)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 16/20 • Послушай мини-историю о покупке и выбери верный факт",
+                          "ttsText":  "Ben wants a grey jacket, but he doesn\u0027t buy it because it\u0027s eighty pounds.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "хочет серую куртку • не покупает • стоит £80"
+                                          },
+                                          {
+                                              "label":  "покупает зелёную куртку за £18"
+                                          },
+                                          {
+                                              "label":  "хочет чёрное пальто • покупает картой"
+                                          },
+                                          {
+                                              "label":  "не нравится серая куртка • она дешёвая"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 17/20 • Спираль (Unit 6/7): выбери фразу без ошибок!",
+                          "options":  [
+                                          {
+                                              "label":  "She always wears a warm coat."
+                                          },
+                                          {
+                                              "label":  "She wears always a coat warm."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "always стоит ПЕРЕД глаголом wears, а прилагательное warm — ПЕРЕД coat!"
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 18/20 • Ответь продавцу на вопрос о цене и выборе",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Mark",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "These white trainers are thirty pounds."
+                                            },
+                                            {
+                                                "speakerName":  "Elena",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Отличная цена! Мне они правда нравятся. Картой, пожалуйста.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Great price! I really like them. By card, please.",
+                                               "Great price! I very like it. On card, please.",
+                                               "Cheap price! I like they. Here you are."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 19/20 • Спроси цену этих кроссовок",
+                          "sourceSentence":  "These trainers are thirty pounds.",
+                          "transformGoalRu":  "Сделай вопрос о цене (How much...?)",
+                          "phraseTokens":  [
+                                               "How",
+                                               "much",
+                                               "are",
+                                               "these",
+                                               "trainers?"
+                                           ],
+                          "extraTokens":  [
+                                              "is",
+                                              "many"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 20/20 • Финальный шаг Unit 7! Собери длинную красивую фразу",
+                          "questionText":  "Эти джинсы очень классные, но я не хочу их, потому что они дорогие.",
+                          "phraseTokens":  [
+                                               "These",
+                                               "jeans",
+                                               "are",
+                                               "very",
+                                               "nice,",
+                                               "but",
+                                               "I",
+                                               "don\u0027t",
+                                               "want",
+                                               "them",
+                                               "because",
+                                               "they\u0027re",
+                                               "expensive."
+                                           ],
+                          "extraTokens":  [
+                                              "it",
+                                              "and"
+                                          ]
+                      }
+                  ]
+    }
+]

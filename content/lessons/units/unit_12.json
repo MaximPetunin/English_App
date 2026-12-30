@@ -1,0 +1,2781 @@
+[
+    {
+        "id":  "U12-L01",
+        "order":  128,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U11-L09"
+                          ],
+        "titleEn":  "Irregular Verbs: Group 1",
+        "titleRu":  "Неправильные глаголы: группа 1 (6 главных пар)",
+        "subtitleRu":  "go–went • come–came • have–had • do–did • get–got • see–saw (НИКАКИХ -ed!)",
+        "coreGoalRu":  "Выучить 6 самых частотных пар V1 \u003c-\u003e V2 и отличать went от want",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 3 супер-глагола прошлого (движение и обладание)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "⚡ Неправильные • 1 из 2",
+                                             "titleRu":  "go -\u003e went • come -\u003e came • have -\u003e had",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🚶",
+                                                                    "wordEn":  "go -\u003e went",
+                                                                    "translationRu":  "идти / ехать -\u003e пошёл / поехал",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ɡəʊ/ -\u003e /went/",
+                                                                    "exampleEn":  "We went to Spain.",
+                                                                    "noteRu":  "НЕ «goed»! И не путай went (пошёл) с want (хочу)!",
+                                                                    "ttsText":  "go. went."
+                                                                },
+                                                                {
+                                                                    "badge":  "🚪",
+                                                                    "wordEn":  "come -\u003e came",
+                                                                    "translationRu":  "приходить -\u003e пришёл",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/kʌm/ -\u003e /keɪm/",
+                                                                    "exampleEn":  "She came home at seven.",
+                                                                    "ttsText":  "come. came."
+                                                                },
+                                                                {
+                                                                    "badge":  "🥐",
+                                                                    "wordEn":  "have -\u003e had",
+                                                                    "translationRu":  "иметь / есть (завтрак) -\u003e имел / позавтракал",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/hæv/ -\u003e /hæd/",
+                                                                    "exampleEn":  "We had lunch at one.",
+                                                                    "ttsText":  "have. had."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи вторую тройку: do, get и see!",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "👀 Неправильные • 2 из 2",
+                                             "titleRu":  "do -\u003e did • get -\u003e got • see -\u003e saw",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "✅",
+                                                                    "wordEn":  "do -\u003e did",
+                                                                    "translationRu":  "делать -\u003e сделал",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/duː/ -\u003e /dɪd/",
+                                                                    "exampleEn":  "I did my homework.",
+                                                                    "ttsText":  "do. did."
+                                                                },
+                                                                {
+                                                                    "badge":  "⏰",
+                                                                    "wordEn":  "get -\u003e got",
+                                                                    "translationRu":  "получать / вставать (get up) -\u003e получил / встал",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ɡet/ -\u003e /ɡɒt/",
+                                                                    "exampleEn":  "He got up at eight.",
+                                                                    "ttsText":  "get. got."
+                                                                },
+                                                                {
+                                                                    "badge":  "🎬",
+                                                                    "wordEn":  "see -\u003e saw",
+                                                                    "translationRu":  "видеть -\u003e увидел",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/siː/ -\u003e /sɔː/",
+                                                                    "exampleEn":  "I saw a great film!",
+                                                                    "noteRu":  "НЕ «seed» — читается /sɔː/ (как долгое «соо»)!",
+                                                                    "ttsText":  "see. saw."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини глагол (сейчас) с его формой прошлого (V2)!",
+                          "pairInstructionRu":  "Нажми на V1 слева, затем на V2 справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "go",
+                                            "ru":  "went"
+                                        },
+                                        {
+                                            "en":  "come",
+                                            "ru":  "came"
+                                        },
+                                        {
+                                            "en":  "have",
+                                            "ru":  "had"
+                                        },
+                                        {
+                                            "en":  "see",
+                                            "ru":  "saw"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини V2 с переводом на русский",
+                          "pairInstructionRu":  "Нажми на форму прошлого слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "went",
+                                            "ru":  "пошёл / поехал"
+                                        },
+                                        {
+                                            "en":  "did",
+                                            "ru":  "сделал"
+                                        },
+                                        {
+                                            "en":  "got up",
+                                            "ru":  "встал (с кровати)"
+                                        },
+                                        {
+                                            "en":  "saw",
+                                            "ru":  "увидел"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай форму прошлого (вспомни /sɔː/!) и выбери её",
+                          "ttsText":  "saw",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "saw (увидел)"
+                                          },
+                                          {
+                                              "label":  "went (поехал)"
+                                          },
+                                          {
+                                              "label":  "had (имел)"
+                                          },
+                                          {
+                                              "label":  "came (пришёл)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу: это went (поехал) или want (хочу)?",
+                          "ttsText":  "Last summer we went to Italy.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "went (поехали в Италию)"
+                                          },
+                                          {
+                                              "label":  "want (хотим в Италию)"
+                                          },
+                                          {
+                                              "label":  "came (пришли домой)"
+                                          },
+                                          {
+                                              "label":  "saw (увидели фильм)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Я увидел Анну вчера»?",
+                          "options":  [
+                                          {
+                                              "label":  "I saw Anna yesterday."
+                                          },
+                                          {
+                                              "label":  "I seed Anna yesterday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "see — неправильный глагол: в прошлом всегда saw (без -ed)!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни мини-рассказ формами V2 (got / had / went)",
+                          "questionText":  "Yesterday I ___ up at 8, ___ breakfast, and ___ to the park.",
+                          "gapAnswers":  [
+                                             "got",
+                                             "had",
+                                             "went"
+                                         ],
+                          "wordBank":  [
+                                           "got",
+                                           "had",
+                                           "went",
+                                           "goed"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь несуществующую форму с -ed!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "goed",
+                                                 "to",
+                                                 "the",
+                                                 "museum",
+                                                 "last",
+                                                 "Sunday."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "went",
+                                             "want",
+                                             "going"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We went to the museum last Sunday."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Она пришла домой в семь и поужинала.»",
+                          "questionText":  "Она пришла домой в семь и поужинала.",
+                          "phraseTokens":  [
+                                               "She",
+                                               "came",
+                                               "home",
+                                               "at",
+                                               "seven",
+                                               "and",
+                                               "had",
+                                               "dinner."
+                                           ],
+                          "extraTokens":  [
+                                              "come",
+                                              "to"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L02",
+        "order":  129,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U12-L01"
+                          ],
+        "titleEn":  "Irregular Verbs: Group 2",
+        "titleRu":  "Неправильные глаголы: группа 2 (еда, покупки, встречи)",
+        "subtitleRu":  "eat–ate • drink–drank • buy–bought • make–made • take–took • meet–met",
+        "coreGoalRu":  "Выучить 6 бытовых пар V1 \u003c-\u003e V2 и правильно читать ate /eɪt/ и bought /bɔːt/ (немое gh!)",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи глаголы про еду, напитки и покупки!",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🛍️ Быт в прошлом • 1 из 2",
+                                             "titleRu":  "eat -\u003e ate • drink -\u003e drank • buy -\u003e bought",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🍕",
+                                                                    "wordEn":  "eat -\u003e ate",
+                                                                    "translationRu":  "есть -\u003e съел",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/iːt/ -\u003e /eɪt/",
+                                                                    "exampleEn":  "We ate pasta and salad.",
+                                                                    "noteRu":  "Читается точно как число eight (/eɪt/) — НЕ «эйт-и»!",
+                                                                    "ttsText":  "eat. ate."
+                                                                },
+                                                                {
+                                                                    "badge":  "☕",
+                                                                    "wordEn":  "drink -\u003e drank",
+                                                                    "translationRu":  "пить -\u003e выпил",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/drɪŋk/ -\u003e /dræŋk/",
+                                                                    "exampleEn":  "I drank a cup of green tea.",
+                                                                    "ttsText":  "drink. drank."
+                                                                },
+                                                                {
+                                                                    "badge":  "🧥",
+                                                                    "wordEn":  "buy -\u003e bought",
+                                                                    "translationRu":  "покупать -\u003e купил",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/baɪ/ -\u003e /bɔːt/",
+                                                                    "exampleEn":  "She bought a new coat!",
+                                                                    "noteRu":  "Буквы gh в bought НЕ читаются: /bɔːt/ («боот»)!",
+                                                                    "ttsText":  "buy. bought."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи вторую тройку: make, take и meet!",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "📷 Быт в прошлом • 2 из 2",
+                                             "titleRu":  "make -\u003e made • take -\u003e took • meet -\u003e met",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🍰",
+                                                                    "wordEn":  "make -\u003e made",
+                                                                    "translationRu":  "делать / мастерить / готовить -\u003e сделал",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/meɪk/ -\u003e /meɪd/",
+                                                                    "exampleEn":  "My mum made a nice cake.",
+                                                                    "ttsText":  "make. made."
+                                                                },
+                                                                {
+                                                                    "badge":  "📷",
+                                                                    "wordEn":  "take -\u003e took",
+                                                                    "translationRu":  "брать / фотографировать -\u003e взял / сфотографировал",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/teɪk/ -\u003e /tʊk/",
+                                                                    "exampleEn":  "We took a taxi and took photos.",
+                                                                    "ttsText":  "take. took."
+                                                                },
+                                                                {
+                                                                    "badge":  "🤝",
+                                                                    "wordEn":  "meet -\u003e met",
+                                                                    "translationRu":  "встречать -\u003e встретил",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/miːt/ -\u003e /met/",
+                                                                    "exampleEn":  "I met my friends at the cafe.",
+                                                                    "noteRu":  "Две «e» превращаются в одну: meet -\u003e met!",
+                                                                    "ttsText":  "meet. met."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини глагол (V1) с формой прошлого (V2)!",
+                          "pairInstructionRu":  "Нажми на V1 слева, затем на V2 справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "eat",
+                                            "ru":  "ate"
+                                        },
+                                        {
+                                            "en":  "drink",
+                                            "ru":  "drank"
+                                        },
+                                        {
+                                            "en":  "buy",
+                                            "ru":  "bought"
+                                        },
+                                        {
+                                            "en":  "make",
+                                            "ru":  "made"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини V2 с русским переводом",
+                          "pairInstructionRu":  "Нажми на глагол прошлого слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "bought",
+                                            "ru":  "купил"
+                                        },
+                                        {
+                                            "en":  "took",
+                                            "ru":  "взял / сфотографировал"
+                                        },
+                                        {
+                                            "en":  "met",
+                                            "ru":  "встретил"
+                                        },
+                                        {
+                                            "en":  "ate",
+                                            "ru":  "съел"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай глагол (вспомни немое gh!) и выбери его",
+                          "ttsText":  "bought",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "bought (купил)"
+                                          },
+                                          {
+                                              "label":  "took (взял)"
+                                          },
+                                          {
+                                              "label":  "made (сделал)"
+                                          },
+                                          {
+                                              "label":  "met (встретил)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай историю и выбери верный набор действий",
+                          "ttsText":  "We met at the park, took some photos, and ate sandwiches.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "встретились • сделали фото • съели сэндвичи"
+                                          },
+                                          {
+                                              "label":  "купили куртку • выпили кофе • поехали домой"
+                                          },
+                                          {
+                                              "label":  "приготовили торт • посмотрели фильм"
+                                          },
+                                          {
+                                              "label":  "взяли такси • купили билеты"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Она купила белые кроссовки»?",
+                          "options":  [
+                                          {
+                                              "label":  "She bought white trainers."
+                                          },
+                                          {
+                                              "label":  "She buyed white trainers."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "buy — неправильный глагол: в прошлом всегда bought!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни рассказ формами V2 (made / drank / took)",
+                          "questionText":  "Yesterday Anna ___ a cake, we ___ tea, and Tom ___ great photos!",
+                          "gapAnswers":  [
+                                             "made",
+                                             "drank",
+                                             "took"
+                                         ],
+                          "wordBank":  [
+                                           "made",
+                                           "drank",
+                                           "took",
+                                           "maked"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в форме прошлого глагола meet!",
+                          "sentenceTokens":  [
+                                                 "I",
+                                                 "meeted",
+                                                 "my",
+                                                 "brother",
+                                                 "at",
+                                                 "the",
+                                                 "station."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "met",
+                                             "meet",
+                                             "meets"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "I met my brother at the station."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Вчера мы поели рыбы и выпили апельсинового сока.»",
+                          "questionText":  "Вчера мы поели рыбы и выпили апельсинового сока.",
+                          "phraseTokens":  [
+                                               "Yesterday",
+                                               "we",
+                                               "ate",
+                                               "fish",
+                                               "and",
+                                               "drank",
+                                               "orange",
+                                               "juice."
+                                           ],
+                          "extraTokens":  [
+                                              "eat",
+                                              "drink"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L03",
+        "order":  130,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U12-L01",
+                              "U12-L02"
+                          ],
+        "titleEn":  "Past Simple: Irregulars (+)",
+        "titleRu":  "Past Simple: неправильные глаголы в историях",
+        "subtitleRu":  "Единая форма V2 для всех лиц + умение отличать правильные (-ed) от неправильных (V2)",
+        "coreGoalRu":  "Свободно строить связные утверждения в прошлом, не добавляя -ed к неправильным глаголам",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как в реальной истории чередуются -ed и неправильные V2!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "📖 История • -ed и V2 вместе",
+                                             "titleRu":  "Поездка в Испанию",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Last summer we went to Spain and visited Madrid.",
+                                                                       "textRu":  "Прошлым летом мы поехали в Испанию и посетили Мадрид."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Cool! What was the food like?",
+                                                                       "textRu":  "Круто! Как там была еда?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Amazing! We ate fresh fish, drank orange juice, and bought nice souvenirs.",
+                                                                       "textRu":  "Потрясающе! Мы ели свежую рыбу, пили апельсиновый сок и купили классные сувениры."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни: у неправильных глаголов НЕТ -ed — у них своя форма V2!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: wented / buyed ❌",
+                                             "titleRu":  "Никогда не приклеивай -ed к неправильному глаголу!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "We goed / wented to the park. She buyed a hat.",
+                                                               "rightEn":  "We went to the park. She bought a hat.",
+                                                               "reasonRu":  "Неправильные глаголы уже сами стоят в прошлом (went, bought, saw, ate) — добавлять -ed нельзя!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "He haved lunch.",
+                                                               "rightEn":  "He had lunch.",
+                                                               "reasonRu":  "В Past Simple нет разделения на have/has — для всех лиц одна форма HAD!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели глаголы прошлого: правильный (-ed) или неправильный (V2)?",
+                          "buckets":  [
+                                          "🔹 Правильный (-ed)",
+                                          "⚡ Неправильный (V2)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "visited",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "went",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "watched",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "bought",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "cooked",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "saw",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Переведи глагол из настоящего в прошлое (V1 -\u003e V2)!",
+                          "pairInstructionRu":  "Нажми на V1 слева, затем на V2 справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "go",
+                                            "ru":  "went"
+                                        },
+                                        {
+                                            "en":  "buy",
+                                            "ru":  "bought"
+                                        },
+                                        {
+                                            "en":  "take",
+                                            "ru":  "took"
+                                        },
+                                        {
+                                            "en":  "see",
+                                            "ru":  "saw"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотное предложение о вчерашнем обеде:",
+                          "options":  [
+                                          {
+                                              "label":  "He had lunch and drank coffee."
+                                          },
+                                          {
+                                              "label":  "He haved lunch and drinked coffee."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "have -\u003e had, drink -\u003e drank (для всех лиц одинаково)!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Смешанный тест: поставь правильные (-ed) и неправильные (V2) глаголы!",
+                          "questionText":  "Last weekend I ___ to the cinema, ___ a great film, and ___ my friends.",
+                          "gapAnswers":  [
+                                             "went",
+                                             "saw",
+                                             "met"
+                                         ],
+                          "wordBank":  [
+                                           "went",
+                                           "saw",
+                                           "met",
+                                           "goed"
+                                       ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заверши рассказ о субботе!",
+                          "questionText":  "Anna ___ a red dress, ___ home by bus, and ___ dinner.",
+                          "gapAnswers":  [
+                                             "bought",
+                                             "came",
+                                             "made"
+                                         ],
+                          "wordBank":  [
+                                           "bought",
+                                           "came",
+                                           "made",
+                                           "buyed"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди неправильно образованный глагол прошлого!",
+                          "sentenceTokens":  [
+                                                 "They",
+                                                 "taked",
+                                                 "the",
+                                                 "train",
+                                                 "to",
+                                                 "London",
+                                                 "yesterday."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "took",
+                                             "take",
+                                             "takes"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "They took the train to London yesterday."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Перенеси фразу из «обычно» в «вчера» (Past Simple)!",
+                          "sourceSentence":  "We go to the cafe and eat cake.",
+                          "transformGoalRu":  "Сделай прошедшее время (Yesterday)",
+                          "phraseTokens":  [
+                                               "Yesterday",
+                                               "we",
+                                               "went",
+                                               "to",
+                                               "the",
+                                               "cafe",
+                                               "and",
+                                               "ate",
+                                               "cake."
+                                           ],
+                          "extraTokens":  [
+                                              "goed",
+                                              "eated"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери историю: «Она купила новую куртку и увидела своего брата.»",
+                          "questionText":  "Она купила новую куртку и увидела своего брата.",
+                          "phraseTokens":  [
+                                               "She",
+                                               "bought",
+                                               "a",
+                                               "new",
+                                               "jacket",
+                                               "and",
+                                               "saw",
+                                               "her",
+                                               "brother."
+                                           ],
+                          "extraTokens":  [
+                                              "buyed",
+                                              "seen"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L04",
+        "order":  131,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U11-L09",
+                              "U12-L03"
+                          ],
+        "titleEn":  "Past Simple: Negative (didn\u0027t)",
+        "titleRu":  "Отрицание в прошлом: didn\u0027t + V1",
+        "subtitleRu":  "Правило магнита №2: didn\u0027t забирает прошлое на себя -\u003e глагол снова ЧИСТЫЙ (V1)!",
+        "coreGoalRu":  "Строить отрицания с didn\u0027t + V1 для правильных и неправильных глаголов (НЕ «didn\u0027t went» / «didn\u0027t worked»!)",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как didn\u0027t возвращает и -ed, и V2 обратно в чистую форму!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🧲 Правило магнита • didn\u0027t + V1",
+                                             "titleRu":  "Чего мы НЕ делали вчера",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "I didn\u0027t work yesterday — it was Sunday!",
+                                                                       "textRu":  "Я не работал вчера — было воскресенье!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Lucky you! We went to the shop, but I didn\u0027t buy that coat.",
+                                                                       "textRu":  "Везёт! Мы ходили в магазин, но я не купила то пальто."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "And I didn\u0027t watch TV — I read a book!",
+                                                                       "textRu":  "А я не смотрел ТВ — я читал книгу!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни супер-простую формулу LEGO для всех лиц!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Кто + didn\u0027t + чистый V1",
+                                             "titleRu":  "didn\u0027t уже показал прошлое — глагол становится ЧИСТЫМ (V1)!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Одинаково для всех лиц!",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I / You / He / She / We / They",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "любое лицо!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "didn\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "уже прошлое!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "go / buy / work / see.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "чистый V1!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I didn\u0027t go. She didn\u0027t buy it. We didn\u0027t work. He didn\u0027t see us.",
+                                                                      "translationRu":  "Я не пошёл. Она не купила это. Мы не работали. Он нас не видел.",
+                                                                      "noteRu":  "И для правильных (work), и для неправильных (go, buy) — всегда чистый V1!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Самая частая ошибка в Past Simple — «I didn\u0027t went»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: didn\u0027t went / didn\u0027t worked ❌",
+                                             "titleRu":  "После didn\u0027t ПРОШЛОЕ с глагола СНИМАЕТСЯ!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I didn\u0027t went. / She didn\u0027t bought it.",
+                                                               "rightEn":  "I didn\u0027t go. / She didn\u0027t buy it.",
+                                                               "reasonRu":  "didn\u0027t — как магнит прошлого! Раз он уже стоит в прошедшем времени, глагол возвращается в V1 (go, buy)!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "We didn\u0027t worked yesterday.",
+                                                               "rightEn":  "We didn\u0027t work yesterday.",
+                                                               "reasonRu":  "Окончание -ed после didn\u0027t тоже пропадает!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотное отрицание: «Я не ходил на работу вчера.»",
+                          "options":  [
+                                          {
+                                              "label":  "I didn\u0027t go to work yesterday."
+                                          },
+                                          {
+                                              "label":  "I didn\u0027t went to work yesterday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После didn\u0027t всегда чистая форма глагола V1 -\u003e go!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Она не купила эти туфли»?",
+                          "options":  [
+                                          {
+                                              "label":  "She didn\u0027t buy those shoes."
+                                          },
+                                          {
+                                              "label":  "She didn\u0027t bought those shoes."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "didn\u0027t уже показывает прошлое -\u003e buy (НЕ bought)!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Куда ставим wasn\u0027t / weren\u0027t (нет действия), а куда didn\u0027t (есть действие)?",
+                          "buckets":  [
+                                          "🧩 wasn\u0027t / weren\u0027t (be)",
+                                          "🏃 didn\u0027t + V1 (действие)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ at home yesterday.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I ___ see Tom yesterday.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "It ___ cold.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "She ___ cook dinner.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "They ___ tired.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "They ___ go by bus.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь didn\u0027t и чистую форму глагола!",
+                          "questionText":  "We went to the cafe, but we ___ ___ cake — we only drank tea.",
+                          "gapAnswers":  [
+                                             "didn\u0027t",
+                                             "eat"
+                                         ],
+                          "wordBank":  [
+                                           "didn\u0027t",
+                                           "eat",
+                                           "ate",
+                                           "weren\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Убери прошедшее время с глагола после didn\u0027t!",
+                          "sentenceTokens":  [
+                                                 "He",
+                                                 "didn\u0027t",
+                                                 "watched",
+                                                 "TV",
+                                                 "last",
+                                                 "night."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "watch",
+                                             "watches",
+                                             "watching"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "He didn\u0027t watch TV last night."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Преврати утверждение в отрицание (верни saw в V1)!",
+                          "sourceSentence":  "I saw Mark at the station.",
+                          "transformGoalRu":  "Сделай отрицание (didn\u0027t)",
+                          "phraseTokens":  [
+                                               "I",
+                                               "didn\u0027t",
+                                               "see",
+                                               "Mark",
+                                               "at",
+                                               "the",
+                                               "station."
+                                           ],
+                          "extraTokens":  [
+                                              "saw",
+                                              "wasn\u0027t"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Она не взяла такси — она пошла пешком.»",
+                          "questionText":  "Она не взяла такси — она пошла пешком.",
+                          "phraseTokens":  [
+                                               "She",
+                                               "didn\u0027t",
+                                               "take",
+                                               "a",
+                                               "taxi",
+                                               "—",
+                                               "she",
+                                               "walked."
+                                           ],
+                          "extraTokens":  [
+                                              "took",
+                                              "wasn\u0027t"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L05",
+        "order":  132,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U12-L04"
+                          ],
+        "titleEn":  "Past Simple: Questions (Did?)",
+        "titleRu":  "Вопросы в прошлом: Did you...? и краткие ответы",
+        "subtitleRu":  "Did + кто + чистый V1? • Yes, I did. / No, I didn\u0027t. (НЕ «Did you went?»!)",
+        "coreGoalRu":  "Задавать общие и специальные вопросы с Did + V1 и отвечать Yes, I did / No, I didn\u0027t",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как в вопросах о прошлом работает помощник Did",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "❓ Вопросы • Did + V1?",
+                                             "titleRu":  "Расспрашиваем о поездке",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Sofia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Did you go to Rome by train?",
+                                                                       "textRu":  "Ты ездил в Рим на поезде?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Alex",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, I did! It was very fast.",
+                                                                       "textRu":  "Да! Это было очень быстро."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Sofia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Did you see the museum and buy souvenirs?",
+                                                                       "textRu":  "Ты видел музей и купил сувениры?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Alex",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "I saw the museum, but I didn\u0027t buy souvenirs.",
+                                                                       "textRu":  "Музей видел, но сувениры не покупал."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Схема LEGO: Did тоже «магнит» — забирает прошлое, глагол чистый!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Did + Кто + чистый V1?",
+                                             "titleRu":  "Для ВСЕХ лиц один помощник — DID!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Вопрос (Did...?)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Did",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "1. уже прошлое!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "you / he / she / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "2. кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "see / go / eat / work?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "3. чистый V1!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Did you see Anna? Did he go by bus? Where did they eat?",
+                                                                      "translationRu":  "Ты видел Анну? Он поехал на автобусе? Где они ели?"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Краткий ответ",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Yes / No,",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "ответ"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "I / he / she / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "местоимение"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "did. / didn\u0027t.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "помощник"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Did you enjoy the film? — Yes, I did. / No, I didn\u0027t.",
+                                                                      "translationRu":  "Тебе понравился фильм? — Да. / Нет.",
+                                                                      "noteRu":  "Не повторяй глагол (НЕ «Yes, I saw» — говори «Yes, I did»!)."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни 2 ловушки: «Did you went?» и «You saw Anna?»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки вопросов с Did",
+                                             "titleRu":  "Did ОБЯЗАТЕЛЕН, а глагол после него — ЧИСТЫЙ (V1)!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "Did you went to the park? / Did she bought it?",
+                                                               "rightEn":  "Did you go to the park? / Did she buy it?",
+                                                               "reasonRu":  "Did уже стоит в прошлом -\u003e глагол возвращается в V1 (go, buy)!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "Did you were at home?",
+                                                               "rightEn":  "Were you at home?",
+                                                               "reasonRu":  "Для глагола be в прошлом Did НЕ нужен — спрашиваем сразу Were you...? / Was he...?"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно спросить «Ты видел Анну вчера?»",
+                          "options":  [
+                                          {
+                                              "label":  "Did you see Anna yesterday?"
+                                          },
+                                          {
+                                              "label":  "Did you saw Anna yesterday?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После Did глагол всегда в базовой форме V1 -\u003e see!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верный краткий ответ на вопрос: \"Did he take the metro?\"",
+                          "options":  [
+                                          {
+                                              "label":  "No, he didn\u0027t."
+                                          },
+                                          {
+                                              "label":  "No, he wasn\u0027t."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Вопрос начался с Did -\u003e ответ заканчивается на did / didn\u0027t!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой помощник нужен в начале вопроса: DID (действие) или WAS/WERE (be)?",
+                          "buckets":  [
+                                          "🏃 Did ...? (есть действие)",
+                                          "🧩 Was / Were ...? (где / какой)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ you eat fish?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ you at home?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ she buy a coat?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ she tired?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ they go by train?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ the hotel nice?",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни вопрос и краткий ответ в прошлом",
+                          "questionText":  "___ your sister ___ a new bike? — Yes, she ___!",
+                          "gapAnswers":  [
+                                             "Did",
+                                             "buy",
+                                             "did"
+                                         ],
+                          "wordBank":  [
+                                           "Did",
+                                           "buy",
+                                           "did",
+                                           "bought"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь глагол после Did!",
+                          "sentenceTokens":  [
+                                                 "What",
+                                                 "time",
+                                                 "did",
+                                                 "they",
+                                                 "came",
+                                                 "home?"
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "come",
+                                             "comes",
+                                             "coming"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "What time did they come home?"
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Преврати утверждение в вопрос (верни went в V1)!",
+                          "sourceSentence":  "Tom went to Paris last month.",
+                          "transformGoalRu":  "Сделай вопрос (Did...?)",
+                          "phraseTokens":  [
+                                               "Did",
+                                               "Tom",
+                                               "go",
+                                               "to",
+                                               "Paris",
+                                               "last",
+                                               "month?"
+                                           ],
+                          "extraTokens":  [
+                                              "went",
+                                              "Was"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери специальный вопрос: «Что ты ел на ужин вчера?»",
+                          "questionText":  "Что ты ел на ужин вчера?",
+                          "phraseTokens":  [
+                                               "What",
+                                               "did",
+                                               "you",
+                                               "eat",
+                                               "for",
+                                               "dinner",
+                                               "yesterday?"
+                                           ],
+                          "extraTokens":  [
+                                              "ate",
+                                              "were"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L06",
+        "order":  133,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U11-L03",
+                              "U12-L03"
+                          ],
+        "titleEn":  "Time Expressions: ago",
+        "titleRu":  "Слово давности ago (… тому назад)",
+        "subtitleRu":  "two days ago • a week ago • three years ago — ВСЕГДА в конце, ПОСЛЕ периода времени!",
+        "coreGoalRu":  "Ставить ago строго после отрезка времени и без предлогов in/on/before",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы говорим «2 дня назад», «неделю назад», «10 минут назад»",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "⏳ Давность • [время] + ago",
+                                             "titleRu":  "Сначала СКОЛЬКО времени -\u003e в конце AGO!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Формула [период + ago]",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "two days / a week / three years",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "1. сколько времени"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "ago",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "2. тому назад"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I saw him ten minutes ago. We moved here three years ago.",
+                                                                      "translationRu":  "Я видел его десять минут назад. Мы переехали сюда три года назад.",
+                                                                      "noteRu":  "Предлоги перед этой фразой НЕ нужны (НЕ «in two days ago»)!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не ставь ago ПЕРЕД числом!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка порядка слов с ago",
+                                             "titleRu":  "two days ago (НЕ «ago two days» и НЕ «before two days»!)",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I went to Spain ago two years.",
+                                                               "rightEn":  "I went to Spain two years ago.",
+                                                               "reasonRu":  "Слово ago всегда стоит ПОСЛЕ периода времени, в самом конце выражения!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "He came in ten minutes ago.",
+                                                               "rightEn":  "He came ten minutes ago.",
+                                                               "reasonRu":  "Никаких предлогов in / on / at перед выражением с ago!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини выражения с ago и их перевод",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "ten minutes ago",
+                                            "ru":  "десять минут назад"
+                                        },
+                                        {
+                                            "en":  "two days ago",
+                                            "ru":  "два дня назад"
+                                        },
+                                        {
+                                            "en":  "a week ago",
+                                            "ru":  "неделю назад"
+                                        },
+                                        {
+                                            "en":  "three years ago",
+                                            "ru":  "три года назад"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «пять дней назад»?",
+                          "options":  [
+                                          {
+                                              "label":  "five days ago"
+                                          },
+                                          {
+                                              "label":  "ago five days"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "ago всегда идёт ПОСЛЕ периода времени: five days ago!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери фразу без лишнего предлога:",
+                          "options":  [
+                                          {
+                                              "label":  "She finished work an hour ago."
+                                          },
+                                          {
+                                              "label":  "She finished work in an hour ago."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед фразами с ago предлог in не ставится!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "С каким временем дружат маркеры: ПРОШЛОЕ (Past Simple) или ПРИВЫЧКА (Present Simple)?",
+                          "buckets":  [
+                                          "⏪ Прошлое (ago / last / yesterday)",
+                                          "🔁 Привычка (always / every day)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "two days ago",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "every morning",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "a month ago",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "usually",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "ten minutes ago",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "on Mondays",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни фразу про покупку велосипеда",
+                          "questionText":  "My brother ___ this bike two ___ ___.",
+                          "gapAnswers":  [
+                                             "bought",
+                                             "months",
+                                             "ago"
+                                         ],
+                          "wordBank":  [
+                                           "bought",
+                                           "months",
+                                           "ago",
+                                           "in"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в слове «назад»!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "met",
+                                                 "Anna",
+                                                 "three",
+                                                 "days",
+                                                 "before."
+                                             ],
+                          "errorTokenIndex":  5,
+                          "fixOptions":  [
+                                             "ago.",
+                                             "last.",
+                                             "past."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We met Anna three days ago."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я видел его неделю назад.»",
+                          "questionText":  "Я видел его неделю назад.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "saw",
+                                               "him",
+                                               "a",
+                                               "week",
+                                               "ago."
+                                           ],
+                          "extraTokens":  [
+                                              "see",
+                                              "in"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Они переехали в Берлин пять лет назад.»",
+                          "questionText":  "Они переехали в Берлин пять лет назад.",
+                          "phraseTokens":  [
+                                               "They",
+                                               "moved",
+                                               "to",
+                                               "Berlin",
+                                               "five",
+                                               "years",
+                                               "ago."
+                                           ],
+                          "extraTokens":  [
+                                              "move",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L07",
+        "order":  134,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U02-L05"
+                          ],
+        "titleEn":  "Weather",
+        "titleRu":  "Погода (10 базовых слов)",
+        "subtitleRu":  "sunny, cloudy, rainy, windy, snowy, hot, warm, cold, wet, dry — всегда с It!",
+        "coreGoalRu":  "Описывать погоду сегодня (It\u0027s...) и в прошлом (It was...) без пропуска подлежащего It",
+        "wordsCount":  10,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи 5 слов погоды с хвостиком -y (солнечно, дождливо...)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🌦️ Погода • 1 из 2",
+                                             "titleRu":  "Солнечно, облачно, дождливо, ветрено, снежно",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "☀️",
+                                                                    "wordEn":  "sunny / cloudy",
+                                                                    "translationRu":  "солнечно / облачно",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈsʌni/ • /ˈklaʊdi/",
+                                                                    "exampleEn":  "It\u0027s sunny today. It was cloudy yesterday.",
+                                                                    "noteRu":  "ВСЕГДА начинаем с IT: It\u0027s sunny / It was cloudy!",
+                                                                    "ttsText":  "sunny. cloudy."
+                                                                },
+                                                                {
+                                                                    "badge":  "🌧️",
+                                                                    "wordEn":  "rainy / windy",
+                                                                    "translationRu":  "дождливо / ветрено",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈreɪni/ • /ˈwɪndi/",
+                                                                    "exampleEn":  "It was very rainy and windy.",
+                                                                    "ttsText":  "rainy. windy."
+                                                                },
+                                                                {
+                                                                    "badge":  "❄️",
+                                                                    "wordEn":  "snowy",
+                                                                    "translationRu":  "снежно",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈsnəʊi/",
+                                                                    "exampleEn":  "It\u0027s snowy in winter.",
+                                                                    "ttsText":  "snowy"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи температуру и влажность (hot, warm, cold, wet, dry)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🌡️ Температура • 2 из 2",
+                                             "titleRu":  "Жарко, тепло, холодно, сыро и сухо",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🔥",
+                                                                    "wordEn":  "hot / warm / cold",
+                                                                    "translationRu":  "жарко / тепло / холодно",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/hɒt/ • /wɔːm/ • /kəʊld/",
+                                                                    "exampleEn":  "It\u0027s hot in summer and cold in winter.",
+                                                                    "ttsText":  "hot. warm. cold."
+                                                                },
+                                                                {
+                                                                    "badge":  "💧",
+                                                                    "wordEn":  "wet / dry",
+                                                                    "translationRu":  "мокро (сыро) / сухо",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/wet/ • /draɪ/",
+                                                                    "exampleEn":  "Take an umbrella — it\u0027s wet! Today is dry.",
+                                                                    "ttsText":  "wet. dry."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини слова погоды с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "sunny",
+                                            "ru":  "солнечно"
+                                        },
+                                        {
+                                            "en":  "cloudy",
+                                            "ru":  "облачно"
+                                        },
+                                        {
+                                            "en":  "rainy",
+                                            "ru":  "дождливо"
+                                        },
+                                        {
+                                            "en":  "windy",
+                                            "ru":  "ветрено"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини пары противоположностей о погоде!",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на антоним справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "hot",
+                                            "ru":  "cold"
+                                        },
+                                        {
+                                            "en":  "wet",
+                                            "ru":  "dry"
+                                        },
+                                        {
+                                            "en":  "sunny",
+                                            "ru":  "cloudy"
+                                        },
+                                        {
+                                            "en":  "summer",
+                                            "ru":  "winter"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай прогноз погоды на вчера и выбери верную пару",
+                          "ttsText":  "Yesterday it was very windy and rainy.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "ветрено и дождливо"
+                                          },
+                                          {
+                                              "label":  "солнечно и жарко"
+                                          },
+                                          {
+                                              "label":  "снежно и сухо"
+                                          },
+                                          {
+                                              "label":  "облачно и тепло"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай про поездку и выбери погоду в Испании",
+                          "ttsText":  "In July it was hot, sunny, and dry in Madrid.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "жарко, солнечно и сухо"
+                                          },
+                                          {
+                                              "label":  "холодно, снежно и мокро"
+                                          },
+                                          {
+                                              "label":  "облачно и ветрено"
+                                          },
+                                          {
+                                              "label":  "тепло и дождливо"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Какая это погода: приятная для прогулки или лучше взять зонт/пальто?",
+                          "buckets":  [
+                                          "☀️ Приятно гулять",
+                                          "🧥 Нужен зонт или тёплое пальто"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "sunny",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "rainy",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "warm",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "snowy",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "dry",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "wet",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Вчера было холодно»?",
+                          "options":  [
+                                          {
+                                              "label":  "It was cold yesterday."
+                                          },
+                                          {
+                                              "label":  "Was cold yesterday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В английском предложении нельзя пропускать подлежащее — для погоды всегда ставим It!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Сравни погоду вчера и сегодня!",
+                          "questionText":  "Yesterday it ___ rainy and wet, but today it ___ sunny and dry!",
+                          "gapAnswers":  [
+                                             "was",
+                                             "is"
+                                         ],
+                          "wordBank":  [
+                                           "was",
+                                           "is",
+                                           "were",
+                                           "are"
+                                       ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Вчера было очень ветрено и холодно.»",
+                          "questionText":  "Вчера было очень ветрено и холодно.",
+                          "phraseTokens":  [
+                                               "It",
+                                               "was",
+                                               "very",
+                                               "windy",
+                                               "and",
+                                               "cold",
+                                               "yesterday."
+                                           ],
+                          "extraTokens":  [
+                                              "were",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L08",
+        "order":  135,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "phonetics",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U12-L05"
+                          ],
+        "titleEn":  "did you /ˈdɪdʒu/ \u0026 Stress",
+        "titleRu":  "Фонетика: быстрое did you (/ˈdɪdʒu/) и ударение в вопросах",
+        "subtitleRu":  "d + y = «дж» (/ˈdɪdʒu/) • главный ударный слог — на смысловом глаголе (GO, BUY, EAT)!",
+        "coreGoalRu":  "Узнавать в быстрой речи маркер прошлого did you (/ˈdɪdʒu/) и отделять прошлое от настоящего",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Послушай, как носители сливают «did you» в одно короткое слово!",
+                          "theoryCard":  {
+                                             "kind":  "phonetics_lab",
+                                             "badgeRu":  "🎧 Фонетика • did you = /ˈdɪdʒu/",
+                                             "titleRu":  "«дид ю» превращается в быстрое «ДИ-джу»!",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🔗",
+                                                                    "wordEn":  "Did you GO? (/ˈdɪdʒu ɡəʊ/)",
+                                                                    "translationRu":  "d + y -\u003e звук «дж» (как в would you!)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈdɪdʒu/",
+                                                                    "ttsText":  "Did you go? Did you buy it? Did you see Anna?"
+                                                                },
+                                                                {
+                                                                    "badge":  "🎯",
+                                                                    "wordEn":  "What did you EAT?",
+                                                                    "translationRu":  "главное ударение на смысловом глаголе!",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/wɒt ˈdɪdʒu iːt/",
+                                                                    "ttsText":  "What did you eat? Where did you go?"
+                                                                },
+                                                                {
+                                                                    "badge":  "⚡",
+                                                                    "wordEn":  "Do you vs Did you",
+                                                                    "translationRu":  "do you (/dəju/) = обычно • did you (/ˈdɪdʒu/) = в прошлом!",
+                                                                    "speakerRole":  "cat",
+                                                                    "ttsText":  "Do you go by bus? Did you go by bus?"
+                                                                }
+                                                            ],
+                                             "tipRu":  "Услышал звук «дж» в начале вопроса («Диджу...?») — тебя точно спрашивают о ПРОШЛОМ!"
+                                         }
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос: тебя спрашивают про ПРОШЛОЕ (Did you) или про ПРИВЫЧКУ (Do you)?",
+                          "ttsText":  "Did you buy that jacket?",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "Прошлое (Did you buy...?)"
+                                          },
+                                          {
+                                              "label":  "Привычка (Do you buy...?)"
+                                          },
+                                          {
+                                              "label":  "Умение (Can you buy...?)"
+                                          },
+                                          {
+                                              "label":  "Предложение (Would you like...?)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай быстрый вопрос и выбери точный смысл",
+                          "ttsText":  "What did you eat for lunch yesterday?",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "Что ты ел на обед вчера?"
+                                          },
+                                          {
+                                              "label":  "Что ты обычно ешь на обед?"
+                                          },
+                                          {
+                                              "label":  "Где ты обедал вчера?"
+                                          },
+                                          {
+                                              "label":  "Во сколько ты поужинал?"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос про транспорт: это обычно или вчера?",
+                          "ttsText":  "Do you usually go to work by train?",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "Обычно / привычка (Do you...?)"
+                                          },
+                                          {
+                                              "label":  "В прошлом (Did you...?)"
+                                          },
+                                          {
+                                              "label":  "Про вчера (Were you...?)"
+                                          },
+                                          {
+                                              "label":  "Про умение (Can you...?)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой звук образуется при слиянии слов «did + you» в быстрой речи?",
+                          "options":  [
+                                          {
+                                              "label":  "/dʒ/ («ди-джу»)"
+                                          },
+                                          {
+                                              "label":  "/s/ («ди-сю»)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "d + y в английском сливаются в мягкий звук /dʒ/: did you -\u003e /ˈdɪdʒu/ (как would you -\u003e /ˈwʊdʒu/)!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "В вопросе «Did you BUY that coat?» на какое слово падает смысловое ударение?",
+                          "options":  [
+                                          {
+                                              "label":  "на смысловые слова BUY / COAT"
+                                          },
+                                          {
+                                              "label":  "на слово YOU"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В английском ударны главные по смыслу слова (действия и предметы), а did you произносится быстро!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос и выбери грамматически правильный ответ",
+                          "ttsText":  "Did you meet Tom two days ago?",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "Yes, I did!"
+                                          },
+                                          {
+                                              "label":  "Yes, I was!"
+                                          },
+                                          {
+                                              "label":  "Yes, I do!"
+                                          },
+                                          {
+                                              "label":  "Yes, I met!"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос и выбери верный ответ по смыслу",
+                          "ttsText":  "Where did you go last summer?",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "We went to Italy!"
+                                          },
+                                          {
+                                              "label":  "Yes, I did."
+                                          },
+                                          {
+                                              "label":  "Two weeks ago."
+                                          },
+                                          {
+                                              "label":  "It was sunny."
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели вопросы: о ПРОШЛОМ (Did you...?) или об ОБЫЧНОЙ ЖИЗНИ (Do you...?)?",
+                          "buckets":  [
+                                          "⏪ Прошлое (Did you...?)",
+                                          "🔁 Обычно (Do you...?)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "Did you see Anna yesterday?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Do you live near here?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "What did you buy?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "What time do you get up?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "Did you have a good weekend?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Do you like pasta?",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини быструю связку с её смыслом",
+                          "pairInstructionRu":  "Нажми на связку слева, затем на значение справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "did you /ˈdɪdʒu/",
+                                            "ru":  "вопрос о прошлом"
+                                        },
+                                        {
+                                            "en":  "do you /dəju/",
+                                            "ru":  "вопрос о привычке"
+                                        },
+                                        {
+                                            "en":  "would you /ˈwʊdʒu/",
+                                            "ru":  "вежливое предложение"
+                                        },
+                                        {
+                                            "en":  "can you /kənju/",
+                                            "ru":  "умение или просьба"
+                                        }
+                                    ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L09",
+        "order":  136,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "function",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U12-L05",
+                              "U12-L06",
+                              "U12-L07"
+                          ],
+        "titleEn":  "Weekend Story \u0026 Reactions",
+        "titleRu":  "История о выходных и живые реакции",
+        "subtitleRu":  "How was your weekend? • Really? • That\u0027s great! • Oh no! • Nice!",
+        "coreGoalRu":  "Рассказать короткую историю о выходных (с was/were и V2) и живо реагировать на рассказ друга",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Прочитай естественный диалог друзей в понедельник утром!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🗣️ Диалог • Как прошли выходные?",
+                                             "titleRu":  "В понедельник утром",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Hi, Mark! How was your weekend?",
+                                                                       "textRu":  "Привет, Марк! Как прошли выходные?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "It was great! We went to the park two days ago and took lots of photos.",
+                                                                       "textRu":  "Отлично! Мы ходили в парк два дня назад и сделали кучу фото."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Really? Nice! Did you have good weather?",
+                                                                       "textRu":  "Правда? Классно! Погода была хорошая?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "On Saturday it was sunny, but on Sunday it was rainy! — Oh no!",
+                                                                       "textRu":  "В субботу было солнечно, а в воскресенье дождливо! — О нет!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини живые реакции слушателя с переводом",
+                          "pairInstructionRu":  "Нажми на реакцию слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Really?",
+                                            "ru":  "Правда? / Неужели?"
+                                        },
+                                        {
+                                            "en":  "That\u0027s great!",
+                                            "ru":  "Это здорово!"
+                                        },
+                                        {
+                                            "en":  "Oh no!",
+                                            "ru":  "О нет! (сочувствие)"
+                                        },
+                                        {
+                                            "en":  "How was your weekend?",
+                                            "ru":  "Как прошли выходные?"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Друг рассказывает: «Вчера я потерял свой зонт под дождём!» Какая реакция подходит?",
+                          "options":  [
+                                          {
+                                              "label":  "Oh no!"
+                                          },
+                                          {
+                                              "label":  "That\u0027s great!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Для неприятных новостей выражаем сочувствие: Oh no!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай историю Кейт о выходных и выбери верную карточку",
+                          "ttsText":  "My weekend was wonderful! I met Sofia at a new cafe, we ate croissants, and bought two books.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "встретила Софию в кафе • ели круассаны • купили 2 книги"
+                                          },
+                                          {
+                                              "label":  "поехала в горы • каталась на лыжах • было холодно"
+                                          },
+                                          {
+                                              "label":  "осталась дома • смотрела ТВ • было дождливо"
+                                          },
+                                          {
+                                              "label":  "работала в субботу • купила куртку"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Ответь другу на вопрос о выходных!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Hi, Clara! How was your weekend?"
+                                            },
+                                            {
+                                                "speakerName":  "Clara",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Было здорово! Мы ездили в музей и ели вкусную пасту.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "It was great! We went to a museum and ate nice pasta.",
+                                               "It were great! We goed to museum and eated pasta.",
+                                               "Did was great! We go museum yesterday."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Спроси у друга про погоду на выходных!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Elena",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Спроси: «Погода была хорошая?»",
+                                                "isMissing":  true
+                                            },
+                                            {
+                                                "speakerName":  "Liam",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Yes! It was warm and sunny."
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Did you have good weather?",
+                                               "Did you had good weather?",
+                                               "Was you have good weather?"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай диалог и определи, почему Том не пошёл в парк",
+                          "ttsText":  "We didn\u0027t go to the park yesterday because it was very wet and windy.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "было очень сыро и ветрено"
+                                          },
+                                          {
+                                              "label":  "он работал в офисе"
+                                          },
+                                          {
+                                              "label":  "парк был закрыт"
+                                          },
+                                          {
+                                              "label":  "было слишком жарко"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Контраст was (описание) и did (вопрос с действием) в одном диалоге!",
+                          "questionText":  "How ___ your holiday? — It ___ great! — Where ___ you go?",
+                          "gapAnswers":  [
+                                             "was",
+                                             "was",
+                                             "did"
+                                         ],
+                          "wordBank":  [
+                                           "was",
+                                           "was",
+                                           "did",
+                                           "were"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в вопросе про выходные!",
+                          "sentenceTokens":  [
+                                                 "Did",
+                                                 "you",
+                                                 "had",
+                                                 "a",
+                                                 "good",
+                                                 "weekend?"
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "have",
+                                             "has",
+                                             "having"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Did you have a good weekend?"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Два дня назад мы ходили в парк, но было дождливо.»",
+                          "questionText":  "Два дня назад мы ходили в парк, но было дождливо.",
+                          "phraseTokens":  [
+                                               "Two",
+                                               "days",
+                                               "ago",
+                                               "we",
+                                               "went",
+                                               "to",
+                                               "the",
+                                               "park,",
+                                               "but",
+                                               "it",
+                                               "was",
+                                               "rainy."
+                                           ],
+                          "extraTokens":  [
+                                              "goed",
+                                              "were"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U12-L10",
+        "order":  137,
+        "unitId":  "unit_12",
+        "unitNumber":  12,
+        "kind":  "review",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U12-L09"
+                          ],
+        "titleEn":  "Checkpoint Unit 12",
+        "titleRu":  "Финальный чек-поинт Unit 12 (20 заданий)",
+        "subtitleRu":  "12 неправильных глаголов, didn\u0027t + V1, Did + V1?, ago, погода и истории о прошлом + спираль U01–U11",
+        "coreGoalRu":  "Проверить уверенное владение всем Past Simple (be, -ed и V2) на 20 заданиях",
+        "wordsCount":  20,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Повтори главную шпаргалку Unit 12 перед 20 заданиями!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🏆 Шпаргалка Unit 12",
+                                             "titleRu":  "Полный Past Simple: V2, didn\u0027t, Did, ago и погода",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "12 главных V2",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "went / came / had / did / got / saw",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "группа 1"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "ate / drank / bought / made / took / met",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "группа 2"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "We went to Rome, saw a museum, ate pasta, and bought gifts!",
+                                                                      "translationRu":  "В отрицании и вопросе магнит DID снимает прошлое: didn\u0027t go, Did you see?"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "ago + погода + be",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "two days / a week + AGO",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "ago в конце!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "It was sunny / rainy / windy",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "всегда с It!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Were you...? vs Did you...?",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "be vs действие"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I didn\u0027t see him a week ago. Did you eat fish? — Yes, I did!",
+                                                                      "translationRu":  "How was your weekend? — It was great! Really? Oh no!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 1/20 • Соедини V1 с V2 (группа 1)",
+                          "pairInstructionRu":  "Нажми на V1 слева, затем на V2 справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "go",
+                                            "ru":  "went"
+                                        },
+                                        {
+                                            "en":  "come",
+                                            "ru":  "came"
+                                        },
+                                        {
+                                            "en":  "have",
+                                            "ru":  "had"
+                                        },
+                                        {
+                                            "en":  "see",
+                                            "ru":  "saw"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 2/20 • Соедини V1 с V2 (группа 2)",
+                          "pairInstructionRu":  "Нажми на V1 слева, затем на V2 справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "eat",
+                                            "ru":  "ate"
+                                        },
+                                        {
+                                            "en":  "drink",
+                                            "ru":  "drank"
+                                        },
+                                        {
+                                            "en":  "buy",
+                                            "ru":  "bought"
+                                        },
+                                        {
+                                            "en":  "take",
+                                            "ru":  "took"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 3/20 • Выбери грамотную фразу о вчерашнем дне:",
+                          "options":  [
+                                          {
+                                              "label":  "She bought a warm coat and met Anna."
+                                          },
+                                          {
+                                              "label":  "She buyed a warm coat and meeted Anna."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Неправильные глаголы не берут -ed: buy -\u003e bought, meet -\u003e met!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 4/20 • Вставь 3 формы V2 в мини-историю",
+                          "questionText":  "Yesterday Tom ___ up at 7, ___ a sandwich, and ___ the train to work.",
+                          "gapAnswers":  [
+                                             "got",
+                                             "ate",
+                                             "took"
+                                         ],
+                          "wordBank":  [
+                                           "got",
+                                           "ate",
+                                           "took",
+                                           "eated"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 5/20 • Исправь несуществующую форму глагола!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "wented",
+                                                 "to",
+                                                 "the",
+                                                 "beach",
+                                                 "last",
+                                                 "summer."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "went",
+                                             "go",
+                                             "going"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We went to the beach last summer."
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 6/20 • Проверь правило магнита с didn\u0027t!",
+                          "options":  [
+                                          {
+                                              "label":  "I didn\u0027t see him yesterday."
+                                          },
+                                          {
+                                              "label":  "I didn\u0027t saw him yesterday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "didn\u0027t уже показал прошлое -\u003e чистая форма V1 (see)!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 7/20 • Убери -ed после didn\u0027t!",
+                          "sentenceTokens":  [
+                                                 "She",
+                                                 "didn\u0027t",
+                                                 "worked",
+                                                 "on",
+                                                 "Saturday."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "work",
+                                             "works",
+                                             "working"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "She didn\u0027t work on Saturday."
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 8/20 • Заполни вопрос и краткий ответ в прошлом",
+                          "questionText":  "___ you ___ coffee this morning? — Yes, I ___!",
+                          "gapAnswers":  [
+                                             "Did",
+                                             "drink",
+                                             "did"
+                                         ],
+                          "wordBank":  [
+                                           "Did",
+                                           "drink",
+                                           "did",
+                                           "drank"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 9/20 • Исправь форму глагола в вопросе с Did!",
+                          "sentenceTokens":  [
+                                                 "Where",
+                                                 "did",
+                                                 "they",
+                                                 "bought",
+                                                 "those",
+                                                 "tickets?"
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "buy",
+                                             "buys",
+                                             "buying"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Where did they buy those tickets?"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 10/20 • Главный контраст прошлого: WAS/WERE или DID?",
+                          "buckets":  [
+                                          "🧩 Was / Were ...? (be)",
+                                          "🏃 Did ...? (действие)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ it rainy yesterday?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ you eat fish?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ they at home?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ she come early?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ the film good?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ he take photos?",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 11/20 • Как правильно сказать «три недели назад»?",
+                          "options":  [
+                                          {
+                                              "label":  "three weeks ago"
+                                          },
+                                          {
+                                              "label":  "ago three weeks"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Слово ago всегда стоит ПОСЛЕ периода времени, без предлогов!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 12/20 • Убери неверное слово в выражении давности!",
+                          "sentenceTokens":  [
+                                                 "My",
+                                                 "parents",
+                                                 "visited",
+                                                 "Rome",
+                                                 "two",
+                                                 "years",
+                                                 "before."
+                                             ],
+                          "errorTokenIndex":  6,
+                          "fixOptions":  [
+                                             "ago.",
+                                             "last.",
+                                             "yet."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "My parents visited Rome two years ago."
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 13/20 • Соедини слова погоды с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "sunny",
+                                            "ru":  "солнечно"
+                                        },
+                                        {
+                                            "en":  "windy",
+                                            "ru":  "ветрено"
+                                        },
+                                        {
+                                            "en":  "snowy",
+                                            "ru":  "снежно"
+                                        },
+                                        {
+                                            "en":  "wet",
+                                            "ru":  "сыро / мокро"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 14/20 • Выбери грамматически полную фразу о погоде:",
+                          "options":  [
+                                          {
+                                              "label":  "It was cloudy and cold yesterday."
+                                          },
+                                          {
+                                              "label":  "Was cloudy and cold on yesterday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Всегда начинаем с It, а перед yesterday предлог не нужен!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 15/20 • Фонетика did you: послушай и выбери точный вопрос",
+                          "ttsText":  "Did you make that cake yesterday?",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "Ты испекла этот торт вчера? (Did you make)"
+                                          },
+                                          {
+                                              "label":  "Ты любишь печь торты? (Do you make)"
+                                          },
+                                          {
+                                              "label":  "Ты умеешь печь торты? (Can you make)"
+                                          },
+                                          {
+                                              "label":  "Хочешь кусочек торта? (Would you like)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 16/20 • Послушай рассказ о поездке и выбери верную карточку",
+                          "ttsText":  "Three days ago we went to the mountains. It was snowy and cold, so we didn\u0027t swim, but we skied and drank hot tea!",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "3 дня назад • снежно и холодно • не плавали • катались на лыжах и пили чай"
+                                          },
+                                          {
+                                              "label":  "3 недели назад • жарко • плавали и ели рыбу"
+                                          },
+                                          {
+                                              "label":  "вчера • дождливо • остались в отеле"
+                                          },
+                                          {
+                                              "label":  "месяц назад • сухо • гуляли по городу"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 17/20 • Спираль (Unit 11/12): выбери фразу без единой ошибки!",
+                          "options":  [
+                                          {
+                                              "label":  "She was born in May, and she moved here a year ago."
+                                          },
+                                          {
+                                              "label":  "She born on May, and she move here ago a year."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "was born + IN May + moved (-ed) + a year ago!"
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 18/20 • Поддержи живой диалог о выходных",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Sofia",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "Did you have good weather at the weekend?"
+                                            },
+                                            {
+                                                "speakerName":  "Mark",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Нет! В субботу было дождливо и ветрено.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "No, we didn\u0027t! On Saturday it was rainy and windy.",
+                                               "No, we weren\u0027t! In Saturday was rain and wind.",
+                                               "No, we didn\u0027t had! Saturday rainy."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 19/20 • Преврати утверждение в вопрос (верни ate в V1!)",
+                          "sourceSentence":  "You ate fish at that cafe.",
+                          "transformGoalRu":  "Сделай вопрос (Did...?)",
+                          "phraseTokens":  [
+                                               "Did",
+                                               "you",
+                                               "eat",
+                                               "fish",
+                                               "at",
+                                               "that",
+                                               "cafe?"
+                                           ],
+                          "extraTokens":  [
+                                              "ate",
+                                              "Were"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 20/20 • Финальный шаг Unit 12! Собери фразу о встрече",
+                          "questionText":  "Я не видел его неделю назад.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "didn\u0027t",
+                                               "see",
+                                               "him",
+                                               "a",
+                                               "week",
+                                               "ago."
+                                           ],
+                          "extraTokens":  [
+                                              "saw",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    }
+]

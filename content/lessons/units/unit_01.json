@@ -1,0 +1,2411 @@
+[
+  {
+    "id": "U01-L01",
+    "order": 1,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "vocab",
+    "requiresAudio": true,
+    "titleEn": "Greetings & Goodbyes",
+    "titleRu": "Приветствия и прощания",
+    "subtitleRu": "10 базовых фраз встречи, знакомства и прощания",
+    "coreGoalRu": "10 базовых фраз начала и окончания разговора",
+    "wordsCount": 10,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Изучи фразы приветствия в разное время дня",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "📚 Словарь • Часть 1 из 2",
+          "titleRu": "Как поздороваться",
+          "subtitleRu": "Нажимай на динамик, чтобы услышать чёткое произношение",
+          "vocabItems": [
+            {
+              "badge": "👋",
+              "wordEn": "Hello! / Hi!",
+              "phonetic": "/həˈləʊ/ • /haɪ/",
+              "translationRu": "Здравствуйте! / Привет!",
+              "exampleEn": "Hello! Hi, Anna!",
+              "ttsText": "Hello! Hi!"
+            },
+            {
+              "badge": "🌅",
+              "wordEn": "Good morning",
+              "phonetic": "/ɡʊd ˈmɔːnɪŋ/",
+              "translationRu": "Доброе утро (до 12:00)",
+              "exampleEn": "Good morning! Nice day!",
+              "ttsText": "Good morning"
+            },
+            {
+              "badge": "☀️",
+              "wordEn": "Good afternoon",
+              "phonetic": "/ɡʊd ˌɑːftəˈnuːn/",
+              "translationRu": "Добрый день (с 12:00 до ~18:00)",
+              "exampleEn": "Good afternoon!",
+              "ttsText": "Good afternoon"
+            },
+            {
+              "badge": "🌆",
+              "wordEn": "Good evening",
+              "phonetic": "/ɡʊd ˈiːvnɪŋ/",
+              "translationRu": "Добрый вечер (после 18:00)",
+              "exampleEn": "Good evening, Tom!",
+              "ttsText": "Good evening",
+              "speakerRole": "dog"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Фразы знакомства, благодарности и прощания",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "📚 Словарь • Часть 2 из 2",
+          "titleRu": "Знакомство и прощание",
+          "vocabItems": [
+            {
+              "badge": "🤝",
+              "wordEn": "Nice to meet you.",
+              "translationRu": "Приятно познакомиться.",
+              "noteRu": "В ответ добавляем too: Nice to meet you, too!",
+              "ttsText": "Nice to meet you."
+            },
+            {
+              "badge": "💛",
+              "wordEn": "Thank you.",
+              "phonetic": "/ˈθæŋk juː/",
+              "translationRu": "Спасибо.",
+              "ttsText": "Thank you."
+            },
+            {
+              "badge": "🚪",
+              "wordEn": "Goodbye! / Bye!",
+              "translationRu": "До свидания! / Пока!",
+              "ttsText": "Goodbye! Bye!",
+              "speakerRole": "dog"
+            },
+            {
+              "badge": "✨",
+              "wordEn": "See you!",
+              "translationRu": "Увидимся!",
+              "exampleEn": "Bye! See you!",
+              "ttsText": "See you!"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Запомни частую ловушку с вечером и ночью",
+        "theoryCard": {
+          "kind": "trap_card",
+          "badgeRu": "⚠️ Осторожно, ловушка!",
+          "titleRu": "Good evening или Good night?",
+          "traps": [
+            {
+              "wrongEn": "Good night! Nice to meet you.",
+              "rightEn": "Good evening! Nice to meet you.",
+              "reasonRu": "Good night говорят только перед сном или прощаясь на ночь! При встрече вечером всегда говорим Good evening."
+            }
+          ],
+          "tipRu": "Встречаемся вечером = Good evening. Ложимся спать = Good night."
+        }
+      },
+      {
+        "type": "binary_choice",
+        "promptRu": "На часах 19:30. Ты пришёл на встречу и здороваешься:",
+        "questionText": "19:30 • Приветствие при встрече",
+        "options": [
+          { "label": "Good evening!", "sublabel": "Добрый вечер" },
+          { "label": "Good night!", "sublabel": "Спокойной ночи" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Верно! При встрече вечером здороваемся фразой Good evening!"
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай фразу и выбери верный перевод",
+        "ttsText": "Nice to meet you.",
+        "options": [
+          { "label": "Приятно познакомиться" },
+          { "label": "Добрый день" },
+          { "label": "Увидимся" },
+          { "label": "Большое спасибо" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "sort_buckets",
+        "enableAudio": true,
+        "promptRu": "Разложи фразы по двум корзинкам: встреча или прощание",
+        "buckets": [
+          "👋 Здороваемся",
+          "🚪 Прощаемся"
+        ],
+        "bucketItems": [
+          { "label": "Good morning", "bucketIndex": 0 },
+          { "label": "Goodbye", "bucketIndex": 1 },
+          { "label": "Hi!", "bucketIndex": 0 },
+          { "label": "See you!", "bucketIndex": 1 },
+          { "label": "Good afternoon", "bucketIndex": 0 },
+          { "label": "Bye!", "bucketIndex": 1 }
+        ]
+      },
+      {
+        "type": "match_pairs",
+        "promptRu": "Соедини английские фразы с их значением",
+        "pairs": [
+          { "en": "Good morning", "ru": "Доброе утро" },
+          { "en": "Good afternoon", "ru": "Добрый день" },
+          { "en": "Thank you", "ru": "Спасибо" },
+          { "en": "See you!", "ru": "Увидимся!" }
+        ]
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": true,
+        "promptRu": "Выбери подходящую ответную реплику в диалоге",
+        "chatTurns": [
+          {
+            "speakerName": "Anna",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "Hello! Nice to meet you."
+          },
+          {
+            "speakerName": "David",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "",
+            "hintRu": "Ответь вежливо: «Мне тоже приятно познакомиться!»",
+            "isMissing": true
+          }
+        ],
+        "replyOptions": [
+          "Nice to meet you, too!",
+          "Goodbye! See you!",
+          "Good night!"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "spot_mistake",
+        "promptRu": "Гость только что зашёл в кафе вечером. Найди ошибку!",
+        "translationRu": "Добрый вечер! Приятно познакомиться.",
+        "sentenceTokens": [
+          "Good",
+          "night!",
+          "Nice",
+          "to",
+          "meet",
+          "you."
+        ],
+        "errorTokenIndex": 1,
+        "fixOptions": [
+          "evening!",
+          "bye!",
+          "see!"
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Good evening! Nice to meet you.",
+        "explanationRu": "При встрече вечером говорим Good evening!"
+      },
+      {
+        "type": "build_phrase",
+        "promptRu": "Собери фразу «Приятно познакомиться!»",
+        "questionText": "Приятно познакомиться!",
+        "phraseTokens": [
+          "Nice",
+          "to",
+          "meet",
+          "you!"
+        ],
+        "extraTokens": [
+          "bye",
+          "morning"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01-L02",
+    "order": 2,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "vocab",
+    "requiresAudio": true,
+    "titleEn": "Countries",
+    "titleRu": "Страны",
+    "subtitleRu": "12 базовых названий стран и артикль the в the UK / the USA",
+    "coreGoalRu": "12 частотных названий стран",
+    "wordsCount": 12,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Запомни первую четвёрку стран — обрати внимание на the!",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🌍 Страны • 1 из 3",
+          "titleRu": "Россия, Британия, США и Германия",
+          "vocabItems": [
+            {
+              "badge": "🇷🇺",
+              "wordEn": "Russia",
+              "phonetic": "/ˈrʌʃə/",
+              "translationRu": "Россия",
+              "ttsText": "Russia"
+            },
+            {
+              "badge": "🇬🇧",
+              "wordEn": "the UK",
+              "phonetic": "/ðə ˌjuːˈkeɪ/",
+              "translationRu": "Великобритания",
+              "noteRu": "Всегда с артиклем the!",
+              "ttsText": "the UK"
+            },
+            {
+              "badge": "🇺🇸",
+              "wordEn": "the USA",
+              "phonetic": "/ðə ˌjuː.esˈeɪ/",
+              "translationRu": "США",
+              "noteRu": "Всегда с артиклем the!",
+              "ttsText": "the USA",
+              "speakerRole": "dog"
+            },
+            {
+              "badge": "🇩🇪",
+              "wordEn": "Germany",
+              "phonetic": "/ˈdʒɜːməni/",
+              "translationRu": "Германия",
+              "ttsText": "Germany"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Ещё 4 страны Европы — послушай произношение",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🌍 Страны • 2 из 3",
+          "titleRu": "Испания, Италия, Франция и Польша",
+          "vocabItems": [
+            {
+              "badge": "🇪🇸",
+              "wordEn": "Spain",
+              "phonetic": "/speɪn/",
+              "translationRu": "Испания",
+              "ttsText": "Spain"
+            },
+            {
+              "badge": "🇮🇹",
+              "wordEn": "Italy",
+              "phonetic": "/ˈɪtəli/",
+              "translationRu": "Италия",
+              "ttsText": "Italy"
+            },
+            {
+              "badge": "🇫🇷",
+              "wordEn": "France",
+              "phonetic": "/frɑːns/",
+              "translationRu": "Франция",
+              "ttsText": "France"
+            },
+            {
+              "badge": "🇵🇱",
+              "wordEn": "Poland",
+              "phonetic": "/ˈpəʊlənd/",
+              "translationRu": "Польша",
+              "ttsText": "Poland",
+              "speakerRole": "dog"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Восток, Америка и главное правило артикля the",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🌍 Страны • 3 из 3",
+          "titleRu": "Турция, Китай, Япония и Бразилия",
+          "vocabItems": [
+            {
+              "badge": "🇹🇷",
+              "wordEn": "Turkey",
+              "phonetic": "/ˈtɜːki/",
+              "translationRu": "Турция",
+              "ttsText": "Turkey"
+            },
+            {
+              "badge": "🇨🇳",
+              "wordEn": "China",
+              "phonetic": "/ˈtʃaɪnə/",
+              "translationRu": "Китай (читается «Чайна»!)",
+              "ttsText": "China"
+            },
+            {
+              "badge": "🇯🇵",
+              "wordEn": "Japan",
+              "phonetic": "/dʒəˈpæn/",
+              "translationRu": "Япония (ударение на 2-й слог!)",
+              "ttsText": "Japan",
+              "speakerRole": "dog"
+            },
+            {
+              "badge": "🇧🇷",
+              "wordEn": "Brazil",
+              "phonetic": "/brəˈzɪl/",
+              "translationRu": "Бразилия",
+              "ttsText": "Brazil"
+            }
+          ],
+          "traps": [
+            {
+              "wrongEn": "from UK / from USA",
+              "rightEn": "from the UK / from the USA",
+              "reasonRu": "Обычные страны (Spain, Russia) идут без артикля, но перед составными сокращениями the UK и the USA артикль the обязателен!"
+            }
+          ]
+        }
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай название страны и выбери перевод",
+        "ttsText": "Germany",
+        "options": [
+          { "label": "Германия" },
+          { "label": "Япония" },
+          { "label": "Польша" },
+          { "label": "Турция" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "binary_choice",
+        "promptRu": "Как правильно назвать Великобританию в предложении?",
+        "questionText": "Великобритания по-английски",
+        "options": [
+          { "label": "the UK", "sublabel": "с артиклем the" },
+          { "label": "a UK", "sublabel": "с артиклем a" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Отлично! Всегда говорим the UK и the USA."
+      },
+      {
+        "type": "sort_buckets",
+        "enableAudio": true,
+        "promptRu": "Распредели страны: где нужен артикль the, а где нет?",
+        "buckets": [
+          "Нужен the",
+          "Без артикля"
+        ],
+        "bucketItems": [
+          { "label": "the UK", "bucketIndex": 0 },
+          { "label": "Spain", "bucketIndex": 1 },
+          { "label": "the USA", "bucketIndex": 0 },
+          { "label": "China", "bucketIndex": 1 },
+          { "label": "Brazil", "bucketIndex": 1 },
+          { "label": "Russia", "bucketIndex": 1 }
+        ]
+      },
+      {
+        "type": "match_pairs",
+        "promptRu": "Соедини английские названия стран с русскими",
+        "pairs": [
+          { "en": "Spain", "ru": "Испания" },
+          { "en": "Poland", "ru": "Польша" },
+          { "en": "Turkey", "ru": "Турция" },
+          { "en": "China", "ru": "Китай" }
+        ]
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай и выбери услышанную страну",
+        "ttsText": "Brazil",
+        "speakerRole": "dog",
+        "options": [
+          { "label": "Brazil", "sublabel": "Бразилия" },
+          { "label": "France", "sublabel": "Франция" },
+          { "label": "Italy", "sublabel": "Италия" },
+          { "label": "Japan", "sublabel": "Япония" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "build_word",
+        "promptRu": "Собери название страны «Испания» по буквам",
+        "translationRu": "Испания",
+        "targetWord": "SPAIN"
+      },
+      {
+        "type": "build_word",
+        "promptRu": "Собери название страны «Япония» по буквам",
+        "translationRu": "Япония",
+        "targetWord": "JAPAN"
+      }
+    ]
+  },
+  {
+    "id": "U01-L03",
+    "order": 3,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "vocab",
+    "requiresAudio": true,
+    "prerequisites": ["U01-L02"],
+    "titleEn": "Nationalities & Languages",
+    "titleRu": "Национальности и языки",
+    "subtitleRu": "12 национальностей, связь со странами и заглавная буква",
+    "coreGoalRu": "12 базовых национальностей",
+    "wordsCount": 12,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Посмотри, как страна превращается в национальность (-an / -ian)",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🙋 Национальности • Группа 1",
+          "titleRu": "Окончания -an / -ian",
+          "subtitleRu": "Эти же слова обозначают и язык!",
+          "vocabItems": [
+            {
+              "badge": "🇷🇺",
+              "wordEn": "Russia → Russian",
+              "phonetic": "/ˈrʌʃən/",
+              "translationRu": "русский / русский язык",
+              "ttsText": "Russia. Russian."
+            },
+            {
+              "badge": "🇺🇸",
+              "wordEn": "the USA → American",
+              "phonetic": "/əˈmerɪkən/",
+              "translationRu": "американец / американский",
+              "ttsText": "the USA. American.",
+              "speakerRole": "dog"
+            },
+            {
+              "badge": "🇮🇹",
+              "wordEn": "Italy → Italian",
+              "phonetic": "/ɪˈtæliən/",
+              "translationRu": "итальянец / итальянский",
+              "ttsText": "Italy. Italian."
+            },
+            {
+              "badge": "🇧🇷",
+              "wordEn": "Brazil → Brazilian",
+              "phonetic": "/brəˈzɪliən/",
+              "translationRu": "бразилец / бразильский",
+              "ttsText": "Brazil. Brazilian."
+            },
+            {
+              "badge": "🇩🇪",
+              "wordEn": "Germany → German",
+              "phonetic": "/ˈdʒɜːmən/",
+              "translationRu": "немец / немецкий (короче, чем страна!)",
+              "ttsText": "Germany. German."
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Окончания -ish, -ese и особое слово French",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🙋 Национальности • Группа 2",
+          "titleRu": "Окончания -ish, -ese и French",
+          "vocabItems": [
+            {
+              "badge": "🇬🇧",
+              "wordEn": "British • Spanish",
+              "translationRu": "британский • испанский",
+              "ttsText": "British. Spanish."
+            },
+            {
+              "badge": "🇵🇱",
+              "wordEn": "Polish • Turkish",
+              "translationRu": "польский • турецкий",
+              "ttsText": "Polish. Turkish.",
+              "speakerRole": "dog"
+            },
+            {
+              "badge": "🇨🇳",
+              "wordEn": "Chinese • Japanese",
+              "phonetic": "/ˌtʃaɪˈniːz/ • /ˌdʒæpəˈniːz/",
+              "translationRu": "китайский • японский",
+              "ttsText": "Chinese. Japanese."
+            },
+            {
+              "badge": "🇫🇷",
+              "wordEn": "France → French",
+              "phonetic": "/frentʃ/",
+              "translationRu": "француз / французский",
+              "ttsText": "France. French."
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Две главные ловушки с национальностями",
+        "theoryCard": {
+          "kind": "trap_card",
+          "badgeRu": "⚠️ Осторожно, ловушка!",
+          "titleRu": "Заглавная буква и Германия!",
+          "traps": [
+            {
+              "wrongEn": "russian, spanish, english",
+              "rightEn": "Russian, Spanish, English",
+              "reasonRu": "В английском национальности и языки ВСЕГДА пишутся с большой (заглавной) буквы!"
+            },
+            {
+              "wrongEn": "Germany = немец",
+              "rightEn": "Germany = Германия • German = немец",
+              "reasonRu": "Длинное слово Germany — это страна, а короткое German — национальность и язык."
+            }
+          ]
+        }
+      },
+      {
+        "type": "match_pairs",
+        "promptRu": "Соедини страну с её национальностью",
+        "pairs": [
+          { "en": "the UK", "ru": "British" },
+          { "en": "France", "ru": "French" },
+          { "en": "China", "ru": "Chinese" },
+          { "en": "Germany", "ru": "German" }
+        ]
+      },
+      {
+        "type": "sort_buckets",
+        "enableAudio": true,
+        "promptRu": "Разложи слова: где Страна, а где Национальность?",
+        "buckets": [
+          "🌍 Страна",
+          "🙋 Национальность"
+        ],
+        "bucketItems": [
+          { "label": "Spain", "bucketIndex": 0 },
+          { "label": "Spanish", "bucketIndex": 1 },
+          { "label": "Turkish", "bucketIndex": 1 },
+          { "label": "Turkey", "bucketIndex": 0 },
+          { "label": "Polish", "bucketIndex": 1 },
+          { "label": "Poland", "bucketIndex": 0 }
+        ]
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай слово и выбери точный перевод",
+        "ttsText": "Japanese",
+        "options": [
+          { "label": "японский / японец" },
+          { "label": "Япония (страна)" },
+          { "label": "китайский" },
+          { "label": "немецкий" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "binary_choice",
+        "promptRu": "Как правильно написать слово «итальянский» по-английски?",
+        "questionText": "Заглавная или строчная буква?",
+        "options": [
+          { "label": "Italian", "sublabel": "с заглавной буквы" },
+          { "label": "italian", "sublabel": "со строчной буквы" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Верно! Национальности и языки в английском всегда с большой буквы."
+      },
+      {
+        "type": "fill_gap",
+        "promptRu": "Образуй национальности от стран",
+        "questionText": "Brazil → ___  •  the USA → ___",
+        "gapAnswers": ["Brazilian", "American"],
+        "wordBank": ["Brazilian", "American", "British", "Brazil"]
+      },
+      {
+        "type": "build_word",
+        "promptRu": "Собери национальность «британский» по буквам",
+        "translationRu": "Британский (из the UK)",
+        "targetWord": "BRITISH"
+      },
+      {
+        "type": "build_word",
+        "promptRu": "Собери слово «французский» по буквам",
+        "translationRu": "Французский (из France)",
+        "targetWord": "FRENCH"
+      }
+    ]
+  },
+  {
+    "id": "U01-L04",
+    "order": 4,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "vocab",
+    "requiresAudio": true,
+    "titleEn": "Numbers 0–10",
+    "titleRu": "Числа 0–10",
+    "subtitleRu": "Счёт от 0 до 10, номера комнат и телефонов (0 = oh)",
+    "coreGoalRu": "Счёт 0–10 для номеров и телефонов",
+    "wordsCount": 11,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Числа от 0 до 5 — послушай каждое слово",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🔢 Числа • 0–5",
+          "titleRu": "От нуля до пяти",
+          "vocabItems": [
+            {
+              "badge": "0",
+              "wordEn": "zero / oh",
+              "phonetic": "/ˈzɪərəʊ/ • /əʊ/",
+              "translationRu": "ноль (в телефонах часто oh!)",
+              "ttsText": "zero. oh."
+            },
+            {
+              "badge": "1–2",
+              "wordEn": "one • two",
+              "phonetic": "/wʌn/ • /tuː/",
+              "translationRu": "один • два",
+              "ttsText": "one, two"
+            },
+            {
+              "badge": "3",
+              "wordEn": "three",
+              "phonetic": "/θriː/",
+              "translationRu": "три (кончик языка между зубами!)",
+              "ttsText": "three"
+            },
+            {
+              "badge": "4–5",
+              "wordEn": "four • five",
+              "phonetic": "/fɔː/ • /faɪv/",
+              "translationRu": "четыре • пять",
+              "ttsText": "four, five",
+              "speakerRole": "dog"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Числа от 6 до 10 и секрет телефонных номеров",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🔢 Числа • 6–10",
+          "titleRu": "От шести до десяти",
+          "vocabItems": [
+            {
+              "badge": "6–7",
+              "wordEn": "six • seven",
+              "translationRu": "шесть • семь",
+              "ttsText": "six, seven"
+            },
+            {
+              "badge": "8",
+              "wordEn": "eight",
+              "phonetic": "/eɪt/",
+              "translationRu": "восемь (буквы gh не читаются!)",
+              "ttsText": "eight"
+            },
+            {
+              "badge": "9–10",
+              "wordEn": "nine • ten",
+              "translationRu": "девять • десять",
+              "ttsText": "nine, ten",
+              "speakerRole": "dog"
+            }
+          ],
+          "traps": [
+            {
+              "wrongEn": "502 = five hundred two (в телефоне)",
+              "rightEn": "502 = five - oh - two",
+              "reasonRu": "Номера телефонов диктуют по одной цифре, а 0 обычно произносят как oh!"
+            }
+          ]
+        }
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай номер комнаты и выбери ответ",
+        "ttsText": "Room eight.",
+        "options": [
+          { "label": "Комната 8" },
+          { "label": "Комната 6" },
+          { "label": "Комната 3" },
+          { "label": "Комната 9" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "match_pairs",
+        "promptRu": "Соедини цифры с английскими словами",
+        "pairs": [
+          { "en": "3", "ru": "three" },
+          { "en": "4", "ru": "four" },
+          { "en": "7", "ru": "seven" },
+          { "en": "9", "ru": "nine" }
+        ]
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай три цифры кода и выбери их",
+        "ttsText": "oh, two, five",
+        "speakerRole": "dog",
+        "options": [
+          { "label": "0-2-5" },
+          { "label": "8-2-5" },
+          { "label": "0-3-5" },
+          { "label": "1-2-4" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": true,
+        "promptRu": "Послушай фрагмент телефонного номера:",
+        "ttsText": "five, nine, oh, six",
+        "options": [
+          { "label": "5-9-0-6" },
+          { "label": "5-9-8-6" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Отлично услышал! Oh в телефонном номере — это цифра 0."
+      },
+      {
+        "type": "fill_gap",
+        "promptRu": "Вставь пропущенные числа по порядку счёта",
+        "questionText": "one, two, ___, four, five, ___",
+        "gapAnswers": ["three", "six"],
+        "wordBank": ["three", "six", "eight", "ten"]
+      },
+      {
+        "type": "build_word",
+        "promptRu": "Собери слово «восемь» (помни про немые gh!)",
+        "translationRu": "8 — восемь",
+        "targetWord": "EIGHT"
+      },
+      {
+        "type": "build_word",
+        "promptRu": "Собери слово «три» по буквам",
+        "translationRu": "3 — три",
+        "targetWord": "THREE"
+      },
+      {
+        "type": "build_phrase",
+        "promptRu": "Собери фразу «Комната семь.»",
+        "questionText": "Комната семь.",
+        "phraseTokens": ["Room", "seven."],
+        "extraTokens": ["oh", "nine"]
+      }
+    ]
+  },
+  {
+    "id": "U01-L05",
+    "order": 5,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "phonetics",
+    "requiresAudio": true,
+    "titleEn": "Alphabet & Spelling",
+    "titleRu": "Алфавит и спеллинг",
+    "subtitleRu": "Трудные буквы A/E/I, G/J, V/W, удвоение Double и диктовка имён",
+    "coreGoalRu": "Чтение букв A–Z и диктовка имени по буквам",
+    "wordsCount": 8,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Сравни звучание трёх самых коварных гласных букв",
+        "theoryCard": {
+          "kind": "phonetics_lab",
+          "badgeRu": "🎧 Фонетика • Гласные буквы",
+          "titleRu": "Не путай буквы A, E и I!",
+          "subtitleRu": "В английском их названия звучат совсем не как в немецком или русском",
+          "vocabItems": [
+            {
+              "badge": "A a",
+              "wordEn": "Letter A",
+              "phonetic": "/eɪ/ — «эй»",
+              "translationRu": "Звучит как в слове day (A, H, J, K)",
+              "ttsText": "A"
+            },
+            {
+              "badge": "E e",
+              "wordEn": "Letter E",
+              "phonetic": "/iː/ — «и-и»",
+              "translationRu": "Долгий звук «и»! (B, C, D, E, G, P, T, V)",
+              "ttsText": "E"
+            },
+            {
+              "badge": "I i",
+              "wordEn": "Letter I",
+              "phonetic": "/aɪ/ — «ай»",
+              "translationRu": "Звучит так же, как слово I («я»)!",
+              "ttsText": "I"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Пары согласных G / J, V / W и слово Double",
+        "theoryCard": {
+          "kind": "phonetics_lab",
+          "badgeRu": "🎧 Фонетика • Согласные и Double",
+          "titleRu": "G или J? И как назвать две одинаковые буквы",
+          "vocabItems": [
+            {
+              "badge": "G vs J",
+              "wordEn": "G /dʒiː/  •  J /dʒeɪ/",
+              "translationRu": "G = «джи» (рифмуется с E), J = «джей» (рифмуется с A)!",
+              "ttsText": "G. J."
+            },
+            {
+              "badge": "V vs W",
+              "wordEn": "V /viː/  •  W /ˈdʌbəl.juː/",
+              "translationRu": "V = «ви», W = «дабл-ю»",
+              "ttsText": "V. W.",
+              "speakerRole": "dog"
+            },
+            {
+              "badge": "LL",
+              "wordEn": "Double L",
+              "phonetic": "/ˈdʌbəl el/",
+              "translationRu": "Удвоенная буква (две буквы подряд: A-N-N-A = A, double N, A)",
+              "ttsText": "Double L"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "enableAudio": true,
+        "promptRu": "Послушай, как переспрашивают имя по буквам",
+        "theoryCard": {
+          "kind": "dialogue_scene",
+          "badgeRu": "💬 Мини-диалог • Спеллинг",
+          "titleRu": "How do you spell that?",
+          "dialogueTurns": [
+            {
+              "speakerName": "Tom",
+              "speakerRole": "dog",
+              "avatarEmoji": "👨",
+              "textEn": "How do you spell your name?",
+              "textRu": "Как пишется твоё имя по буквам?"
+            },
+            {
+              "speakerName": "Anna",
+              "speakerRole": "cat",
+              "avatarEmoji": "👩",
+              "textEn": "A - N - N - A. A, double N, A!",
+              "textRu": "Эй - эн - эн - эй. Эй, удвоенная эн, эй!"
+            }
+          ],
+          "tipRu": "Запомни готовый вопрос: How do you spell your name? / How do you spell that?"
+        }
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": true,
+        "promptRu": "Послушай букву и выбери, какая это буква алфавита:",
+        "ttsText": "E",
+        "options": [
+          { "label": "E", "sublabel": "звучит /iː/ («и-и»)" },
+          { "label": "I", "sublabel": "звучит /aɪ/ («ай»)" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Точно! Долгий звук «и-и» — это английская буква E."
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": true,
+        "promptRu": "Послушай и различи G и J:",
+        "ttsText": "J",
+        "speakerRole": "dog",
+        "options": [
+          { "label": "J", "sublabel": "/dʒeɪ/" },
+          { "label": "G", "sublabel": "/dʒiː/" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Отлично! «Джей» (/dʒeɪ/) — это буква J."
+      },
+      {
+        "type": "sort_buckets",
+        "enableAudio": true,
+        "promptRu": "Разложи буквы по звуку в их названии",
+        "buckets": [
+          "Звук /eɪ/ («эй»)",
+          "Звук /iː/ («и-и»)"
+        ],
+        "bucketItems": [
+          { "label": "A", "bucketIndex": 0 },
+          { "label": "E", "bucketIndex": 1 },
+          { "label": "J", "bucketIndex": 0 },
+          { "label": "G", "bucketIndex": 1 },
+          { "label": "K", "bucketIndex": 0 },
+          { "label": "B", "bucketIndex": 1 }
+        ]
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай диктовку имени по буквам и выбери его",
+        "ttsText": "J. O. H. N.",
+        "speakerRole": "dog",
+        "options": [
+          { "label": "JOHN" },
+          { "label": "GOHN" },
+          { "label": "JANE" },
+          { "label": "JOAN" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай фамилию по буквам (обрати внимание на double!)",
+        "ttsText": "B. E. double L.",
+        "options": [
+          { "label": "BELL" },
+          { "label": "BILL" },
+          { "label": "BALL" },
+          { "label": "BEL" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": true,
+        "promptRu": "Попроси собеседника продиктовать имя по буквам",
+        "chatTurns": [
+          {
+            "speakerName": "Elena",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "Hello! My name is Elena."
+          },
+          {
+            "speakerName": "Reception",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "",
+            "hintRu": "Спроси: «Как это пишется по буквам?»",
+            "isMissing": true
+          },
+          {
+            "speakerName": "Elena",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "E - L - E - N - A."
+          }
+        ],
+        "replyOptions": [
+          "How do you spell that?",
+          "Good night, Elena!",
+          "Thank you, goodbye!"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "build_phrase",
+        "promptRu": "Собери вопрос «Как пишется твоё имя по буквам?»",
+        "questionText": "Как пишется твоё имя по буквам?",
+        "phraseTokens": [
+          "How",
+          "do",
+          "you",
+          "spell",
+          "your",
+          "name?"
+        ],
+        "extraTokens": [
+          "double",
+          "bye"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01-L06",
+    "order": 6,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "grammar",
+    "requiresAudio": false,
+    "prerequisites": ["U01-L01", "U01-L02"],
+    "titleEn": "Verb \"be\" (I / you): Positive",
+    "titleRu": "Глагол be с I / you: утверждение",
+    "subtitleRu": "Связки I am (I'm) и You are (You're) для имени и страны",
+    "coreGoalRu": "I'm / You're + имя, страна или национальность",
+    "wordsCount": 4,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Посмотри, как Анна и Том рассказывают о себе",
+        "theoryCard": {
+          "kind": "dialogue_scene",
+          "badgeRu": "💬 Сценка • Глагол be",
+          "titleRu": "Знакомство: I'm и You're",
+          "dialogueTurns": [
+            {
+              "speakerName": "Anna",
+              "speakerRole": "cat",
+              "avatarEmoji": "👩",
+              "textEn": "Hello! I'm Anna. I'm from Spain.",
+              "textRu": "Привет! Я Анна. Я из Испании."
+            },
+            {
+              "speakerName": "Tom",
+              "speakerRole": "dog",
+              "avatarEmoji": "👨",
+              "textEn": "Hi, Anna! You're Spanish! I'm Tom, from the UK.",
+              "textRu": "Привет, Анна! Ты испанка! Я Том, из Великобритании."
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Переключай кнопки I и You — смотри, как собирается фраза!",
+        "theoryCard": {
+          "kind": "lego_builder",
+          "badgeRu": "🧱 Конструктор • Утверждение (+)",
+          "titleRu": "Глагол-связка am / are",
+          "subtitleRu": "Нажимай на вкладки, чтобы сравнить полную и разговорную краткую форму",
+          "legoVariants": [
+            {
+              "tabLabel": "I (я)",
+              "blocks": [
+                { "text": "I", "role": "subj", "labelRu": "Кто?" },
+                { "text": "am", "role": "verb", "labelRu": "Связка" },
+                { "text": "from Spain.", "role": "obj", "labelRu": "Откуда" }
+              ],
+              "transformLabelRu": "В живой речи склеиваем в I'm",
+              "transformBlocks": [
+                { "text": "I'm", "role": "verb", "labelRu": "I + am" },
+                { "text": "from Spain.", "role": "obj", "labelRu": "Откуда" }
+              ],
+              "exampleEn": "I'm Anna. I'm Russian.",
+              "translationRu": "Я Анна. Я русская.",
+              "ttsText": "I'm Anna. I'm Russian."
+            },
+            {
+              "tabLabel": "You (ты / вы)",
+              "blocks": [
+                { "text": "You", "role": "subj", "labelRu": "Кто?" },
+                { "text": "are", "role": "verb", "labelRu": "Связка" },
+                { "text": "in Room 7.", "role": "obj", "labelRu": "Где" }
+              ],
+              "transformLabelRu": "В живой речи склеиваем в You're",
+              "transformBlocks": [
+                { "text": "You're", "role": "verb", "labelRu": "You + are" },
+                { "text": "in Room 7.", "role": "obj", "labelRu": "Где" }
+              ],
+              "exampleEn": "You're from Brazil. You're Brazilian!",
+              "translationRu": "Ты из Бразилии. Ты бразилец!",
+              "ttsText": "You're from Brazil. You're Brazilian!",
+              "speakerRole": "dog"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Главная ошибка русскоговорящих на старте",
+        "theoryCard": {
+          "kind": "trap_card",
+          "badgeRu": "⚠️ Осторожно, ловушка!",
+          "titleRu": "Не теряй глагол-связку!",
+          "traps": [
+            {
+              "wrongEn": "I Anna. You from Russia.",
+              "rightEn": "I'm Anna. You're from Russia.",
+              "reasonRu": "По-русски мы говорим «Я Анна» без глагола, а в английском предложении ВСЕГДА должен быть глагол-связка (am / are)!"
+            }
+          ]
+        }
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": false,
+        "promptRu": "Выбери правильное начало для фразы «Я из Италии»:",
+        "questionText": "___ from Italy.",
+        "translationRu": "Я из Италии.",
+        "options": [
+          { "label": "I'm" },
+          { "label": "You're" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Вставь полные формы глагола be (am или are)",
+        "questionText": "Hello! I ___ Max, and you ___ in Room 4.",
+        "translationRu": "Привет! Я Макс, а ты в комнате 4.",
+        "gapAnswers": ["am", "are"],
+        "wordBank": ["am", "are", "from", "to"]
+      },
+      {
+        "type": "match_pairs",
+        "enableAudio": false,
+        "promptRu": "Соедини полные формы и фразы с краткими и переводом",
+        "pairs": [
+          { "en": "I am", "ru": "I'm" },
+          { "en": "You are", "ru": "You're" },
+          { "en": "I'm from France.", "ru": "Я из Франции." },
+          { "en": "You're British.", "ru": "Ты британец." }
+        ]
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "В предложении пропущена связка! Нажми на ошибочное место",
+        "translationRu": "Привет! Я из Бразилии.",
+        "sentenceTokens": [
+          "Hello!",
+          "I",
+          "from",
+          "Brazil."
+        ],
+        "errorTokenIndex": 1,
+        "fixOptions": [
+          "I'm",
+          "You're",
+          "Are"
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Hello! I'm from Brazil.",
+        "explanationRu": "В английском нельзя сказать I from — нужна связка I'm!"
+      },
+      {
+        "type": "transform_phrase",
+        "enableAudio": false,
+        "promptRu": "Замени полную форму на краткую разговорную",
+        "sourceSentence": "You are from the UK.",
+        "transformGoalRu": "Сделай краткую форму ('re)",
+        "phraseTokens": [
+          "You're",
+          "from",
+          "the",
+          "UK."
+        ],
+        "extraTokens": [
+          "I'm",
+          "am"
+        ]
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Собери предложение «Я из Японии.»",
+        "questionText": "Я из Японии.",
+        "phraseTokens": [
+          "I'm",
+          "from",
+          "Japan."
+        ],
+        "extraTokens": [
+          "You're",
+          "Japanese"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01-L07",
+    "order": 7,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "grammar",
+    "requiresAudio": false,
+    "prerequisites": ["U01-L06"],
+    "titleEn": "Verb \"be\" (I / you): Negative",
+    "titleRu": "Глагол be с I / you: отрицание",
+    "subtitleRu": "Отрицания I'm not и You aren't без путаницы",
+    "coreGoalRu": "Отрицательные формы I'm not и You aren't",
+    "wordsCount": 3,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Посмотри, куда встаёт частица not в отрицании",
+        "theoryCard": {
+          "kind": "lego_builder",
+          "badgeRu": "🧱 Конструктор • Отрицание (–)",
+          "titleRu": "I'm not и You aren't",
+          "subtitleRu": "Переключай вкладки I и You — заметь, как по-разному они сокращаются!",
+          "legoVariants": [
+            {
+              "tabLabel": "I'm not (я не)",
+              "blocks": [
+                { "text": "I'm", "role": "verb", "labelRu": "Я есть" },
+                { "text": "not", "role": "neg", "labelRu": "НЕ" },
+                { "text": "from Italy.", "role": "obj", "labelRu": "Откуда" }
+              ],
+              "exampleEn": "I'm not from Italy. I'm from Spain.",
+              "translationRu": "Я не из Италии. Я из Испании.",
+              "noteRu": "С I склеиваются I + am → I'm, а слово not остаётся отдельно!",
+              "ttsText": "I'm not from Italy. I'm from Spain."
+            },
+            {
+              "tabLabel": "You aren't (ты не)",
+              "blocks": [
+                { "text": "You", "role": "subj", "labelRu": "Ты / Вы" },
+                { "text": "aren't", "role": "neg", "labelRu": "are + not" },
+                { "text": "in Room 3.", "role": "obj", "labelRu": "Где" }
+              ],
+              "exampleEn": "You aren't late! You're in time.",
+              "translationRu": "Ты не опоздал!",
+              "noteRu": "А с You можно склеить are + not → aren't (или You're not)!",
+              "ttsText": "You aren't in Room three.",
+              "speakerRole": "dog"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Две ловушки, в которые часто попадают новички",
+        "theoryCard": {
+          "kind": "trap_card",
+          "badgeRu": "⚠️ Осторожно, ловушка!",
+          "titleRu": "Никаких I no и I amn't!",
+          "traps": [
+            {
+              "wrongEn": "I amn't Spanish.",
+              "rightEn": "I'm not Spanish.",
+              "reasonRu": "Слова amn't в английском языке НЕ существует — только I'm not!"
+            },
+            {
+              "wrongEn": "I no from Poland.",
+              "rightEn": "I'm not from Poland.",
+              "reasonRu": "Для отрицания рядом с глаголом всегда нужна связка + not, а не слово no."
+            }
+          ]
+        }
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": false,
+        "promptRu": "Выбери единственно правильную отрицательную форму с I:",
+        "questionText": "___ from Germany.",
+        "options": [
+          { "label": "I'm not" },
+          { "label": "I amn't" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Молодец! Формы amn't не существует — говорим только I'm not."
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Вставь отрицательную частицу",
+        "questionText": "I'm ___ Chinese. I'm Japanese.",
+        "translationRu": "Я не китаец. Я японец.",
+        "gapAnswers": ["not"],
+        "wordBank": ["not", "no", "aren't"]
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Дополни отрицание с местоимением You",
+        "questionText": "You ___ in Room 10. You're in Room 8.",
+        "translationRu": "Вы не в комнате 10. Вы в комнате 8.",
+        "gapAnswers": ["aren't"],
+        "wordBank": ["aren't", "am not", "no"]
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Найди и исправь типичную ошибку в отрицании",
+        "translationRu": "Я не из Турции.",
+        "sentenceTokens": [
+          "I",
+          "no",
+          "from",
+          "Turkey."
+        ],
+        "errorTokenIndex": 1,
+        "fixOptions": [
+          "'m not",
+          "aren't",
+          "amn't"
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "I'm not from Turkey."
+      },
+      {
+        "type": "match_pairs",
+        "enableAudio": false,
+        "promptRu": "Соедини полные отрицания и переводы с краткими формами",
+        "pairs": [
+          { "en": "I am not", "ru": "I'm not" },
+          { "en": "You are not", "ru": "You aren't" },
+          { "en": "I'm not Polish.", "ru": "Я не поляк." },
+          { "en": "You aren't American.", "ru": "Ты не американец." }
+        ]
+      },
+      {
+        "type": "transform_phrase",
+        "enableAudio": false,
+        "promptRu": "Преврати утверждение в отрицание с aren't",
+        "sourceSentence": "You are from France.",
+        "transformGoalRu": "Сделай отрицание (–)",
+        "phraseTokens": [
+          "You",
+          "aren't",
+          "from",
+          "France."
+        ],
+        "extraTokens": [
+          "no",
+          "I'm"
+        ]
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Собери отрицание «Я не в отпуске.» (on holiday = в отпуске)",
+        "questionText": "Я не в отпуске.",
+        "phraseTokens": [
+          "I'm",
+          "not",
+          "on",
+          "holiday."
+        ],
+        "extraTokens": [
+          "no",
+          "aren't"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01-L08",
+    "order": 8,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "grammar",
+    "requiresAudio": false,
+    "prerequisites": ["U01-L07"],
+    "titleEn": "Verb \"be\" (I / you): Yes/No Questions",
+    "titleRu": "Глагол be с I / you: общий вопрос",
+    "subtitleRu": "Вопрос Are you...? и краткие ответы Yes, I am / No, I'm not",
+    "coreGoalRu": "Инверсия Are you...? и краткие ответы",
+    "wordsCount": 4,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Посмотри, как утверждение одним движением превращается в вопрос!",
+        "theoryCard": {
+          "kind": "lego_builder",
+          "badgeRu": "🧱 Конструктор • Вопрос (?)",
+          "titleRu": "Перестановка: Are выходит вперёд!",
+          "subtitleRu": "Переключай вкладки «Вопрос» и «Краткие ответы»",
+          "legoVariants": [
+            {
+              "tabLabel": "Вопрос (?)",
+              "blocks": [
+                { "text": "You", "role": "subj", "labelRu": "1. Ты" },
+                { "text": "are", "role": "verb", "labelRu": "2. Связка" },
+                { "text": "from France.", "role": "obj", "labelRu": "Откуда" }
+              ],
+              "transformLabelRu": "Меняем местами Are и You!",
+              "transformBlocks": [
+                { "text": "Are", "role": "verb", "labelRu": "1. Связка" },
+                { "text": "you", "role": "subj", "labelRu": "2. Ты" },
+                { "text": "from France?", "role": "obj", "labelRu": "Откуда?" }
+              ],
+              "exampleEn": "Are you from France?",
+              "translationRu": "Ты из Франции?",
+              "ttsText": "Are you from France?"
+            },
+            {
+              "tabLabel": "Краткие ответы",
+              "blocks": [
+                { "text": "Yes,", "role": "obj", "labelRu": "Да" },
+                { "text": "I", "role": "subj", "labelRu": "я" },
+                { "text": "am.", "role": "verb", "labelRu": "полная!" }
+              ],
+              "transformLabelRu": "Или отрицательный ответ:",
+              "transformBlocks": [
+                { "text": "No,", "role": "neg", "labelRu": "Нет" },
+                { "text": "I'm", "role": "verb", "labelRu": "I + am" },
+                { "text": "not.", "role": "neg", "labelRu": "не" }
+              ],
+              "exampleEn": "Yes, I am.  /  No, I'm not.",
+              "translationRu": "Да.  /  Нет.",
+              "ttsText": "Yes, I am. No, I'm not.",
+              "speakerRole": "dog"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Особое правило краткого ответа «Да»!",
+        "theoryCard": {
+          "kind": "trap_card",
+          "badgeRu": "⚠️ Осторожно, ловушка!",
+          "titleRu": "В коротком ответе с Yes не сокращаем!",
+          "traps": [
+            {
+              "wrongEn": "Are you Russian? — Yes, I'm.",
+              "rightEn": "Are you Russian? — Yes, I am.",
+              "reasonRu": "Утвердительный краткий ответ никогда не заканчивается на апостроф ('m / 're) — всегда пишем полностью: Yes, I am!"
+            },
+            {
+              "wrongEn": "You are from Spain?",
+              "rightEn": "Are you from Spain?",
+              "reasonRu": "В английском вопросе недостаточно просто вопросительной интонации — Are обязательно встаёт перед you."
+            }
+          ]
+        }
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": false,
+        "promptRu": "Выбери правильный краткий ответ «Да»:",
+        "questionText": "Are you from Brazil?",
+        "options": [
+          { "label": "Yes, I am." },
+          { "label": "Yes, I'm." }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Верно! В коротком ответе с Yes всегда полная форма: Yes, I am."
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Заполни пропуски в вопросе и кратком ответе",
+        "questionText": "___ you Italian? — No, I'm ___.",
+        "translationRu": "Ты итальянец? — Нет.",
+        "gapAnswers": ["Are", "not"],
+        "wordBank": ["Are", "not", "Am", "no"]
+      },
+      {
+        "type": "match_pairs",
+        "enableAudio": false,
+        "promptRu": "Подбери логичный краткий ответ к каждому вопросу",
+        "pairs": [
+          { "en": "Are you from Russia? (+)", "ru": "Yes, I am." },
+          { "en": "Are you Spanish? (–)", "ru": "No, I'm not." },
+          { "en": "Am I in Room 2? (+)", "ru": "Yes, you are." },
+          { "en": "Am I in Room 5? (–)", "ru": "No, you aren't." }
+        ]
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Найди ошибку в кратком ответе!",
+        "sentenceTokens": [
+          "Are",
+          "you",
+          "British?",
+          "—",
+          "Yes,",
+          "I'm."
+        ],
+        "errorTokenIndex": 5,
+        "fixOptions": [
+          "I am.",
+          "you're.",
+          "am I."
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Are you British? — Yes, I am."
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": false,
+        "promptRu": "Какой вопрос задала Анна, если Том ответил No, I'm not?",
+        "chatTurns": [
+          {
+            "speakerName": "Anna",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "",
+            "hintRu": "Спроси: «Ты из Германии?»",
+            "isMissing": true
+          },
+          {
+            "speakerName": "Tom",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "No, I'm not. I'm from Poland."
+          }
+        ],
+        "replyOptions": [
+          "Are you from Germany?",
+          "You are from Germany.",
+          "Am I from Germany?"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transform_phrase",
+        "enableAudio": false,
+        "promptRu": "Преврати утверждение в общий вопрос",
+        "sourceSentence": "You are on holiday.",
+        "transformGoalRu": "Сделай вопрос (?)",
+        "phraseTokens": [
+          "Are",
+          "you",
+          "on",
+          "holiday?"
+        ],
+        "extraTokens": [
+          "Am",
+          "not"
+        ]
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Собери вопрос «Ты из Великобритании?»",
+        "questionText": "Ты из Великобритании?",
+        "phraseTokens": [
+          "Are",
+          "you",
+          "from",
+          "the",
+          "UK?"
+        ],
+        "extraTokens": [
+          "I'm",
+          "am"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01-L09",
+    "order": 9,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "grammar",
+    "requiresAudio": false,
+    "prerequisites": ["U01-L08"],
+    "titleEn": "Questions with What & Where",
+    "titleRu": "Вопросы What и Where с глаголом be",
+    "subtitleRu": "Два главных вопроса знакомства: What's your name? и Where are you from?",
+    "coreGoalRu": "Порядок слов What's your name? и Where are you from?",
+    "wordsCount": 4,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Изучи порядок слов в вопросах с What и Where",
+        "theoryCard": {
+          "kind": "lego_builder",
+          "badgeRu": "🧱 Конструктор • Специальный вопрос",
+          "titleRu": "What (что/какой) и Where (где/откуда)",
+          "subtitleRu": "Вопросительное слово встаёт на самое первое место перед глаголом be!",
+          "legoVariants": [
+            {
+              "tabLabel": "What's ...?",
+              "blocks": [
+                { "text": "What's", "role": "wh", "labelRu": "What + is" },
+                { "text": "your name?", "role": "obj", "labelRu": "твоё имя?" }
+              ],
+              "exampleEn": "What's your name? — I'm Anna.",
+              "translationRu": "Как тебя зовут? — Я Анна.",
+              "noteRu": "Точно так же спрашиваем номер: What's your phone number?",
+              "ttsText": "What's your name? I'm Anna."
+            },
+            {
+              "tabLabel": "Where are ...?",
+              "blocks": [
+                { "text": "Where", "role": "wh", "labelRu": "Откуда / Где" },
+                { "text": "are", "role": "verb", "labelRu": "связка" },
+                { "text": "you", "role": "subj", "labelRu": "ты" },
+                { "text": "from?", "role": "obj", "labelRu": "из?" }
+              ],
+              "exampleEn": "Where are you from? — I'm from Russia.",
+              "translationRu": "Откуда ты? — Я из России.",
+              "ttsText": "Where are you from? I'm from Russia.",
+              "speakerRole": "dog"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Проверь две типичные ошибки в вопросе «Откуда ты?»",
+        "theoryCard": {
+          "kind": "trap_card",
+          "badgeRu": "⚠️ Осторожно, ловушка!",
+          "titleRu": "Порядок слов и Страна после from!",
+          "traps": [
+            {
+              "wrongEn": "Where you are from?",
+              "rightEn": "Where are you from?",
+              "reasonRu": "После Where сразу идёт глагол-связка are, и только потом подлежащее you!"
+            },
+            {
+              "wrongEn": "I'm from Russian.",
+              "rightEn": "I'm from Russia.  (или: I'm Russian.)",
+              "reasonRu": "После слова from («из») ставим название СТРАНЫ (Russia), а без from — национальность (I'm Russian)."
+            }
+          ]
+        }
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": false,
+        "promptRu": "Выбери правильное вопросительное слово:",
+        "questionText": "___ are you from? — I'm from Spain.",
+        "options": [
+          { "label": "Where", "sublabel": "где / откуда" },
+          { "label": "What", "sublabel": "что / какой" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Дополни оба вопроса знакомства",
+        "questionText": "___ is your name? And ___ are you from?",
+        "gapAnswers": ["What", "Where"],
+        "wordBank": ["What", "Where", "Are", "How"]
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Найди нарушение порядка слов в вопросе!",
+        "translationRu": "Привет! Откуда ты?",
+        "sentenceTokens": [
+          "Hello!",
+          "Where",
+          "you are",
+          "from?"
+        ],
+        "errorTokenIndex": 2,
+        "fixOptions": [
+          "are you",
+          "you're",
+          "am you"
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Hello! Where are you from?",
+        "explanationRu": "В вопросе связка are стоит перед you: Where are you from?"
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Найди ошибку в ответе (страна или национальность?)",
+        "translationRu": "Я из Испании.",
+        "sentenceTokens": [
+          "I'm",
+          "from",
+          "Spanish."
+        ],
+        "errorTokenIndex": 2,
+        "fixOptions": [
+          "Spain.",
+          "British.",
+          "French."
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "I'm from Spain.",
+        "explanationRu": "После предлога from всегда называем страну: from Spain!"
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": false,
+        "promptRu": "Восстанови пропущенный вопрос в диалоге",
+        "chatTurns": [
+          {
+            "speakerName": "Tom",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "Hi! What's your name?"
+          },
+          {
+            "speakerName": "Maria",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "I'm Maria."
+          },
+          {
+            "speakerName": "Tom",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "",
+            "hintRu": "Спроси Марию, откуда она",
+            "isMissing": true
+          },
+          {
+            "speakerName": "Maria",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "I'm from Brazil."
+          }
+        ],
+        "replyOptions": [
+          "Where are you from?",
+          "What are you from?",
+          "Where you are from?"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Собери вопрос «Как тебя зовут?»",
+        "questionText": "Как тебя зовут?",
+        "phraseTokens": [
+          "What's",
+          "your",
+          "name?"
+        ],
+        "extraTokens": [
+          "Where",
+          "from"
+        ]
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Собери вопрос «Откуда ты?»",
+        "questionText": "Откуда ты?",
+        "phraseTokens": [
+          "Where",
+          "are",
+          "you",
+          "from?"
+        ],
+        "extraTokens": [
+          "What's",
+          "am"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01-L10",
+    "order": 10,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "function",
+    "requiresAudio": true,
+    "prerequisites": ["U01-L04", "U01-L05", "U01-L09"],
+    "titleEn": "Hotel Check-in & Introductions",
+    "titleRu": "Знакомство и анкета в отеле",
+    "subtitleRu": "Живой диалог на ресепшене: имя, фамилия по буквам, цель поездки и телефон",
+    "coreGoalRu": "Мини-диалог знакомства и заполнения анкеты",
+    "wordsCount": 6,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Слова для заполнения анкеты и регистрации",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🛎️ Сервис • Слова анкеты",
+          "titleRu": "Регистрация в отеле или на курсах",
+          "vocabItems": [
+            {
+              "badge": "🪪",
+              "wordEn": "first name  •  surname",
+              "translationRu": "имя (David)  •  фамилия (Clark)",
+              "ttsText": "first name. surname."
+            },
+            {
+              "badge": "📞",
+              "wordEn": "phone number  •  email",
+              "translationRu": "номер телефона  •  электронная почта",
+              "ttsText": "phone number. email.",
+              "speakerRole": "dog"
+            },
+            {
+              "badge": "🧳",
+              "wordEn": "on holiday  •  on business",
+              "translationRu": "в отпуске  •  по работе (в командировке)",
+              "ttsText": "on holiday. on business."
+            },
+            {
+              "badge": "💬",
+              "wordEn": "And you?",
+              "translationRu": "А ты? / А вы? (удобный встречный вопрос!)",
+              "ttsText": "And you?"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "enableAudio": true,
+        "promptRu": "Послушай живой диалог на стойке регистрации отеля",
+        "theoryCard": {
+          "kind": "dialogue_scene",
+          "badgeRu": "💬 Диалог на ресепшене",
+          "titleRu": "Заселение в отель",
+          "dialogueTurns": [
+            {
+              "speakerName": "Reception",
+              "speakerRole": "cat",
+              "avatarEmoji": "👩",
+              "textEn": "Good afternoon! What's your surname, please?",
+              "textRu": "Добрый день! Какая у вас фамилия, пожалуйста?"
+            },
+            {
+              "speakerName": "David",
+              "speakerRole": "dog",
+              "avatarEmoji": "👨",
+              "textEn": "It's Clark. C - L - A - R - K.",
+              "textRu": "Кларк. Си - эл - эй - ар - кей."
+            },
+            {
+              "speakerName": "Reception",
+              "speakerRole": "cat",
+              "avatarEmoji": "👩",
+              "textEn": "Thank you! What's your phone number?",
+              "textRu": "Спасибо! Какой у вас номер телефона?"
+            },
+            {
+              "speakerName": "David",
+              "speakerRole": "dog",
+              "avatarEmoji": "👨",
+              "textEn": "It's five - oh - two, one - nine - four. Room seven?",
+              "textRu": "502-194. Комната семь?"
+            }
+          ]
+        }
+      },
+      {
+        "type": "visual_theory",
+        "promptRu": "Не перепутай две строки в английской анкете",
+        "theoryCard": {
+          "kind": "trap_card",
+          "badgeRu": "⚠️ Осторожно, ловушка!",
+          "titleRu": "First name — это имя, а Surname — фамилия!",
+          "traps": [
+            {
+              "wrongEn": "First name: Smirnov  |  Surname: Ivan",
+              "rightEn": "First name: Ivan  |  Surname: Smirnov",
+              "reasonRu": "В русских бланках часто сначала пишут фамилию, а в английских First name — это именно твоё первое (личное) имя!"
+            }
+          ]
+        }
+      },
+      {
+        "type": "match_pairs",
+        "promptRu": "Соедини пункты английской анкеты с переводом",
+        "pairs": [
+          { "en": "first name", "ru": "имя" },
+          { "en": "surname", "ru": "фамилия" },
+          { "en": "on holiday", "ru": "в отпуске" },
+          { "en": "on business", "ru": "по работе" }
+        ]
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": true,
+        "promptRu": "Ответь администратору отеля и назови фамилию по буквам",
+        "chatTurns": [
+          {
+            "speakerName": "Reception",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "Good evening! What's your surname, please?"
+          },
+          {
+            "speakerName": "Guest",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "",
+            "hintRu": "Назови фамилию Brown по буквам",
+            "isMissing": true
+          }
+        ],
+        "replyOptions": [
+          "Brown. B - R - O - W - N.",
+          "I'm on holiday, thank you.",
+          "Good night! Room five."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай и запиши номер телефона гостя для анкеты",
+        "ttsText": "five, oh, two, one, nine, four",
+        "speakerRole": "dog",
+        "options": [
+          { "label": "502-194" },
+          { "label": "582-194" },
+          { "label": "503-914" },
+          { "label": "402-195" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": true,
+        "promptRu": "Собеседник спросил «And you?». Ответь в том же смысле!",
+        "chatTurns": [
+          {
+            "speakerName": "Anna",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "Hi! I'm from Italy, and I'm here on holiday. And you?"
+          },
+          {
+            "speakerName": "Tom",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "",
+            "hintRu": "Скажи, что ты из Британии и здесь по работе",
+            "isMissing": true
+          }
+        ],
+        "replyOptions": [
+          "I'm from the UK. I'm here on business.",
+          "Yes, I'm.",
+          "C - L - A - R - K."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Дополни вопросы администратора на ресепшене",
+        "questionText": "How do you ___ your ___?",
+        "translationRu": "Как пишется ваша фамилия по буквам?",
+        "gapAnswers": ["spell", "surname"],
+        "wordBank": ["spell", "surname", "holiday", "from"]
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Послушай фамилию по буквам и выбери правильную запись",
+        "ttsText": "S. M. I. T. H.",
+        "options": [
+          { "label": "SMITH" },
+          { "label": "SMETH" },
+          { "label": "SMYTH" },
+          { "label": "SNITH" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Собери вопрос «Ты здесь в отпуске?»",
+        "questionText": "Ты здесь в отпуске?",
+        "phraseTokens": [
+          "Are",
+          "you",
+          "here",
+          "on",
+          "holiday?"
+        ],
+        "extraTokens": [
+          "surname",
+          "am"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01-L11",
+    "order": 11,
+    "unitId": "unit_01",
+    "unitNumber": 1,
+    "kind": "review",
+    "requiresAudio": true,
+    "prerequisites": [
+      "U01-L01",
+      "U01-L02",
+      "U01-L03",
+      "U01-L04",
+      "U01-L05",
+      "U01-L06",
+      "U01-L07",
+      "U01-L08",
+      "U01-L09",
+      "U01-L10"
+    ],
+    "titleEn": "Checkpoint: Unit 1",
+    "titleRu": "Итоговая проверка Unit 1",
+    "subtitleRu": "20 заданий: приветствия, страны, числа, спеллинг и глагол be (I/you)",
+    "coreGoalRu": "Комплексная проверка Unit 1 без нового материала (20 заданий)",
+    "wordsCount": 0,
+    "steps": [
+      {
+        "type": "visual_theory",
+        "promptRu": "Быстрая шпаргалка перед финальной проверкой Unit 1 (20 заданий)!",
+        "theoryCard": {
+          "kind": "vocab_showcase",
+          "badgeRu": "🏁 Checkpoint Unit 1 • 20 заданий",
+          "titleRu": "Главное, что мы уже умеем",
+          "vocabItems": [
+            {
+              "badge": "🧱",
+              "wordEn": "I'm / I'm not  •  You're / You aren't",
+              "translationRu": "Утверждение и отрицание со связкой be"
+            },
+            {
+              "badge": "❓",
+              "wordEn": "Are you...? — Yes, I am. / No, I'm not.",
+              "translationRu": "Общий вопрос и краткий ответ (без Yes, I'm!)"
+            },
+            {
+              "badge": "🌍",
+              "wordEn": "Where are you from? — I'm from the UK.",
+              "translationRu": "Страны (the UK, the USA) и национальности с большой буквы"
+            },
+            {
+              "badge": "🔤",
+              "wordEn": "How do you spell your surname?",
+              "translationRu": "Спеллинг по буквам (double) и телефон с oh (0)"
+            }
+          ]
+        }
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": false,
+        "promptRu": "Задание 1/20 • Вы заходите в отель в 20:00. Как поздороваться с администратором?",
+        "options": [
+          { "label": "Good evening!", "sublabel": "приветствие вечером" },
+          { "label": "Good night!", "sublabel": "прощание перед сном" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "При встрече вечером говорим Good evening! А Good night — только на прощание."
+      },
+      {
+        "type": "sort_buckets",
+        "enableAudio": true,
+        "promptRu": "Задание 2/20 • Разложи карточки по трём категориям!",
+        "buckets": [
+          "🌍 Страна",
+          "🙋 Национальность",
+          "🔢 Число"
+        ],
+        "bucketItems": [
+          { "label": "Poland", "bucketIndex": 0 },
+          { "label": "Chinese", "bucketIndex": 1 },
+          { "label": "eight", "bucketIndex": 2 },
+          { "label": "the UK", "bucketIndex": 0 },
+          { "label": "Brazilian", "bucketIndex": 1 },
+          { "label": "seven", "bucketIndex": 2 }
+        ]
+      },
+      {
+        "type": "match_pairs",
+        "enableAudio": false,
+        "promptRu": "Задание 3/20 • Соедини каждую страну с её национальностью",
+        "pairInstructionRu": "Нажми на страну слева, а затем на национальность справа.",
+        "pairs": [
+          { "en": "Spain", "ru": "Spanish" },
+          { "en": "Japan", "ru": "Japanese" },
+          { "en": "Turkey", "ru": "Turkish" },
+          { "en": "Germany", "ru": "German" }
+        ]
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Задание 4/20 • Послушай номер комнаты и трёхзначный код",
+        "ttsText": "Room nine. Code: oh, four, seven.",
+        "speakerRole": "dog",
+        "options": [
+          { "label": "Room 9 • 047" },
+          { "label": "Room 5 • 047" },
+          { "label": "Room 9 • 847" },
+          { "label": "Room 6 • 037" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Задание 5/20 • Послушай номер телефона (обрати внимание на oh и double!)",
+        "ttsText": "My phone number is oh, seven, double three, six.",
+        "speakerRole": "cat",
+        "options": [
+          { "label": "07336" },
+          { "label": "07236" },
+          { "label": "06337" },
+          { "label": "87336" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Задание 6/20 • Послушай фамилию по буквам и выбери правильную запись",
+        "ttsText": "G. R. double E. N.",
+        "speakerRole": "cat",
+        "options": [
+          { "label": "GREEN" },
+          { "label": "JREEN" },
+          { "label": "GRIN" },
+          { "label": "GRAN" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "listen_pick",
+        "enableAudio": true,
+        "promptRu": "Задание 7/20 • Послушай имя по буквам (различи G / J и A / E!)",
+        "ttsText": "J. A. M. E. S.",
+        "speakerRole": "dog",
+        "options": [
+          { "label": "JAMES" },
+          { "label": "GAMES" },
+          { "label": "JIMIS" },
+          { "label": "JEMES" }
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "binary_choice",
+        "enableAudio": false,
+        "promptRu": "Задание 8/20 • Заполни пропуск в предложении: «___ in Room 5, and I'm in Room 6.»",
+        "options": [
+          { "label": "You're", "sublabel": "Ты / Вы в комнате 5" },
+          { "label": "I'm", "sublabel": "Я в комнате 5" }
+        ],
+        "correctIndex": 0,
+        "explanationRu": "Во второй части уже есть I'm, значит про собеседника говорим You're in Room 5."
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Задание 9/20 • Заполни пропуски в диалоге знакомства",
+        "questionText": "Hello! ___ you from Turkey? — No, I'm ___. I'm from Italy.",
+        "gapAnswers": ["Are", "not"],
+        "wordBank": ["Are", "not", "Am", "no"]
+      },
+      {
+        "type": "fill_gap",
+        "enableAudio": false,
+        "promptRu": "Задание 10/20 • Вставь правильные формы глагола be",
+        "questionText": "You ___ late, Tom! — Great! I ___ ready.",
+        "gapAnswers": ["aren't", "am"],
+        "wordBank": ["aren't", "am", "isn't", "are"]
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Задание 11/20 • Исправь ошибку в кратком ответе",
+        "sentenceTokens": [
+          "Are",
+          "you",
+          "on",
+          "holiday?",
+          "—",
+          "Yes,",
+          "I'm."
+        ],
+        "errorTokenIndex": 6,
+        "fixOptions": [
+          "I am.",
+          "you are.",
+          "I'm not."
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Are you on holiday? — Yes, I am."
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Задание 12/20 • Проверь артикль перед названием страны!",
+        "sentenceTokens": [
+          "Hello!",
+          "I'm",
+          "from",
+          "USA."
+        ],
+        "errorTokenIndex": 3,
+        "fixOptions": [
+          "the USA.",
+          "American.",
+          "a USA."
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Hello! I'm from the USA."
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Задание 13/20 • После from нужна страна, а не национальность! Найди ошибку.",
+        "sentenceTokens": [
+          "Hi!",
+          "I",
+          "am",
+          "from",
+          "Spanish."
+        ],
+        "errorTokenIndex": 4,
+        "fixOptions": [
+          "Spain.",
+          "the Spain.",
+          "spain."
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Hi! I am from Spain."
+      },
+      {
+        "type": "spot_mistake",
+        "enableAudio": false,
+        "promptRu": "Задание 14/20 • Проверь порядок слов в вопросе с Where!",
+        "sentenceTokens": [
+          "Excuse",
+          "me,",
+          "where",
+          "you",
+          "are",
+          "from?"
+        ],
+        "errorTokenIndex": 3,
+        "fixOptions": [
+          "are you",
+          "am I",
+          "is you"
+        ],
+        "correctFixIndex": 0,
+        "correctedSentence": "Excuse me, where are you from?"
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": true,
+        "promptRu": "Задание 15/20 • Выбери грамотный ответ на стойке регистрации",
+        "chatTurns": [
+          {
+            "speakerName": "Reception",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "Good evening! Where are you from?"
+          },
+          {
+            "speakerName": "David",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "",
+            "hintRu": "Назови страну и вежливо переспроси",
+            "isMissing": true
+          }
+        ],
+        "replyOptions": [
+          "I'm from Germany. And you?",
+          "I'm from German.",
+          "Good night! Yes, I'm."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "dialogue_fill",
+        "enableAudio": true,
+        "promptRu": "Задание 16/20 • Администратор не расслышал фамилию. Что он спросит?",
+        "chatTurns": [
+          {
+            "speakerName": "Elena",
+            "speakerRole": "cat",
+            "avatarEmoji": "👩",
+            "textEn": "Hello, I have a reservation. My surname is Petrova."
+          },
+          {
+            "speakerName": "Receptionist",
+            "speakerRole": "dog",
+            "avatarEmoji": "👨",
+            "textEn": "",
+            "hintRu": "Попроси продиктовать фамилию по буквам",
+            "isMissing": true
+          }
+        ],
+        "replyOptions": [
+          "Sorry, how do you spell your surname?",
+          "Are you number seven?",
+          "Goodbye, see you tomorrow!"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transform_phrase",
+        "enableAudio": false,
+        "promptRu": "Задание 17/20 • Сделай из утверждения общий вопрос",
+        "sourceSentence": "You are from France.",
+        "transformGoalRu": "Сделай общий вопрос (?)",
+        "phraseTokens": [
+          "Are",
+          "you",
+          "from",
+          "France?"
+        ],
+        "extraTokens": [
+          "Where",
+          "am"
+        ]
+      },
+      {
+        "type": "transform_phrase",
+        "enableAudio": false,
+        "promptRu": "Задание 18/20 • Сделай предложение отрицательным",
+        "sourceSentence": "You are in Room 8.",
+        "transformGoalRu": "Сделай отрицание (✗)",
+        "phraseTokens": [
+          "You",
+          "aren't",
+          "in",
+          "Room",
+          "8."
+        ],
+        "extraTokens": [
+          "isn't",
+          "am not"
+        ]
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Задание 19/20 • Собери вежливый вопрос про написание фамилии",
+        "questionText": "Как пишется твоя фамилия по буквам?",
+        "phraseTokens": [
+          "How",
+          "do",
+          "you",
+          "spell",
+          "your",
+          "surname?"
+        ],
+        "extraTokens": [
+          "are",
+          "from"
+        ]
+      },
+      {
+        "type": "build_phrase",
+        "enableAudio": false,
+        "promptRu": "Задание 20/20 • Финальный шаг Unit 1! Собери приветствие и рассказ о себе",
+        "questionText": "Приятно познакомиться! Я из России.",
+        "phraseTokens": [
+          "Nice",
+          "to",
+          "meet",
+          "you!",
+          "I'm",
+          "from",
+          "Russia."
+        ],
+        "extraTokens": [
+          "Russian",
+          "are"
+        ]
+      }
+    ]
+  }
+]

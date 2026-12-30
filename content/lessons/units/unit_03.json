@@ -1,0 +1,2759 @@
+[
+    {
+        "id":  "U03-L01",
+        "order":  25,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U02-L04"
+                          ],
+        "titleEn":  "Everyday Objects",
+        "titleRu":  "Повседневные предметы",
+        "subtitleRu":  "12 вещей в сумке и на столе + артикли a / an",
+        "coreGoalRu":  "12 базовых предметов (phone, key, bag, book, pen, wallet, ticket, passport, laptop, cup, watch, umbrella)",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 6 вещей в сумке и кармане",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🎒 Словарь • Часть 1 из 2",
+                                             "titleRu":  "Что лежит в сумке?",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📱",
+                                                                    "wordEn":  "a phone / a key",
+                                                                    "translationRu":  "телефон / ключ",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/fəʊn/ • /kiː/",
+                                                                    "exampleEn":  "It is a key.",
+                                                                    "noteRu":  "key читается /kiː/ («кии»), а не «кей»!",
+                                                                    "ttsText":  "a phone. a key."
+                                                                },
+                                                                {
+                                                                    "badge":  "👜",
+                                                                    "wordEn":  "a bag / a wallet",
+                                                                    "translationRu":  "сумка / кошелёк",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/bæɡ/ • /ˈwɒlɪt/",
+                                                                    "exampleEn":  "It is a wallet.",
+                                                                    "ttsText":  "a bag. a wallet."
+                                                                },
+                                                                {
+                                                                    "badge":  "📖",
+                                                                    "wordEn":  "a book / a pen",
+                                                                    "translationRu":  "книга / ручка",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/bʊk/ • /pen/",
+                                                                    "exampleEn":  "A book and a pen.",
+                                                                    "ttsText":  "a book. a pen."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи ещё 6 вещей для учёбы и путешествий",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "✈️ Словарь • Часть 2 из 2",
+                                             "titleRu":  "В поездке и на столе",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🎫",
+                                                                    "wordEn":  "a ticket / a passport",
+                                                                    "translationRu":  "билет / паспорт",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈtɪkɪt/ • /ˈpɑːspɔːt/",
+                                                                    "exampleEn":  "Here is my passport.",
+                                                                    "ttsText":  "a ticket. a passport."
+                                                                },
+                                                                {
+                                                                    "badge":  "💻",
+                                                                    "wordEn":  "a laptop / a cup",
+                                                                    "translationRu":  "ноутбук / чашка",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈlæptɒp/ • /kʌp/",
+                                                                    "exampleEn":  "A laptop and a cup.",
+                                                                    "ttsText":  "a laptop. a cup."
+                                                                },
+                                                                {
+                                                                    "badge":  "⌚",
+                                                                    "wordEn":  "a watch / an umbrella",
+                                                                    "translationRu":  "наручные часы / зонт",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/wɒtʃ/ • /ʌmˈbrelə/",
+                                                                    "exampleEn":  "It is an umbrella.",
+                                                                    "noteRu":  "umbrella начинается с гласного звука -\u003e AN umbrella!",
+                                                                    "ttsText":  "a watch. an umbrella."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильный артикль для зонта:",
+                          "options":  [
+                                          {
+                                              "label":  "an umbrella",
+                                              "sublabel":  "начинается с гласного /ʌ/"
+                                          },
+                                          {
+                                              "label":  "a umbrella",
+                                              "sublabel":  "неверно"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Верно! Umbrella начинается с гласного звука /ʌ/, поэтому an umbrella."
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини предмет с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "key",
+                                            "ru":  "ключ"
+                                        },
+                                        {
+                                            "en":  "wallet",
+                                            "ru":  "кошелёк"
+                                        },
+                                        {
+                                            "en":  "ticket",
+                                            "ru":  "билет"
+                                        },
+                                        {
+                                            "en":  "umbrella",
+                                            "ru":  "зонт"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ещё 4 предмета",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "watch",
+                                            "ru":  "наручные часы"
+                                        },
+                                        {
+                                            "en":  "laptop",
+                                            "ru":  "ноутбук"
+                                        },
+                                        {
+                                            "en":  "passport",
+                                            "ru":  "паспорт"
+                                        },
+                                        {
+                                            "en":  "cup",
+                                            "ru":  "чашка"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай слово и выбери нужный предмет",
+                          "ttsText":  "a key",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "key (ключ)"
+                                          },
+                                          {
+                                              "label":  "cup (чашка)"
+                                          },
+                                          {
+                                              "label":  "pen (ручка)"
+                                          },
+                                          {
+                                              "label":  "bag (сумка)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай и выбери, о каком предмете идёт речь",
+                          "ttsText":  "It is an umbrella.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "зонт"
+                                          },
+                                          {
+                                              "label":  "кошелёк"
+                                          },
+                                          {
+                                              "label":  "часы"
+                                          },
+                                          {
+                                              "label":  "билет"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи предметы по двум группам: для поездки и для рабочего стола",
+                          "buckets":  [
+                                          "✈️ В дорогу",
+                                          "🖥️ На столе"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "passport",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "laptop",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "ticket",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "pen",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "umbrella",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "cup",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в артикле!",
+                          "sentenceTokens":  [
+                                                 "It\u0027s",
+                                                 "a",
+                                                 "umbrella",
+                                                 "from",
+                                                 "the UK."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "an",
+                                             "are",
+                                             "is"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "It\u0027s an umbrella from the UK."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Это паспорт и билет.»",
+                          "questionText":  "Это паспорт и билет.",
+                          "phraseTokens":  [
+                                               "It\u0027s",
+                                               "a",
+                                               "passport",
+                                               "and",
+                                               "a",
+                                               "ticket."
+                                           ],
+                          "extraTokens":  [
+                                              "an",
+                                              "are"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L02",
+        "order":  26,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U03-L01"
+                          ],
+        "titleEn":  "Regular Plurals (-s / -es)",
+        "titleRu":  "Множественное число (-s / -es)",
+        "subtitleRu":  "Как сделать несколько предметов: keys, watches, cities",
+        "coreGoalRu":  "Образование регулярного мн. числа: -s, -es (после -s/-x/-ch/-sh) и -y -\u003e -ies",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Конструктор LEGO: три правила множественного числа",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧱 Грамматика • Мн. число",
+                                             "titleRu":  "Обычное -s • Шипящие -es • Согл. + y -\u003e -ies",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "+ s (обычно)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "book",
+                                                                                         "role":  "subj"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "+ s",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "окончание"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "= books",
+                                                                                         "role":  "obj"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "two books, three keys, four bags, five laptops",
+                                                                      "translationRu":  "две книги, три ключа, четыре сумки, пять ноутбуков",
+                                                                      "ttsText":  "two books, three keys, four bags"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "+ es (-ch/-sh/-s/-x)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "watch",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "на -ch"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "+ es",
+                                                                                         "role":  "aux"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "= watches",
+                                                                                         "role":  "obj"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "two watches, three buses, four boxes",
+                                                                      "translationRu":  "двое часов, три автобуса, четыре коробки",
+                                                                      "ttsText":  "two watches, three buses, four boxes",
+                                                                      "speakerRole":  "dog"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "y -\u003e ies",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "city",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "согл. + y"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "-\u003e ies",
+                                                                                         "role":  "aux"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "= cities",
+                                                                                         "role":  "obj"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "two cities, three countries (но: key -\u003e keys!)",
+                                                                      "translationRu":  "два города, три страны (после гласной e в key остаётся -ys!)",
+                                                                      "ttsText":  "two cities, three countries, two keys"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Две главные ловушки множественного числа!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки мн. числа",
+                                             "titleRu":  "Убираем a/an и не забываем -es!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "a books / a keys",
+                                                               "rightEn":  "books / two keys",
+                                                               "reasonRu":  "Артикль a/an означает «один» — со множественным числом он НИКОГДА не ставится!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "two watchs",
+                                                               "rightEn":  "two watches",
+                                                               "reasonRu":  "После шипящих (-ch, -sh, -s, -x) всегда добавляем -es!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно: двое наручных часов?",
+                          "options":  [
+                                          {
+                                              "label":  "two watches",
+                                              "sublabel":  "после -ch ставим -es"
+                                          },
+                                          {
+                                              "label":  "two watchs",
+                                              "sublabel":  "пропущена буква e"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После -ch всегда добавляем -es: watches!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно: три ключа? (в слове key перед y стоит гласная e!)",
+                          "options":  [
+                                          {
+                                              "label":  "three keys",
+                                              "sublabel":  "гласная + y -\u003e +s"
+                                          },
+                                          {
+                                              "label":  "three keies",
+                                              "sublabel":  "неверно"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед y стоит гласная e, поэтому просто добавляем -s: keys!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи слова по способу образования множественного числа!",
+                          "buckets":  [
+                                          "+ s",
+                                          "+ es",
+                                          "y -\u003e ies"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "passport -\u003e passports",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "watch -\u003e watches",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "city -\u003e cities",
+                                                  "bucketIndex":  2
+                                              },
+                                              {
+                                                  "label":  "umbrella -\u003e umbrellas",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "bus -\u003e buses",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "country -\u003e countries",
+                                                  "bucketIndex":  2
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Поставь оба слова во множественное число",
+                          "questionText":  "I have three ___ (key) and two ___ (watch).",
+                          "gapAnswers":  [
+                                             "keys",
+                                             "watches"
+                                         ],
+                          "wordBank":  [
+                                           "keys",
+                                           "watches",
+                                           "keies",
+                                           "watchs"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в предложении про три книги!",
+                          "sentenceTokens":  [
+                                                 "They\u0027re",
+                                                 "a",
+                                                 "books."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "three",
+                                             "an",
+                                             "is"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "They\u0027re three books."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Преврати фразу в множественное число (2 паспорта)",
+                          "sourceSentence":  "It\u0027s a passport.",
+                          "transformGoalRu":  "Сделай мн. число (They\u0027re two...)",
+                          "phraseTokens":  [
+                                               "They\u0027re",
+                                               "two",
+                                               "passports."
+                                           ],
+                          "extraTokens":  [
+                                              "a",
+                                              "passport."
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Три автобуса и четыре билета.»",
+                          "questionText":  "Три автобуса и четыре билета.",
+                          "phraseTokens":  [
+                                               "Three",
+                                               "buses",
+                                               "and",
+                                               "four",
+                                               "tickets."
+                                           ],
+                          "extraTokens":  [
+                                              "buss",
+                                              "a"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L03",
+        "order":  27,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U03-L02"
+                          ],
+        "titleEn":  "Irregular Plurals",
+        "titleRu":  "Исключения множественного числа",
+        "subtitleRu":  "Топ-8 особых слов: men, women, children, people, feet, teeth, mice, fish",
+        "coreGoalRu":  "Запоминание 8 базовых исключений мн. числа без окончания -s",
+        "wordsCount":  8,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Эти 8 слов образуют множественное число БЕЗ -s — их нужно запомнить!",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "⭐ Исключения • Топ-8",
+                                             "titleRu":  "Особое множественное число",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "👨",
+                                                                    "wordEn":  "man -\u003e men • woman -\u003e women",
+                                                                    "translationRu":  "мужчина -\u003e мужчины • женщина -\u003e женщины",
+                                                                    "speakerRole":  "cat",
+                                                                    "exampleEn":  "Two men and three women.",
+                                                                    "ttsText":  "man, men. woman, women."
+                                                                },
+                                                                {
+                                                                    "badge":  "👧",
+                                                                    "wordEn":  "child -\u003e children • person -\u003e people",
+                                                                    "translationRu":  "ребёнок -\u003e дети • человек -\u003e люди",
+                                                                    "speakerRole":  "dog",
+                                                                    "exampleEn":  "Four children and six people.",
+                                                                    "ttsText":  "child, children. person, people."
+                                                                },
+                                                                {
+                                                                    "badge":  "🦶",
+                                                                    "wordEn":  "foot -\u003e feet • tooth -\u003e teeth",
+                                                                    "translationRu":  "ступня -\u003e ступни • зуб -\u003e зубы",
+                                                                    "speakerRole":  "cat",
+                                                                    "exampleEn":  "Two feet, white teeth.",
+                                                                    "ttsText":  "foot, feet. tooth, teeth."
+                                                                },
+                                                                {
+                                                                    "badge":  "🐭",
+                                                                    "wordEn":  "mouse -\u003e mice • fish -\u003e fish",
+                                                                    "translationRu":  "мышь -\u003e мыши • рыба -\u003e рыбы",
+                                                                    "speakerRole":  "dog",
+                                                                    "exampleEn":  "Two mice, five fish!",
+                                                                    "noteRu":  "Слово fish во мн. числе вообще не меняется!",
+                                                                    "ttsText":  "mouse, mice. fish, fish."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Осторожно: к исключениям НИКОГДА не дописываем -s!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка исключений",
+                                             "titleRu":  "БЕЗ -s в конце!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "three childrens / six peoples",
+                                                               "rightEn":  "three children / six people",
+                                                               "reasonRu":  "Слова children и people уже во множественном числе — буква -s лишняя!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "two mens / five fishs",
+                                                               "rightEn":  "two men / five fish",
+                                                               "reasonRu":  "У men уже поменялась гласная, а fish вообще остаётся fish!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «пять детей»?",
+                          "options":  [
+                                          {
+                                              "label":  "five children",
+                                              "sublabel":  "без -s!"
+                                          },
+                                          {
+                                              "label":  "five childrens",
+                                              "sublabel":  "лишняя -s"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Child -\u003e children (без -s в конце!)."
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини единственное и множественное число",
+                          "pairInstructionRu":  "Нажми на ед. число слева, затем на мн. число справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "man",
+                                            "ru":  "men"
+                                        },
+                                        {
+                                            "en":  "woman",
+                                            "ru":  "women"
+                                        },
+                                        {
+                                            "en":  "child",
+                                            "ru":  "children"
+                                        },
+                                        {
+                                            "en":  "person",
+                                            "ru":  "people"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ещё 4 пары исключений",
+                          "pairInstructionRu":  "Нажми на ед. число слева, затем на мн. число справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "foot",
+                                            "ru":  "feet"
+                                        },
+                                        {
+                                            "en":  "tooth",
+                                            "ru":  "teeth"
+                                        },
+                                        {
+                                            "en":  "mouse",
+                                            "ru":  "mice"
+                                        },
+                                        {
+                                            "en":  "fish",
+                                            "ru":  "fish"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели слова на два столбика: Один (ед. ч.) или Много (мн. ч.)!",
+                          "buckets":  [
+                                          "Один (ед. ч.)",
+                                          "Много (мн. ч.)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "person",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "people",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "mouse",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "mice",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "woman",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "children",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Поставь слова в правильное множественное число",
+                          "questionText":  "Two ___ (man) and four ___ (child) are in the park.",
+                          "gapAnswers":  [
+                                             "men",
+                                             "children"
+                                         ],
+                          "wordBank":  [
+                                           "men",
+                                           "children",
+                                           "mens",
+                                           "childrens"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди и исправь лишнюю -s!",
+                          "sentenceTokens":  [
+                                                 "Six",
+                                                 "peoples",
+                                                 "are",
+                                                 "in",
+                                                 "Room",
+                                                 "ten."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "people",
+                                             "person",
+                                             "persons"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Six people are in Room ten."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Три женщины и две мыши.»",
+                          "questionText":  "Три женщины и две мыши.",
+                          "phraseTokens":  [
+                                               "Three",
+                                               "women",
+                                               "and",
+                                               "two",
+                                               "mice."
+                                           ],
+                          "extraTokens":  [
+                                              "womans",
+                                              "mouses."
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L04",
+        "order":  28,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "phonetics",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U03-L02"
+                          ],
+        "titleEn":  "Plural Sounds: /s/ /z/ /ɪz/",
+        "titleRu":  "Звуки мн. числа на слух",
+        "subtitleRu":  "Три звучания окончания -s/-es и как не проглотить его на слух",
+        "coreGoalRu":  "Различение ед. и мн. числа на слух и трёх вариантов окончания: /s/, /z/, /ɪz/",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Послушай 3 разных звучания окончания -s / -es",
+                          "theoryCard":  {
+                                             "kind":  "phonetics_lab",
+                                             "badgeRu":  "🎧 Фонетика • Окончание -s",
+                                             "titleRu":  "cups /s/ • keys /z/ • watches /ɪz/",
+                                             "subtitleRu":  "После глухих звуков слышим /s/, после звонких и гласных — /z/, после шипящих — слог /ɪz/!",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "/s/",
+                                                                    "wordEn":  "book -\u003e books • cup -\u003e cups",
+                                                                    "translationRu":  "глухое «с» на конце",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/bʊks/ • /kʌps/",
+                                                                    "exampleEn":  "Two books, three cups.",
+                                                                    "ttsText":  "book, books. cup, cups."
+                                                                },
+                                                                {
+                                                                    "badge":  "/z/",
+                                                                    "wordEn":  "bag -\u003e bags • key -\u003e keys",
+                                                                    "translationRu":  "звонкое «з» на конце",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/bæɡz/ • /kiːz/",
+                                                                    "exampleEn":  "Two bags, four keys.",
+                                                                    "ttsText":  "bag, bags. key, keys."
+                                                                },
+                                                                {
+                                                                    "badge":  "/ɪz/",
+                                                                    "wordEn":  "watch -\u003e watches • bus -\u003e buses",
+                                                                    "translationRu":  "дополнительный слог «-из»",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈwɒtʃɪz/ • /ˈbʌsɪz/",
+                                                                    "exampleEn":  "Two watches, three buses.",
+                                                                    "ttsText":  "watch, watches. bus, buses."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Обрати внимание: окончание -s нельзя «проглатывать»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Слышим конец слова!",
+                                             "titleRu":  "one ticket vs two tickets",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "two ticket",
+                                                               "rightEn":  "two tickets (/ˈtɪkɪts/)",
+                                                               "reasonRu":  "Без звука -s в конце собеседник слышит единственное число!"
+                                                           }
+                                                       ],
+                                             "tipRu":  "Слушай самый конец слова: есть ли свист /s/, жужжание /z/ или слог /ɪz/?"
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай: это ОДИН предмет или НЕСКОЛЬКО?",
+                          "ttsText":  "keys",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "Несколько (keys)",
+                                              "sublabel":  "слышно /z/ в конце"
+                                          },
+                                          {
+                                              "label":  "Один (key)",
+                                              "sublabel":  "без /z/"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Слышно звонкое /z/ на конце: keys (ключи)!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай: это ОДИН билет или НЕСКОЛЬКО?",
+                          "ttsText":  "ticket",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "Один (ticket)",
+                                              "sublabel":  "нет /s/ в конце"
+                                          },
+                                          {
+                                              "label":  "Несколько (tickets)",
+                                              "sublabel":  "есть /s/"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В конце нет /s/ — это один билет (ticket)."
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай слово и выбери его запись",
+                          "ttsText":  "watches",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "watches (/ɪz/)"
+                                          },
+                                          {
+                                              "label":  "watch"
+                                          },
+                                          {
+                                              "label":  "wallets"
+                                          },
+                                          {
+                                              "label":  "keys"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай и выбери точную фразу",
+                          "ttsText":  "Three bags and one laptop.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "3 bags • 1 laptop"
+                                          },
+                                          {
+                                              "label":  "1 bag • 3 laptops"
+                                          },
+                                          {
+                                              "label":  "3 bags • 3 laptops"
+                                          },
+                                          {
+                                              "label":  "1 bag • 1 laptop"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи слова по звучанию окончания: /s/, /z/ или /ɪz/!",
+                          "buckets":  [
+                                          "/s/ (глухое)",
+                                          "/z/ (звонкое)",
+                                          "/ɪz/ (слог)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "books",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "keys",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "watches",
+                                                  "bucketIndex":  2
+                                              },
+                                              {
+                                                  "label":  "cups",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "bags",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "buses",
+                                                  "bucketIndex":  2
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "В каком слове слышится дополнительный слог /ɪz/?",
+                          "ttsText":  "buses",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "buses"
+                                          },
+                                          {
+                                              "label":  "pens"
+                                          },
+                                          {
+                                              "label":  "cups"
+                                          },
+                                          {
+                                              "label":  "passports"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Забыли окончание множественного числа! Исправь!",
+                          "sentenceTokens":  [
+                                                 "I",
+                                                 "have",
+                                                 "four",
+                                                 "passport."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "passports.",
+                                             "a passport.",
+                                             "passportes."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "I have four passports."
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай финальную фразу и выбери верный набор предметов",
+                          "ttsText":  "Two passports, one wallet, and two watches.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "2 passports • 1 wallet • 2 watches"
+                                          },
+                                          {
+                                              "label":  "1 passport • 2 wallets • 2 watches"
+                                          },
+                                          {
+                                              "label":  "2 passports • 1 wallet • 1 watch"
+                                          },
+                                          {
+                                              "label":  "2 passports • 2 wallets • 1 watch"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L05",
+        "order":  29,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U02-L05",
+                              "U03-L01"
+                          ],
+        "titleEn":  "this / that (singular)",
+        "titleRu":  "Указательные: this и that",
+        "subtitleRu":  "Только для ОДНОГО предмета: this (рядом) vs that (далеко)",
+        "coreGoalRu":  "Выбор this / that в единственном числе с глаголом is",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Конструктор LEGO: this (рядом в руках) vs that (далеко в комнате)",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧱 Грамматика • 1 предмет",
+                                             "titleRu":  "this (рядом) • that (далеко) + IS",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "👈 this (близко)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "This",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "этот рядом"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "is",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "связка"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "my phone.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "1 предмет"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "This is my phone. What\u0027s this?",
+                                                                      "translationRu":  "Это мой телефон (в руке). Что это?",
+                                                                      "ttsText":  "This is my phone. What\u0027s this?"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "👉 that (далеко)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "That",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "тот далеко"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "is",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "связка"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "a laptop.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "1 предмет"
+                                                                                     }
+                                                                                 ],
+                                                                      "transformBlocks":  [
+                                                                                              {
+                                                                                                  "text":  "That\u0027s",
+                                                                                                  "role":  "subj",
+                                                                                                  "labelRu":  "That + is"
+                                                                                              },
+                                                                                              {
+                                                                                                  "text":  "a laptop.",
+                                                                                                  "role":  "obj"
+                                                                                              }
+                                                                                          ],
+                                                                      "transformLabelRu":  "Коротко:",
+                                                                      "exampleEn":  "That\u0027s a laptop. Is that your bag?",
+                                                                      "translationRu":  "Вон там ноутбук. Вон то — твоя сумка?",
+                                                                      "ttsText":  "That\u0027s a laptop. Is that your bag?",
+                                                                      "speakerRole":  "dog"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни: this и that работают ТОЛЬКО с одним предметом!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Только 1 предмет!",
+                                             "titleRu":  "This is (1 шт.), а НЕ This keys!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "This is my keys.",
+                                                               "rightEn":  "This is my key.",
+                                                               "reasonRu":  "This и that всегда дружат с ОДНИМ предметом и глаголом is!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "This\u0027s a book.",
+                                                               "rightEn":  "This is a book.",
+                                                               "reasonRu":  "This is НЕ сокращается, а вот That is можно сократить до That\u0027s!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Ты держишь ручку прямо в руке (рядом):",
+                          "options":  [
+                                          {
+                                              "label":  "This is my pen.",
+                                              "sublabel":  "рядом"
+                                          },
+                                          {
+                                              "label":  "That is my pen.",
+                                              "sublabel":  "далеко"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Рядом с нами — this!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Ты показываешь на сумку в другом конце комнаты (далеко):",
+                          "options":  [
+                                          {
+                                              "label":  "That\u0027s my bag.",
+                                              "sublabel":  "далеко"
+                                          },
+                                          {
+                                              "label":  "This is my bag.",
+                                              "sublabel":  "рядом"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Далеко от нас — that!"
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вопрос и логичный ответ",
+                          "pairInstructionRu":  "Нажми на вопрос слева, затем на ответ справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "What\u0027s this?",
+                                            "ru":  "It\u0027s a key."
+                                        },
+                                        {
+                                            "en":  "What\u0027s that?",
+                                            "ru":  "It\u0027s an umbrella."
+                                        },
+                                        {
+                                            "en":  "Is this your wallet?",
+                                            "ru":  "Yes, it is."
+                                        },
+                                        {
+                                            "en":  "Is that a watch?",
+                                            "ru":  "No, it isn\u0027t."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь this (рядом) и that (далеко)",
+                          "questionText":  "___ is my book here, and ___ is my laptop over there.",
+                          "gapAnswers":  [
+                                             "This",
+                                             "that"
+                                         ],
+                          "wordBank":  [
+                                           "This",
+                                           "that",
+                                           "these",
+                                           "are"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в числе предмета после This is!",
+                          "sentenceTokens":  [
+                                                 "This",
+                                                 "is",
+                                                 "my",
+                                                 "passports."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "passport.",
+                                             "keys.",
+                                             "tickets."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "This is my passport."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Сделай вопрос из утверждения",
+                          "sourceSentence":  "That is your umbrella.",
+                          "transformGoalRu":  "Сделай вопрос (?)",
+                          "phraseTokens":  [
+                                               "Is",
+                                               "that",
+                                               "your",
+                                               "umbrella?"
+                                           ],
+                          "extraTokens":  [
+                                              "Are",
+                                              "those"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Это мой кошелёк, а вон там — твоя чашка.»",
+                          "questionText":  "Это мой кошелёк, а вон там — твоя чашка.",
+                          "phraseTokens":  [
+                                               "This",
+                                               "is",
+                                               "my",
+                                               "wallet,",
+                                               "and",
+                                               "that\u0027s",
+                                               "your",
+                                               "cup."
+                                           ],
+                          "extraTokens":  [
+                                              "are",
+                                              "those"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L06",
+        "order":  30,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U02-L08",
+                              "U03-L02",
+                              "U03-L05"
+                          ],
+        "titleEn":  "these / those (plural)",
+        "titleRu":  "Указательные: these и those",
+        "subtitleRu":  "Только для НЕСКОЛЬКИХ предметов: these (рядом) vs those (далеко)",
+        "coreGoalRu":  "Выбор these / those во мн. числе с глаголом are (без a/an!)",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Конструктор LEGO: these (эти рядом) vs those (те далеко) + ARE",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧱 Грамматика • Много предметов",
+                                             "titleRu":  "these (рядом) • those (далеко) + ARE",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "👈 these (близко)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "These",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "эти рядом"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "are",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "связка мн.ч."
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "keys.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "мн. число"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "These are my keys. What are these?",
+                                                                      "translationRu":  "Это мои ключи (рядом). Что это за вещи?",
+                                                                      "ttsText":  "These are my keys. What are these?"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "👉 those (далеко)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Those",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "те далеко"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "are",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "связка мн.ч."
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "passports.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "мн. число"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Those are passports. Are those tickets?",
+                                                                      "translationRu":  "Вон то — паспорта. Вон то — билеты?",
+                                                                      "ttsText":  "Those are passports. Are those tickets?",
+                                                                      "speakerRole":  "dog"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Главное правило: this/that + IS, а these/those + ARE!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Не путай this и these!",
+                                             "titleRu":  "this /ðɪs/ (1 шт.) vs these /ðiːz/ (много)",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "These is my books.",
+                                                               "rightEn":  "These are my books.",
+                                                               "reasonRu":  "С these и those всегда используем связку ARE!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "Those are a watches.",
+                                                               "rightEn":  "Those are watches.",
+                                                               "reasonRu":  "Во множественном числе артикль a/an убираем!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Перед тобой на столе лежат три ключа (рядом):",
+                          "options":  [
+                                          {
+                                              "label":  "These are keys.",
+                                              "sublabel":  "много и рядом"
+                                          },
+                                          {
+                                              "label":  "This is keys.",
+                                              "sublabel":  "this только для 1 шт."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Несколько предметов рядом = These are!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Вдалеке стоят два зонта (далеко):",
+                          "options":  [
+                                          {
+                                              "label":  "Those are umbrellas.",
+                                              "sublabel":  "много и далеко"
+                                          },
+                                          {
+                                              "label":  "That are umbrellas.",
+                                              "sublabel":  "that только для 1 шт."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Несколько предметов далеко = Those are!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи фразы: Единственное (is) или Множественное (are)?",
+                          "buckets":  [
+                                          "1 предмет (this / that)",
+                                          "Много (these / those)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "this phone",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "these phones",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "that cup",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "those cups",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "this watch",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "these watches",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни пропуски: близко (these) и далеко (those)",
+                          "questionText":  "___ ___ my pens here, and ___ are my books over there.",
+                          "gapAnswers":  [
+                                             "These",
+                                             "are",
+                                             "those"
+                                         ],
+                          "wordBank":  [
+                                           "These",
+                                           "are",
+                                           "those",
+                                           "is",
+                                           "this"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в связке!",
+                          "sentenceTokens":  [
+                                                 "Are",
+                                                 "those",
+                                                 "your",
+                                                 "tickets?",
+                                                 "—",
+                                                 "Yes,",
+                                                 "it",
+                                                 "is."
+                                             ],
+                          "errorTokenIndex":  6,
+                          "fixOptions":  [
+                                             "they are.",
+                                             "this is.",
+                                             "they is."
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Are those your tickets? — Yes, they are."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Поставь предложение во множественное число",
+                          "sourceSentence":  "This is a watch.",
+                          "transformGoalRu":  "Сделай мн. число (These are...)",
+                          "phraseTokens":  [
+                                               "These",
+                                               "are",
+                                               "watches."
+                                           ],
+                          "extraTokens":  [
+                                              "is",
+                                              "a"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери вопрос: «Вон то — твои ключи?»",
+                          "questionText":  "Вон то — твои ключи?",
+                          "phraseTokens":  [
+                                               "Are",
+                                               "those",
+                                               "your",
+                                               "keys?"
+                                           ],
+                          "extraTokens":  [
+                                              "Is",
+                                              "that"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L07",
+        "order":  31,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U03-L01"
+                          ],
+        "titleEn":  "Prepositions of Place",
+        "titleRu":  "Предлоги места",
+        "subtitleRu":  "8 предлогов положения: in, on, under, next to, near, behind, in front of, between",
+        "coreGoalRu":  "8 базовых предлогов положения предметов в пространстве",
+        "wordsCount":  8,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 4 предлога места",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "📍 Предлоги • Часть 1 из 2",
+                                             "titleRu":  "В, на, под и рядом",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📦",
+                                                                    "wordEn":  "in",
+                                                                    "translationRu":  "в (внутри)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ɪn/",
+                                                                    "exampleEn":  "in the bag",
+                                                                    "ttsText":  "in. in the bag."
+                                                                },
+                                                                {
+                                                                    "badge":  "⬆️",
+                                                                    "wordEn":  "on",
+                                                                    "translationRu":  "на (поверхности)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɒn/",
+                                                                    "exampleEn":  "on the table",
+                                                                    "ttsText":  "on. on the table."
+                                                                },
+                                                                {
+                                                                    "badge":  "⬇️",
+                                                                    "wordEn":  "under",
+                                                                    "translationRu":  "под",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈʌndə/",
+                                                                    "exampleEn":  "under the chair",
+                                                                    "ttsText":  "under. under the chair."
+                                                                },
+                                                                {
+                                                                    "badge":  "🤝",
+                                                                    "wordEn":  "next to",
+                                                                    "translationRu":  "вплотную рядом с",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/nekst tuː/",
+                                                                    "exampleEn":  "next to the phone",
+                                                                    "noteRu":  "Никогда не теряй слово to после next!",
+                                                                    "ttsText":  "next to. next to the phone."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи ещё 4 предлога положения",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🧭 Предлоги • Часть 2 из 2",
+                                             "titleRu":  "Недалеко, позади, перед и между",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📏",
+                                                                    "wordEn":  "near",
+                                                                    "translationRu":  "недалеко от, около",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/nɪə/",
+                                                                    "exampleEn":  "near the window",
+                                                                    "noteRu":  "near = недалеко; next to = вплотную рядом!",
+                                                                    "ttsText":  "near. near the window."
+                                                                },
+                                                                {
+                                                                    "badge":  "🙈",
+                                                                    "wordEn":  "behind",
+                                                                    "translationRu":  "позади, за",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/bɪˈhaɪnd/",
+                                                                    "exampleEn":  "behind the laptop",
+                                                                    "ttsText":  "behind. behind the laptop."
+                                                                },
+                                                                {
+                                                                    "badge":  "👀",
+                                                                    "wordEn":  "in front of",
+                                                                    "translationRu":  "перед (спереди от)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ɪn frʌnt əv/",
+                                                                    "exampleEn":  "in front of the book",
+                                                                    "ttsText":  "in front of. in front of the book."
+                                                                },
+                                                                {
+                                                                    "badge":  "🥪",
+                                                                    "wordEn":  "between",
+                                                                    "translationRu":  "между (двумя предметами)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/bɪˈtwiːn/",
+                                                                    "exampleEn":  "between the cup and the pen",
+                                                                    "ttsText":  "between. between the cup and the pen."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни главную ловушку с next to!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Не теряй частички!",
+                                             "titleRu":  "next TO • in front OF",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "The cup is next the laptop.",
+                                                               "rightEn":  "The cup is next to the laptop.",
+                                                               "reasonRu":  "Предлог «рядом с» состоит из двух слов: next to!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "in front the bag",
+                                                               "rightEn":  "in front of the bag",
+                                                               "reasonRu":  "«Перед чем-то» — всегда три слова: in front of!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини предлог и его значение",
+                          "pairInstructionRu":  "Нажми на предлог слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "in",
+                                            "ru":  "в (внутри)"
+                                        },
+                                        {
+                                            "en":  "on",
+                                            "ru":  "на"
+                                        },
+                                        {
+                                            "en":  "under",
+                                            "ru":  "под"
+                                        },
+                                        {
+                                            "en":  "next to",
+                                            "ru":  "рядом с"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ещё 4 предлога места",
+                          "pairInstructionRu":  "Нажми на предлог слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "near",
+                                            "ru":  "недалеко от"
+                                        },
+                                        {
+                                            "en":  "behind",
+                                            "ru":  "за / позади"
+                                        },
+                                        {
+                                            "en":  "in front of",
+                                            "ru":  "перед"
+                                        },
+                                        {
+                                            "en":  "between",
+                                            "ru":  "между"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Чашка стоит прямо между книгой и ноутбуком. Какой предлог?",
+                          "options":  [
+                                          {
+                                              "label":  "between",
+                                              "sublabel":  "между двумя"
+                                          },
+                                          {
+                                              "label":  "under",
+                                              "sublabel":  "под"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Between = между двумя предметами!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай, где лежат ключи, и выбери верный вариант",
+                          "ttsText":  "The keys are under the book.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "под книгой"
+                                          },
+                                          {
+                                              "label":  "на книге"
+                                          },
+                                          {
+                                              "label":  "в сумке"
+                                          },
+                                          {
+                                              "label":  "за книгой"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай, где стоит чашка",
+                          "ttsText":  "The cup is next to the laptop.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "рядом с ноутбуком"
+                                          },
+                                          {
+                                              "label":  "под ноутбуком"
+                                          },
+                                          {
+                                              "label":  "за ноутбуком"
+                                          },
+                                          {
+                                              "label":  "в ноутбуке"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Чего не хватает в предлоге next to?",
+                          "sentenceTokens":  [
+                                                 "The",
+                                                 "phone",
+                                                 "is",
+                                                 "next",
+                                                 "the",
+                                                 "wallet."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "next to",
+                                             "under to",
+                                             "in to"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "The phone is next to the wallet."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Кошелёк перед сумкой.»",
+                          "questionText":  "Кошелёк перед сумкой.",
+                          "phraseTokens":  [
+                                               "The",
+                                               "wallet",
+                                               "is",
+                                               "in",
+                                               "front",
+                                               "of",
+                                               "the",
+                                               "bag."
+                                           ],
+                          "extraTokens":  [
+                                              "under",
+                                              "to"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L08",
+        "order":  32,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U03-L06",
+                              "U03-L07"
+                          ],
+        "titleEn":  "Where is / Where are...?",
+        "titleRu":  "Где лежат вещи? (Where is / are)",
+        "subtitleRu":  "Согласование вопроса и ответа: It\u0027s on... / They\u0027re in...",
+        "coreGoalRu":  "Where\u0027s the key? — It\u0027s on... / Where are the keys? — They\u0027re in...",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Конструктор LEGO: спрашиваем и отвечаем про 1 вещь или несколько",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧱 Грамматика • Where is / are",
+                                             "titleRu":  "Where\u0027s (1 шт.) -\u003e It\u0027s • Where are (много) -\u003e They\u0027re",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "1 предмет (is)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Where\u0027s",
+                                                                                         "role":  "qword",
+                                                                                         "labelRu":  "Where + is"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "my ticket?",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "1 предмет"
+                                                                                     }
+                                                                                 ],
+                                                                      "transformBlocks":  [
+                                                                                              {
+                                                                                                  "text":  "It\u0027s",
+                                                                                                  "role":  "subj",
+                                                                                                  "labelRu":  "он/она = предмет"
+                                                                                              },
+                                                                                              {
+                                                                                                  "text":  "in the bag.",
+                                                                                                  "role":  "obj",
+                                                                                                  "labelRu":  "место"
+                                                                                              }
+                                                                                          ],
+                                                                      "transformLabelRu":  "Ответ:",
+                                                                      "exampleEn":  "Where\u0027s my ticket? — It\u0027s in the bag.",
+                                                                      "translationRu":  "Где мой билет? — Он в сумке.",
+                                                                      "ttsText":  "Where\u0027s my ticket? It\u0027s in the bag."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Много (are)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Where are",
+                                                                                         "role":  "qword",
+                                                                                         "labelRu":  "Где + мн.ч."
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "the pens?",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "много"
+                                                                                     }
+                                                                                 ],
+                                                                      "transformBlocks":  [
+                                                                                              {
+                                                                                                  "text":  "They\u0027re",
+                                                                                                  "role":  "subj",
+                                                                                                  "labelRu":  "они"
+                                                                                              },
+                                                                                              {
+                                                                                                  "text":  "on the desk.",
+                                                                                                  "role":  "obj",
+                                                                                                  "labelRu":  "место"
+                                                                                              }
+                                                                                          ],
+                                                                      "transformLabelRu":  "Ответ:",
+                                                                      "exampleEn":  "Where are the pens? — They\u0027re on the desk.",
+                                                                      "translationRu":  "Где ручки? — Они на письменном столе.",
+                                                                      "ttsText":  "Where are the pens? They\u0027re on the desk.",
+                                                                      "speakerRole":  "dog"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Следи за числом в вопросе И в ответе!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка согласования",
+                                             "titleRu":  "Where ARE my keys? (НЕ Where is my keys!)",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "Where is my keys?",
+                                                               "rightEn":  "Where are my keys?",
+                                                               "reasonRu":  "Keys — множественное число, поэтому глагол ARE!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "Where\u0027s my phone? — He\u0027s on the table.",
+                                                               "rightEn":  "Where\u0027s my phone? — It\u0027s on the table.",
+                                                               "reasonRu":  "Телефон — предмет, в английском это всегда it, никогда he!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильный вопрос: ___ my passport?",
+                          "options":  [
+                                          {
+                                              "label":  "Where\u0027s",
+                                              "sublabel":  "1 паспорт -\u003e is"
+                                          },
+                                          {
+                                              "label":  "Where are",
+                                              "sublabel":  "для мн. числа"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Passport в единственном числе -\u003e Where\u0027s!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильный ответ на вопрос: Where are my tickets?",
+                          "options":  [
+                                          {
+                                              "label":  "They\u0027re in the wallet.",
+                                              "sublabel":  "много -\u003e They\u0027re"
+                                          },
+                                          {
+                                              "label":  "It\u0027s in the wallet.",
+                                              "sublabel":  "только для 1 шт."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Tickets во множественном числе -\u003e They\u0027re!"
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини вопрос и правильный ответ по числу",
+                          "pairInstructionRu":  "Нажми на вопрос слева, затем на ответ справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Where\u0027s the umbrella?",
+                                            "ru":  "It\u0027s behind the door."
+                                        },
+                                        {
+                                            "en":  "Where are the keys?",
+                                            "ru":  "They\u0027re on the table."
+                                        },
+                                        {
+                                            "en":  "Where\u0027s my watch?",
+                                            "ru":  "It\u0027s next to the cup."
+                                        },
+                                        {
+                                            "en":  "Where are the books?",
+                                            "ru":  "They\u0027re in the bag."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь is/are и It\u0027s/They\u0027re",
+                          "questionText":  "Where ___ my pens? — ___ under the laptop.",
+                          "gapAnswers":  [
+                                             "are",
+                                             "They\u0027re"
+                                         ],
+                          "wordBank":  [
+                                           "are",
+                                           "They\u0027re",
+                                           "is",
+                                           "It\u0027s"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в вопросе про ключи!",
+                          "sentenceTokens":  [
+                                                 "Where",
+                                                 "is",
+                                                 "my",
+                                                 "keys?"
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "are",
+                                             "am",
+                                             "isn\u0027t"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Where are my keys?"
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Переведи вопрос во множественное число (про два билета)",
+                          "sourceSentence":  "Where is the ticket?",
+                          "transformGoalRu":  "Сделай мн. число (tickets)",
+                          "phraseTokens":  [
+                                               "Where",
+                                               "are",
+                                               "the",
+                                               "tickets?"
+                                           ],
+                          "extraTokens":  [
+                                              "is",
+                                              "a"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери мини-диалог: «Где моя сумка? — Она под столом.»",
+                          "questionText":  "Где моя сумка? — Она под столом.",
+                          "phraseTokens":  [
+                                               "Where\u0027s",
+                                               "my",
+                                               "bag?",
+                                               "It\u0027s",
+                                               "under",
+                                               "the",
+                                               "table."
+                                           ],
+                          "extraTokens":  [
+                                              "are",
+                                              "They\u0027re"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L09",
+        "order":  33,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "function",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U03-L08"
+                          ],
+        "titleEn":  "What\u0027s this in English?",
+        "titleRu":  "«Что это?» и поиск вещей",
+        "subtitleRu":  "Живые диалоги: спрашиваем название предмета и ищем пропавшие вещи",
+        "coreGoalRu":  "Реплики Excuse me, what\u0027s this in English? / What are those? / Where are my...?",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Послушай живой диалог про поиск вещей и названия предметов",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "💬 Диалог • В комнате",
+                                             "titleRu":  "What\u0027s this in English?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Excuse me, what\u0027s this in English?",
+                                                                       "textRu":  "Извини, как это называется по-английски?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "It\u0027s a wallet! And those are tickets.",
+                                                                       "textRu":  "Это кошелёк! А вон то — билеты."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Thanks! Wait — where are my keys?",
+                                                                       "textRu":  "Спасибо! Подожди — а где мои ключи?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Look! They\u0027re under the book, next to the cup.",
+                                                                       "textRu":  "Смотри! Они под книгой, рядом с чашкой."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Две полезные реплики, которые выручат в любой поездке",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Говори естественно!",
+                                             "titleRu":  "What\u0027s this in English? -\u003e It\u0027s a wallet.",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "This is wallet.",
+                                                               "rightEn":  "It\u0027s a wallet.",
+                                                               "reasonRu":  "Не забывай артикль a/an в ответе про один предмет!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "What is it on English?",
+                                                               "rightEn":  "What\u0027s this in English?",
+                                                               "reasonRu":  "«По-английски» — всегда IN English (не on)!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как вежливо спросить «Как это по-английски?»",
+                          "options":  [
+                                          {
+                                              "label":  "Excuse me, what\u0027s this in English?"
+                                          },
+                                          {
+                                              "label":  "Excuse me, what is it on English?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Всегда говорим IN English: What\u0027s this in English?"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай ответ и выбери, где лежит паспорт",
+                          "ttsText":  "Your passport is in front of the laptop.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "перед ноутбуком"
+                                          },
+                                          {
+                                              "label":  "за ноутбуком"
+                                          },
+                                          {
+                                              "label":  "под ноутбуком"
+                                          },
+                                          {
+                                              "label":  "в сумке"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос и выбери правильный ответ",
+                          "ttsText":  "What are those in English?",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "They\u0027re watches."
+                                          },
+                                          {
+                                              "label":  "It\u0027s a watch."
+                                          },
+                                          {
+                                              "label":  "Yes, they are."
+                                          },
+                                          {
+                                              "label":  "I\u0027m from Spain."
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Выбери грамотный ответ на вопрос Анны",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Anna",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "Excuse me, what\u0027s this in English?"
+                                            },
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Это зонтик.» с правильным артиклем!",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "It\u0027s an umbrella.",
+                                               "It\u0027s a umbrella.",
+                                               "They\u0027re umbrella."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Давид ищет очки/ключи. Подскажи ему грамотно!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Oh no! Where are my keys?"
+                                            },
+                                            {
+                                                "speakerName":  "Anna",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Они рядом с телефоном!»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "They\u0027re next to the phone!",
+                                               "It\u0027s next the phone!",
+                                               "He\u0027s on the phone!"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини реплику и ответ в диалоге",
+                          "pairInstructionRu":  "Нажми на реплику слева, затем на ответ справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "What\u0027s this in English?",
+                                            "ru":  "It\u0027s a passport."
+                                        },
+                                        {
+                                            "en":  "What are these?",
+                                            "ru":  "They\u0027re tickets."
+                                        },
+                                        {
+                                            "en":  "Where\u0027s my pen?",
+                                            "ru":  "It\u0027s under the book."
+                                        },
+                                        {
+                                            "en":  "Where are my bags?",
+                                            "ru":  "They\u0027re near the door."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь предлог в вопросе!",
+                          "sentenceTokens":  [
+                                                 "Excuse",
+                                                 "me,",
+                                                 "what\u0027s",
+                                                 "this",
+                                                 "on",
+                                                 "English?"
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "in",
+                                             "at",
+                                             "under"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Excuse me, what\u0027s this in English?"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Извини, как это по-английски?»",
+                          "questionText":  "Извини, как это по-английски?",
+                          "phraseTokens":  [
+                                               "Excuse",
+                                               "me,",
+                                               "what\u0027s",
+                                               "this",
+                                               "in",
+                                               "English?"
+                                           ],
+                          "extraTokens":  [
+                                              "on",
+                                              "are"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U03-L10",
+        "order":  34,
+        "unitId":  "unit_03",
+        "unitNumber":  3,
+        "kind":  "review",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U03-L01",
+                              "U03-L02",
+                              "U03-L03",
+                              "U03-L04",
+                              "U03-L05",
+                              "U03-L06",
+                              "U03-L07",
+                              "U03-L08",
+                              "U03-L09"
+                          ],
+        "titleEn":  "Checkpoint: Unit 3",
+        "titleRu":  "Итоговая проверка Unit 3",
+        "subtitleRu":  "20 заданий: предметы, мн. число, исключения, this/that/these/those и предлоги места",
+        "coreGoalRu":  "Комплексная проверка Unit 3 + спиральный повтор Units 1–2 (20 заданий)",
+        "wordsCount":  0,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Быстрая шпаргалка перед финальной проверкой Unit 3 (20 заданий)!",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🏁 Checkpoint Unit 3 • 20 заданий",
+                                             "titleRu":  "Главное из Unit 3",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🎒",
+                                                                    "wordEn":  "keys / watches / cities • men / children / people",
+                                                                    "translationRu":  "Обычное -s/-es/-ies и 8 исключений без -s",
+                                                                    "speakerRole":  "cat"
+                                                                },
+                                                                {
+                                                                    "badge":  "👆",
+                                                                    "wordEn":  "this / that + IS (1 шт.) • these / those + ARE (много)",
+                                                                    "translationRu":  "Близко = this/these, далеко = that/those",
+                                                                    "speakerRole":  "cat"
+                                                                },
+                                                                {
+                                                                    "badge":  "📍",
+                                                                    "wordEn":  "in • on • under • next to • near • behind • in front of • between",
+                                                                    "translationRu":  "Не теряем to в next to и of в in front of",
+                                                                    "speakerRole":  "cat"
+                                                                },
+                                                                {
+                                                                    "badge":  "❓",
+                                                                    "wordEn":  "Where\u0027s...? -\u003e It\u0027s... • Where are...? -\u003e They\u0027re...",
+                                                                    "translationRu":  "What\u0027s this in English? — It\u0027s an umbrella.",
+                                                                    "speakerRole":  "cat"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 1/20 • Выбери правильный артикль: ___ umbrella",
+                          "options":  [
+                                          {
+                                              "label":  "an"
+                                          },
+                                          {
+                                              "label":  "a"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Umbrella начинается с гласного звука /ʌ/ -\u003e an umbrella."
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 2/20 • Соедини предметы с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "wallet",
+                                            "ru":  "кошелёк"
+                                        },
+                                        {
+                                            "en":  "watch",
+                                            "ru":  "часы"
+                                        },
+                                        {
+                                            "en":  "key",
+                                            "ru":  "ключ"
+                                        },
+                                        {
+                                            "en":  "ticket",
+                                            "ru":  "билет"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 3/20 • Выбери правильное множественное число от слова watch:",
+                          "options":  [
+                                          {
+                                              "label":  "watches",
+                                              "sublabel":  "после -ch ставим -es"
+                                          },
+                                          {
+                                              "label":  "watchs",
+                                              "sublabel":  "неверно"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Watch -\u003e watches!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 4/20 • Разложи слова: Регулярное мн. число или Исключение?",
+                          "buckets":  [
+                                          "Обычное (-s / -es)",
+                                          "Исключение (без -s)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "passports",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "children",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "buses",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "people",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "laptops",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "mice",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 5/20 • Соедини исключения: ед. число -\u003e мн. число",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на пару справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "man",
+                                            "ru":  "men"
+                                        },
+                                        {
+                                            "en":  "woman",
+                                            "ru":  "women"
+                                        },
+                                        {
+                                            "en":  "foot",
+                                            "ru":  "feet"
+                                        },
+                                        {
+                                            "en":  "tooth",
+                                            "ru":  "teeth"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 6/20 • Послушай конец слова: один предмет или много?",
+                          "ttsText":  "passports",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "passports (много)"
+                                          },
+                                          {
+                                              "label":  "passport (один)"
+                                          },
+                                          {
+                                              "label":  "watches (много)"
+                                          },
+                                          {
+                                              "label":  "bags (много)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 7/20 • Послушай слово со слогом /ɪz/ в конце",
+                          "ttsText":  "Two watches and three buses.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "2 watches • 3 buses"
+                                          },
+                                          {
+                                              "label":  "3 watches • 2 buses"
+                                          },
+                                          {
+                                              "label":  "1 watch • 3 buses"
+                                          },
+                                          {
+                                              "label":  "2 wallets • 3 bags"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 8/20 • Ты показываешь на ОДНУ книгу вдалеке:",
+                          "options":  [
+                                          {
+                                              "label":  "That\u0027s a book."
+                                          },
+                                          {
+                                              "label":  "Those are a book."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Один предмет далеко -\u003e That\u0027s!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 9/20 • Ты держишь в руках три билета (близко):",
+                          "options":  [
+                                          {
+                                              "label":  "These are tickets."
+                                          },
+                                          {
+                                              "label":  "This is tickets."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Несколько предметов рядом -\u003e These are!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 10/20 • Вставь правильные указательные и связки",
+                          "questionText":  "___ is my pen, and ___ are my books.",
+                          "gapAnswers":  [
+                                             "This",
+                                             "these"
+                                         ],
+                          "wordBank":  [
+                                           "This",
+                                           "these",
+                                           "those",
+                                           "are"
+                                       ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 11/20 • Заполни вопрос и ответ про место вещей",
+                          "questionText":  "Where ___ my keys? — ___ next to the cup.",
+                          "gapAnswers":  [
+                                             "are",
+                                             "They\u0027re"
+                                         ],
+                          "wordBank":  [
+                                           "are",
+                                           "They\u0027re",
+                                           "is",
+                                           "It\u0027s"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 12/20 • Найди лишнюю букву -s в исключении!",
+                          "sentenceTokens":  [
+                                                 "Four",
+                                                 "childrens",
+                                                 "are",
+                                                 "in",
+                                                 "the",
+                                                 "park."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "children",
+                                             "child",
+                                             "childs"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Four children are in the park."
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 13/20 • Исправь ошибку в предлоге next to!",
+                          "sentenceTokens":  [
+                                                 "The",
+                                                 "phone",
+                                                 "is",
+                                                 "next",
+                                                 "the",
+                                                 "laptop."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "next to",
+                                             "near to",
+                                             "behind to"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "The phone is next to the laptop."
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 14/20 • Исправь глагол в вопросе про ключи!",
+                          "sentenceTokens":  [
+                                                 "Where",
+                                                 "is",
+                                                 "my",
+                                                 "passports?"
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "are",
+                                             "am",
+                                             "isn\u0027t"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Where are my passports?"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 15/20 • Послушай описание стола и выбери верный вариант",
+                          "ttsText":  "The wallet is between the cup and the book.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "кошелёк между чашкой и книгой"
+                                          },
+                                          {
+                                              "label":  "кошелёк под чашкой"
+                                          },
+                                          {
+                                              "label":  "чашка в сумке"
+                                          },
+                                          {
+                                              "label":  "книга за кошельком"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 16/20 • Выбери естественный ответ в диалоге",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Anna",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "Are these your watches?"
+                                            },
+                                            {
+                                                "speakerName":  "Tom",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Да, это они!» без сокращения",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Yes, they are.",
+                                               "Yes, they\u0027re.",
+                                               "Yes, it is."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 17/20 • Выбери правильный вопрос про незнакомый предмет",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Elena",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Спроси: «Извини, как это по-английски?»",
+                                                "isMissing":  true
+                                            },
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "It\u0027s an umbrella!"
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Excuse me, what\u0027s this in English?",
+                                               "Excuse me, what is on English?",
+                                               "Who\u0027s this in English?"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 18/20 • Поставь предложение во множественное число",
+                          "sourceSentence":  "That is a key.",
+                          "transformGoalRu":  "Сделай мн. число (Those are...)",
+                          "phraseTokens":  [
+                                               "Those",
+                                               "are",
+                                               "keys."
+                                           ],
+                          "extraTokens":  [
+                                              "is",
+                                              "a"
+                                          ]
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 19/20 • Сделай общий вопрос",
+                          "sourceSentence":  "These are passports.",
+                          "transformGoalRu":  "Сделай вопрос (?)",
+                          "phraseTokens":  [
+                                               "Are",
+                                               "these",
+                                               "passports?"
+                                           ],
+                          "extraTokens":  [
+                                              "Is",
+                                              "this"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 20/20 • Финальный шаг Unit 3! Собери фразу о расположении",
+                          "questionText":  "Телефон рядом с чашкой, под книгой.",
+                          "phraseTokens":  [
+                                               "The",
+                                               "phone",
+                                               "is",
+                                               "next",
+                                               "to",
+                                               "the",
+                                               "cup,",
+                                               "under",
+                                               "the",
+                                               "book."
+                                           ],
+                          "extraTokens":  [
+                                              "are",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    }
+]

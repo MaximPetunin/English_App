@@ -1,0 +1,2601 @@
+[
+    {
+        "id":  "U14-L01",
+        "order":  146,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L01"
+                          ],
+        "titleEn":  "Future Time Markers",
+        "titleRu":  "Маркеры будущего (tomorrow, tonight, next week)",
+        "subtitleRu":  "8 выражений планов: tomorrow, tonight, this weekend, next week — БЕЗ предлогов in/on!",
+        "coreGoalRu":  "Уверенно называть 8 маркеров будущего без лишнего предлога перед tomorrow / this / next",
+        "wordsCount":  8,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи ближайшие маркеры будущего (сегодня вечером, завтра)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "⏩ Будущее • 1 из 2",
+                                             "titleRu":  "tonight, tomorrow, this evening, this weekend",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🌙",
+                                                                    "wordEn":  "tonight / this evening",
+                                                                    "translationRu":  "сегодня вечером / сегодня ночью",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/təˈnaɪt/",
+                                                                    "exampleEn":  "See you tonight!",
+                                                                    "noteRu":  "Перед tonight, tomorrow, this, next предлог НЕ ставится!",
+                                                                    "ttsText":  "tonight. this evening."
+                                                                },
+                                                                {
+                                                                    "badge":  "☀️",
+                                                                    "wordEn":  "tomorrow / tomorrow morning",
+                                                                    "translationRu":  "завтра / завтра утром",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/təˈmɒrəʊ/",
+                                                                    "exampleEn":  "Tomorrow morning at nine.",
+                                                                    "noteRu":  "НЕ «in tomorrow» — просто tomorrow!",
+                                                                    "ttsText":  "tomorrow. tomorrow morning."
+                                                                },
+                                                                {
+                                                                    "badge":  "🎉",
+                                                                    "wordEn":  "this weekend",
+                                                                    "translationRu":  "в эти выходные",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ðɪs ˌwiːkˈend/",
+                                                                    "exampleEn":  "What are your plans this weekend?",
+                                                                    "ttsText":  "this weekend"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи маркеры с next + день недели (on Friday)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "📆 Будущее • 2 из 2",
+                                             "titleRu":  "next week / month / year (БЕЗ in!) • on Friday",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📅",
+                                                                    "wordEn":  "next week / next month / next year",
+                                                                    "translationRu":  "на следующей неделе / в следующем месяце / году",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/nekst wiːk/",
+                                                                    "exampleEn":  "Next summer we are going to travel.",
+                                                                    "noteRu":  "Как и с last, перед NEXT предлоги запрещены!",
+                                                                    "ttsText":  "next week. next month. next year."
+                                                                },
+                                                                {
+                                                                    "badge":  "📌",
+                                                                    "wordEn":  "on Friday",
+                                                                    "translationRu":  "в пятницу (в ближайшую)",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ɒn ˈfraɪdeɪ/",
+                                                                    "exampleEn":  "See you on Friday!",
+                                                                    "noteRu":  "С обычным днём недели без next/this предлог ON сохраняется!",
+                                                                    "ttsText":  "on Friday"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини маркеры будущего с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "tomorrow",
+                                            "ru":  "завтра"
+                                        },
+                                        {
+                                            "en":  "tonight",
+                                            "ru":  "сегодня вечером"
+                                        },
+                                        {
+                                            "en":  "this weekend",
+                                            "ru":  "в эти выходные"
+                                        },
+                                        {
+                                            "en":  "next week",
+                                            "ru":  "на следующей неделе"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини антонимы: прошлое \u003c-\u003e будущее!",
+                          "pairInstructionRu":  "Нажми на слово прошлого слева, затем на его пару будущего справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "yesterday",
+                                            "ru":  "tomorrow"
+                                        },
+                                        {
+                                            "en":  "last night",
+                                            "ru":  "tonight"
+                                        },
+                                        {
+                                            "en":  "last week",
+                                            "ru":  "next week"
+                                        },
+                                        {
+                                            "en":  "last year",
+                                            "ru":  "next year"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «на следующей неделе»?",
+                          "options":  [
+                                          {
+                                              "label":  "next week"
+                                          },
+                                          {
+                                              "label":  "in next week"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед словами next, this, last, tomorrow, yesterday предлоги не ставятся!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как сказать «завтра утром»?",
+                          "options":  [
+                                          {
+                                              "label":  "tomorrow morning"
+                                          },
+                                          {
+                                              "label":  "on tomorrow morning"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед tomorrow предлог не нужен — просто tomorrow morning!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели маркеры: ПРОШЛОЕ (вчера/прошлый) или БУДУЩЕЕ (завтра/следующий)?",
+                          "buckets":  [
+                                          "⏪ Прошлое (Past)",
+                                          "⏩ Будущее (Future)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "yesterday",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "tomorrow",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "last month",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "next month",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "two days ago",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "tonight",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу и определи, КОГДА встреча",
+                          "ttsText":  "See you tomorrow morning, or on Friday evening!",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "завтра утром или в пятницу вечером"
+                                          },
+                                          {
+                                              "label":  "вчера утром или в субботу"
+                                          },
+                                          {
+                                              "label":  "сегодня ночью"
+                                          },
+                                          {
+                                              "label":  "в следующем месяце"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в маркере будущего!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "can",
+                                                 "meet",
+                                                 "on",
+                                                 "tomorrow",
+                                                 "at",
+                                                 "six."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "early",
+                                             "here",
+                                             "again"
+                                         ],
+                          "correctFixIndex":  1,
+                          "correctedSentence":  "We can meet here tomorrow at six."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Увидимся сегодня вечером или в эти выходные!»",
+                          "questionText":  "Увидимся сегодня вечером или в эти выходные!",
+                          "phraseTokens":  [
+                                               "See",
+                                               "you",
+                                               "tonight",
+                                               "or",
+                                               "this",
+                                               "weekend!"
+                                           ],
+                          "extraTokens":  [
+                                              "in",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L02",
+        "order":  147,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L05"
+                          ],
+        "titleEn":  "Life Plans \u0026 Changes",
+        "titleRu":  "Планы и перемены в жизни (10 фраз)",
+        "subtitleRu":  "move flat, change jobs, learn Spanish, buy a car, visit friends, have a party, start a course, save money, travel abroad, relax at home",
+        "coreGoalRu":  "10 ярких словосочетаний о планах и ловушка have a party (НЕ make a party!)",
+        "wordsCount":  10,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 5 планов: отдых, вечеринка, друзья и поездки",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🎉 Планы • 1 из 2",
+                                             "titleRu":  "Вечеринка, друзья, путешествия и отдых",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🥳",
+                                                                    "wordEn":  "have a party",
+                                                                    "translationRu":  "устроить вечеринку",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/hæv ə ˈpɑːti/",
+                                                                    "exampleEn":  "We are going to have a party on Saturday!",
+                                                                    "noteRu":  "ЛОBУШКА: всегда HAVE a party, НЕ «make a party»!",
+                                                                    "ttsText":  "have a party"
+                                                                },
+                                                                {
+                                                                    "badge":  "🤝",
+                                                                    "wordEn":  "visit friends / relax at home",
+                                                                    "translationRu":  "навестить друзей / отдохнуть дома",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ˈvɪzɪt frendz/",
+                                                                    "exampleEn":  "Visit friends this weekend, relax at home tonight.",
+                                                                    "ttsText":  "visit friends. relax at home."
+                                                                },
+                                                                {
+                                                                    "badge":  "✈️",
+                                                                    "wordEn":  "travel abroad / buy a car",
+                                                                    "translationRu":  "путешествовать за границу / купить машину",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈtrævl əˈbrɔːd/",
+                                                                    "exampleEn":  "Travel abroad next summer, buy a new car.",
+                                                                    "ttsText":  "travel abroad. buy a car."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи 5 больших перемен в жизни (учёба, работа, финансы)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🚀 Большие цели • 2 из 2",
+                                             "titleRu":  "Переезд, новая работа, курсы, язык и накопления",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "📦",
+                                                                    "wordEn":  "move flat / change jobs",
+                                                                    "translationRu":  "переехать в другую квартиру / сменить работу",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/muːv flæt/ • /tʃeɪndʒ dʒɒbz/",
+                                                                    "exampleEn":  "Move flat next month, change jobs.",
+                                                                    "ttsText":  "move flat. change jobs."
+                                                                },
+                                                                {
+                                                                    "badge":  "🎓",
+                                                                    "wordEn":  "start a course / learn Spanish",
+                                                                    "translationRu":  "начать курс / учить испанский",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/stɑːt ə kɔːs/ • /lɜːn ˈspænɪʃ/",
+                                                                    "exampleEn":  "Start an English course, learn Spanish.",
+                                                                    "ttsText":  "start a course. learn Spanish."
+                                                                },
+                                                                {
+                                                                    "badge":  "💰",
+                                                                    "wordEn":  "save money",
+                                                                    "translationRu":  "копить деньги",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/seɪv ˈmʌni/",
+                                                                    "exampleEn":  "Save money for a holiday.",
+                                                                    "ttsText":  "save money"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини планы на выходные с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "have a party",
+                                            "ru":  "устроить вечеринку"
+                                        },
+                                        {
+                                            "en":  "visit friends",
+                                            "ru":  "навестить друзей"
+                                        },
+                                        {
+                                            "en":  "travel abroad",
+                                            "ru":  "поехать за границу"
+                                        },
+                                        {
+                                            "en":  "relax at home",
+                                            "ru":  "отдохнуть дома"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини большие цели с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "move flat",
+                                            "ru":  "переехать (сменить квартиру)"
+                                        },
+                                        {
+                                            "en":  "change jobs",
+                                            "ru":  "сменить работу"
+                                        },
+                                        {
+                                            "en":  "start a course",
+                                            "ru":  "начать курс"
+                                        },
+                                        {
+                                            "en":  "save money",
+                                            "ru":  "копить деньги"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «устроить вечеринку»?",
+                          "options":  [
+                                          {
+                                              "label":  "have a party"
+                                          },
+                                          {
+                                              "label":  "make a party"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Устойчивое словосочетание в английском — всегда HAVE a party!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу и выбери оба плана на следующий год",
+                          "ttsText":  "Next year I want to save money and travel abroad.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "копить деньги и поехать за границу"
+                                          },
+                                          {
+                                              "label":  "сменить работу и переехать"
+                                          },
+                                          {
+                                              "label":  "купить машину и учить испанский"
+                                          },
+                                          {
+                                              "label":  "устроить вечеринку и навестить друзей"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели планы: маленькие планы на ВЫХОДНЫЕ или большие перемены НА ГОД?",
+                          "buckets":  [
+                                          "🎉 План на выходные",
+                                          "🚀 Большая перемена"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "have a party",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "change jobs",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "visit friends",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "move flat",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "relax at home",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "buy a car",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Подбери правильные глаголы к устойчивым фразам!",
+                          "questionText":  "I want to ___ a party on Friday and ___ a new course next month.",
+                          "gapAnswers":  [
+                                             "have",
+                                             "start"
+                                         ],
+                          "wordBank":  [
+                                           "have",
+                                           "start",
+                                           "make",
+                                           "do"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь глагол в устойчивой фразе про вечеринку!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "always",
+                                                 "make",
+                                                 "a",
+                                                 "party",
+                                                 "on",
+                                                 "my",
+                                                 "birthday."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "have",
+                                             "do",
+                                             "give"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We always have a party on my birthday."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я хочу копить деньги и поехать за границу в следующем году.»",
+                          "questionText":  "Я хочу копить деньги и поехать за границу в следующем году.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "want",
+                                               "to",
+                                               "save",
+                                               "money",
+                                               "and",
+                                               "travel",
+                                               "abroad",
+                                               "next",
+                                               "year."
+                                           ],
+                          "extraTokens":  [
+                                              "in",
+                                              "make"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L03",
+        "order":  148,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U02-L08",
+                              "U14-L01",
+                              "U14-L02"
+                          ],
+        "titleEn":  "be going to: Positive",
+        "titleRu":  "Планы на будущее: be going to (+)",
+        "subtitleRu":  "am / is / are + going to + V1 • I\u0027m going to visit friends • She\u0027s going to start a course",
+        "coreGoalRu":  "Строить планы и намерения через am/is/are + going to + чистый V1 (не теряя be и to!)",
+        "wordsCount":  3,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы рассказываем о своих планах на будущее!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🎯 Планы • be going to + V1",
+                                             "titleRu":  "Планы на выходные и лето",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Sofia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "This weekend I\u0027m going to visit my friends and have a party!",
+                                                                       "textRu":  "В эти выходные я собираюсь навестить друзей и устроить вечеринку!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Alex",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Sounds great! My sister is going to start a Spanish course next month.",
+                                                                       "textRu":  "Звучит здорово! Моя сестра собирается начать курс испанского в следующем месяце."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Sofia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "And next summer we\u0027re going to travel abroad!",
+                                                                       "textRu":  "А следующим летом мы собираемся поехать за границу!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Собери формулу планов из 3 кирпичиков LEGO!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 am / is / are + going to + V1",
+                                             "titleRu":  "be going to = «собираюсь / планирую сделать»",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "I / He / She / It",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I\u0027m / He\u0027s / She\u0027s",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "1. кто + be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "going to",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "2. собирается"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "visit / buy / learn",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "3. чистый V1!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I\u0027m going to save money. She\u0027s going to buy a car.",
+                                                                      "translationRu":  "Я собираюсь копить деньги. Она собирается купить машину."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "You / We / They",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "You\u0027re / We\u0027re / They\u0027re",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "1. кто + be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "going to",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "2. собираются"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "move / relax / travel",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "3. чистый V1!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "We\u0027re going to have a party. They\u0027re going to move flat.",
+                                                                      "translationRu":  "Мы собираемся устроить вечеринку. Они собираются переехать.",
+                                                                      "noteRu":  "После going to всегда ЧИСТЫЙ глагол V1 (без -s и без -ing)!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не пропускай ни «am/is/are», ни маленькое слово «to»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки be going to",
+                                             "titleRu":  "Все 3 части на месте: BE + going + TO + V1!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I going to visit friends.",
+                                                               "rightEn":  "I\u0027m going to visit friends.",
+                                                               "reasonRu":  "Не забывай глагол be (am / is / are) перед going to!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "I\u0027m going buy a car.",
+                                                               "rightEn":  "I\u0027m going to buy a car.",
+                                                               "reasonRu":  "Не забывай связку TO перед основным глаголом!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотную фразу: «Я собираюсь навестить друзей завтра.»",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027m going to visit friends tomorrow."
+                                          },
+                                          {
+                                              "label":  "I going to visit friends tomorrow."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Обязательно нужен глагол be -\u003e I\u0027m (I am) going to visit!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Он собирается сменить работу»?",
+                          "options":  [
+                                          {
+                                              "label":  "He\u0027s going to change jobs."
+                                          },
+                                          {
+                                              "label":  "He\u0027s going change jobs."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После going обязательно стоит частица to: going TO change!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Подбери верную форму be перед going to: am, is или are?",
+                          "buckets":  [
+                                          "1️⃣ am / is going to",
+                                          "2️⃣ are going to"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ relax tonight.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We ___ have a party.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "Anna ___ learn Spanish.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "They ___ move flat.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "My brother ___ buy a bike.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "You ___ love this film!",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери два плана на будущее (am / is / are + going to)",
+                          "questionText":  "Tomorrow I ___ going ___ relax, and Tom ___ going ___ cook pasta!",
+                          "gapAnswers":  [
+                                             "am",
+                                             "to",
+                                             "is",
+                                             "to"
+                                         ],
+                          "wordBank":  [
+                                           "am",
+                                           "to",
+                                           "is",
+                                           "to"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь форму глагола после going to!",
+                          "sentenceTokens":  [
+                                                 "She",
+                                                 "is",
+                                                 "going",
+                                                 "to",
+                                                 "starts",
+                                                 "a",
+                                                 "course",
+                                                 "next",
+                                                 "week."
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "start",
+                                             "starting",
+                                             "started"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "She is going to start a course next week."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери план: «Мы собираемся устроить вечеринку в субботу.»",
+                          "questionText":  "Мы собираемся устроить вечеринку в субботу.",
+                          "phraseTokens":  [
+                                               "We\u0027re",
+                                               "going",
+                                               "to",
+                                               "have",
+                                               "a",
+                                               "party",
+                                               "on",
+                                               "Saturday."
+                                           ],
+                          "extraTokens":  [
+                                              "make",
+                                              "in"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери план: «Они собираются поехать за границу в следующем году.»",
+                          "questionText":  "Они собираются поехать за границу в следующем году.",
+                          "phraseTokens":  [
+                                               "They",
+                                               "are",
+                                               "going",
+                                               "to",
+                                               "travel",
+                                               "abroad",
+                                               "next",
+                                               "year."
+                                           ],
+                          "extraTokens":  [
+                                              "is",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L04",
+        "order":  149,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U14-L03"
+                          ],
+        "titleEn":  "be going to: Negative",
+        "titleRu":  "Планы: отрицание (I\u0027m not / isn\u0027t / aren\u0027t going to)",
+        "subtitleRu":  "I\u0027m not going to work tomorrow • He isn\u0027t going to buy a car (БЕЗ don\u0027t!)",
+        "coreGoalRu":  "Строить отрицательные планы через am not / isn\u0027t / aren\u0027t + going to + V1",
+        "wordsCount":  3,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы говорим, чего НЕ планируем делать",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🚫 Не собираюсь • be + not + going to",
+                                             "titleRu":  "Просто ставим not после am / is / are!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "I\u0027m not / isn\u0027t",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I\u0027m not / He isn\u0027t / She isn\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "be + not"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "going to",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "собирается"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "work / buy / drive.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "чистый V1"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I\u0027m not going to work tomorrow. He isn\u0027t going to buy a car.",
+                                                                      "translationRu":  "Я не собираюсь работать завтра. Он не собирается покупать машину."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "aren\u0027t (you / we / they)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "You / We / They aren\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "be + not"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "going to",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "собираются"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "move / go out.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "чистый V1"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "We aren\u0027t going to go out tonight. They aren\u0027t going to move.",
+                                                                      "translationRu":  "Мы не собираемся выходить сегодня вечером. Они не собираются переезжать."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "don\u0027t / doesn\u0027t здесь НЕ нужны!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: I don\u0027t going to ❌",
+                                             "titleRu":  "Отрицание всегда через I\u0027m not / isn\u0027t / aren\u0027t!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I don\u0027t going to work tomorrow.",
+                                                               "rightEn":  "I\u0027m not going to work tomorrow.",
+                                                               "reasonRu":  "В конструкции be going to главным служит глагол be -\u003e отрицаем именно его (I\u0027m not / isn\u0027t / aren\u0027t)!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Я не собираюсь работать завтра»?",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027m not going to work tomorrow."
+                                          },
+                                          {
+                                              "label":  "I don\u0027t going to work tomorrow."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Для be going to отрицание всегда через be -\u003e I\u0027m not going to!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотную фразу: «Они не собираются менять работу.»",
+                          "options":  [
+                                          {
+                                              "label":  "They aren\u0027t going to change jobs."
+                                          },
+                                          {
+                                              "label":  "They isn\u0027t going to change jobs."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "They -\u003e aren\u0027t going to!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Подбери верное отрицание: I\u0027m not / isn\u0027t или aren\u0027t?",
+                          "buckets":  [
+                                          "1️⃣ I\u0027m not / isn\u0027t",
+                                          "2️⃣ aren\u0027t"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ going to cook tonight.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We ___ going to travel this year.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "Tom ___ going to buy a car.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "They ___ going to have a party.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "She ___ going to move flat.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "You ___ going to be late!",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь isn\u0027t и aren\u0027t в планы на выходные",
+                          "questionText":  "Anna ___ going to study on Sunday, and we ___ going to get up early!",
+                          "gapAnswers":  [
+                                             "isn\u0027t",
+                                             "aren\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "isn\u0027t",
+                                           "aren\u0027t",
+                                           "doesn\u0027t",
+                                           "don\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь неверный помощник в отрицательном плане!",
+                          "sentenceTokens":  [
+                                                 "He",
+                                                 "doesn\u0027t",
+                                                 "going",
+                                                 "to",
+                                                 "buy",
+                                                 "that",
+                                                 "coat."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "isn\u0027t",
+                                             "aren\u0027t",
+                                             "wasn\u0027t"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "He isn\u0027t going to buy that coat."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Сделай план отрицательным!",
+                          "sourceSentence":  "We are going to watch TV tonight.",
+                          "transformGoalRu":  "Сделай отрицание (aren\u0027t)",
+                          "phraseTokens":  [
+                                               "We",
+                                               "aren\u0027t",
+                                               "going",
+                                               "to",
+                                               "watch",
+                                               "TV",
+                                               "tonight."
+                                           ],
+                          "extraTokens":  [
+                                              "don\u0027t",
+                                              "in"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я не собираюсь никуда идти сегодня вечером — я отдохну дома.»",
+                          "questionText":  "Я не собираюсь выходить сегодня вечером — я отдохну дома.",
+                          "phraseTokens":  [
+                                               "I\u0027m",
+                                               "not",
+                                               "going",
+                                               "to",
+                                               "go",
+                                               "out",
+                                               "tonight",
+                                               "—",
+                                               "I\u0027m",
+                                               "going",
+                                               "to",
+                                               "relax",
+                                               "at",
+                                               "home."
+                                           ],
+                          "extraTokens":  [
+                                              "don\u0027t",
+                                              "in"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Она не собирается покупать дорогую машину.»",
+                          "questionText":  "Она не собирается покупать дорогую машину.",
+                          "phraseTokens":  [
+                                               "She",
+                                               "isn\u0027t",
+                                               "going",
+                                               "to",
+                                               "buy",
+                                               "an",
+                                               "expensive",
+                                               "car."
+                                           ],
+                          "extraTokens":  [
+                                              "doesn\u0027t",
+                                              "a"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L05",
+        "order":  150,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U14-L04"
+                          ],
+        "titleEn":  "be going to: Questions",
+        "titleRu":  "Вопросы о планах: Are you going to...?",
+        "subtitleRu":  "Am / Is / Are + кто + going to + V1? • What are you going to do tonight?",
+        "coreGoalRu":  "Задавать общие и Wh- вопросы о планах на будущее и давать верные краткие ответы",
+        "wordsCount":  3,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы спрашиваем друзей об их планах",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "❓ Вопросы о планах",
+                                             "titleRu":  "Какие планы на лето?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Are you going to travel this summer, Mark?",
+                                                                       "textRu":  "Ты собираешься путешествовать этим летом, Марк?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, I am! We\u0027re going to visit Italy in July.",
+                                                                       "textRu":  "Да! Мы собираемся поехать в Италию в июле."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Cool! And what is your sister going to do tonight?",
+                                                                       "textRu":  "Круто! А что твоя сестра собирается делать сегодня вечером?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "She\u0027s going to meet her friends at a cafe.",
+                                                                       "textRu":  "Она собирается встретиться с друзьями в кафе."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Схема LEGO: глагол be просто выходит вперёд!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Am / Is / Are + Кто + going to + V1?",
+                                             "titleRu":  "Общий вопрос и Wh- вопрос строятся по одному шаблону!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Общий вопрос + ответ",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Is / Are",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "1. be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "you / he / she / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "2. кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "going to + V1?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "3. going to + V1"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Are you going to move? — Yes, I am. / No, I\u0027m not. • Is she going to come? — Yes, she is.",
+                                                                      "translationRu":  "В кратком ответе достаточно только be: Yes, I am!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Wh- вопрос о планах",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "What / Where / When",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "1. вопрос"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "is / are",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "2. be"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "you / she",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "3. кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "going to do?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "4. going to + V1"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "What are you going to do tonight? Where are they going to stay?",
+                                                                      "translationRu":  "Что ты собираешься делать сегодня вечером? Где они остановятся?"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не ставь Do/Does и не теряй «to»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки вопросов о планах",
+                                             "titleRu":  "Are you going to...? (НЕ «Do you going to?»!)",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "Do you going to travel?",
+                                                               "rightEn":  "Are you going to travel?",
+                                                               "reasonRu":  "Глагол be сам выходит на первое место: Are you going to...?"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "What is she going do?",
+                                                               "rightEn":  "What is she going to do?",
+                                                               "reasonRu":  "Связка going TO всегда неразрывна перед глаголом!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как спросить «Ты собираешься устроить вечеринку?»",
+                          "options":  [
+                                          {
+                                              "label":  "Are you going to have a party?"
+                                          },
+                                          {
+                                              "label":  "Do you going to have a party?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Вопрос в be going to начинается с Am / Is / Are -\u003e Are you going to...?"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильный краткий ответ на «Is he going to buy a car?»",
+                          "options":  [
+                                          {
+                                              "label":  "No, he isn\u0027t."
+                                          },
+                                          {
+                                              "label":  "No, he doesn\u0027t."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Вопрос начался с Is -\u003e ответ No, he isn\u0027t!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни вопрос и краткий ответ о планах",
+                          "questionText":  "___ your parents going to visit us next week? — Yes, they ___!",
+                          "gapAnswers":  [
+                                             "Are",
+                                             "are"
+                                         ],
+                          "wordBank":  [
+                                           "Are",
+                                           "are",
+                                           "Do",
+                                           "do"
+                                       ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни Wh- вопрос о сегодняшнем вечере",
+                          "questionText":  "What ___ you going ___ ___ tonight?",
+                          "gapAnswers":  [
+                                             "are",
+                                             "to",
+                                             "do"
+                                         ],
+                          "wordBank":  [
+                                           "are",
+                                           "to",
+                                           "do",
+                                           "doing"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в начале вопроса о планах!",
+                          "sentenceTokens":  [
+                                                 "Does",
+                                                 "Anna",
+                                                 "going",
+                                                 "to",
+                                                 "start",
+                                                 "a",
+                                                 "course?"
+                                             ],
+                          "errorTokenIndex":  0,
+                          "fixOptions":  [
+                                             "Is",
+                                             "Are",
+                                             "Can"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Is Anna going to start a course?"
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Преврати утверждение в вопрос!",
+                          "sourceSentence":  "You are going to learn Spanish next year.",
+                          "transformGoalRu":  "Сделай вопрос (Are...?)",
+                          "phraseTokens":  [
+                                               "Are",
+                                               "you",
+                                               "going",
+                                               "to",
+                                               "learn",
+                                               "Spanish",
+                                               "next",
+                                               "year?"
+                                           ],
+                          "extraTokens":  [
+                                              "Do",
+                                              "Is"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери вопрос: «Куда они собираются поехать в августе?»",
+                          "questionText":  "Куда они собираются поехать в августе?",
+                          "phraseTokens":  [
+                                               "Where",
+                                               "are",
+                                               "they",
+                                               "going",
+                                               "to",
+                                               "go",
+                                               "in",
+                                               "August?"
+                                           ],
+                          "extraTokens":  [
+                                              "do",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L06",
+        "order":  151,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "phonetics",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U14-L05"
+                          ],
+        "titleEn":  "Fast Speech: going to",
+        "titleRu":  "Фонетика: going to в быстрой речи (/ɡənə/)",
+        "subtitleRu":  "Почему носители говорят «I\u0027m gonna...» — узнаём на слух, но пишем грамотно «going to»!",
+        "coreGoalRu":  "Легко узнавать быструю редуцированную форму /ɡənə/ в аудио и понимать ритм фразы",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Послушай, как носители ускоряют «going to» в живой речи!",
+                          "theoryCard":  {
+                                             "kind":  "phonetics_lab",
+                                             "badgeRu":  "🎧 Фонетика • going to -\u003e /ɡənə/",
+                                             "titleRu":  "На слух часто звучит /ɡənə/ — но пишем всегда «going to»!",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "⚡",
+                                                                    "wordEn":  "I\u0027m going to GO.",
+                                                                    "translationRu":  "главное ударение на действии, а going to беглое!",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/aɪm ˈɡənə ɡəʊ/",
+                                                                    "ttsText":  "I\u0027m going to go. I\u0027m going to buy a car."
+                                                                },
+                                                                {
+                                                                    "badge":  "❓",
+                                                                    "wordEn":  "Are you going to STAY?",
+                                                                    "translationRu":  "в вопросах «going to» тоже сжато!",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɑː ju ˈɡənə steɪ/",
+                                                                    "ttsText":  "Are you going to stay? What are you going to do?"
+                                                                },
+                                                                {
+                                                                    "badge":  "✍️",
+                                                                    "wordEn":  "Пишем грамотно!",
+                                                                    "translationRu":  "На письме всегда пишем полные два слова: going to!",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "НЕ пишем «gonna» в письмах и на экзамене!",
+                                                                    "noteRu":  "We are going to have a party."
+                                                                }
+                                                            ],
+                                             "tipRu":  "Услышал «Айм гэнэ визит...» — не ищи слово gonna в словаре, это просто быстрое «I\u0027m going to visit...»!"
+                                         }
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай быструю фразу о планах и выбери, что человек собирается делать",
+                          "ttsText":  "Tonight I\u0027m going to cook pasta and watch a film.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "приготовить пасту и посмотреть фильм"
+                                          },
+                                          {
+                                              "label":  "пойти в кафе и встретить друзей"
+                                          },
+                                          {
+                                              "label":  "начать курс испанского"
+                                          },
+                                          {
+                                              "label":  "купить новую куртку"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос и определи время: это ПРОШЛОЕ или ПЛАН НА БУДУЩЕЕ?",
+                          "ttsText":  "Are you going to travel abroad next summer?",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "План на будущее (going to)"
+                                          },
+                                          {
+                                              "label":  "Прошлое (Did you...?)"
+                                          },
+                                          {
+                                              "label":  "Привычка (Do you...?)"
+                                          },
+                                          {
+                                              "label":  "Прямо сейчас"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай план Тома: он СОБИРАЕТСЯ или НЕ СОБИРАЕТСЯ работать завтра?",
+                          "ttsText":  "I\u0027m not going to work tomorrow — it\u0027s my birthday!",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "НЕ собирается работать (день рождения!)"
+                                          },
+                                          {
+                                              "label":  "Собирается работать утром"
+                                          },
+                                          {
+                                              "label":  "Не работал вчера"
+                                          },
+                                          {
+                                              "label":  "Работает прямо сейчас"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Если в аудио слышится быстрое «/ɡənə/», какая это грамматическая конструкция?",
+                          "options":  [
+                                          {
+                                              "label":  "going to (планы на будущее)"
+                                          },
+                                          {
+                                              "label":  "got to (прошлое от get)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "/ɡənə/ — это просто быстрое разговорное произношение «going to»!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно написать в сообщении или тесте?",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027m going to visit London."
+                                          },
+                                          {
+                                              "label":  "I\u0027m gonna visit London."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "На письме всегда используем грамотную полную форму: going to!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу: на каком глаголе главное ударение?",
+                          "ttsText":  "We\u0027re going to move flat in October.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "переехать в октябре (MOVE FLAT)"
+                                          },
+                                          {
+                                              "label":  "сменить работу в августе"
+                                          },
+                                          {
+                                              "label":  "купить машину в мае"
+                                          },
+                                          {
+                                              "label":  "отдохнуть дома в июле"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Определи значение фразы с going: ПЛАН (going to + V1) или ДВИЖЕНИЕ сейчас (going to + место)?",
+                          "buckets":  [
+                                          "🎯 План (going to + глагол)",
+                                          "🚶 Иду куда-то (going to + место)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I\u0027m going to buy a car.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I\u0027m going to the station now.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "She\u0027s going to learn French.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "She\u0027s going to school now.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "We\u0027re going to have a party.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We\u0027re going to the park now.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос и выбери подходящий ответ",
+                          "ttsText":  "What are you going to do this weekend?",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027m going to visit my grandparents!"
+                                          },
+                                          {
+                                              "label":  "Yes, I am."
+                                          },
+                                          {
+                                              "label":  "I visited them yesterday."
+                                          },
+                                          {
+                                              "label":  "On Saturday."
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини быстрый звуковой маркер с временем!",
+                          "pairInstructionRu":  "Нажми на звучание слева, затем на время справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "going to /ɡənə/",
+                                            "ru":  "планы на будущее"
+                                        },
+                                        {
+                                            "en":  "did you /ˈdɪdʒu/",
+                                            "ru":  "вопрос о прошлом"
+                                        },
+                                        {
+                                            "en":  "do you /dəju/",
+                                            "ru":  "привычка (обычно)"
+                                        },
+                                        {
+                                            "en":  "would you /ˈwʊdʒu/",
+                                            "ru":  "вежливое предложение"
+                                        }
+                                    ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L07",
+        "order":  152,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L04",
+                              "U11-L04",
+                              "U14-L01"
+                          ],
+        "titleEn":  "Master Matrix: at / on / in",
+        "titleRu":  "Полная матрица предлогов времени: at / on / in / Ø",
+        "subtitleRu":  "Сборка всех 4 колонок: AT (часы, night) • ON (дни, даты) • IN (месяцы, годы, сезоны, утро) • Ø (yesterday, tomorrow, last, next, this)",
+        "coreGoalRu":  "Безошибочно выбирать at / on / in или нулевой предлог Ø в любой фразе времени уровня A1",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи полную финальную матрицу всех предлогов времени A1!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🗺️ Полная матрица времени A1",
+                                             "titleRu":  "AT • ON • IN • БЕЗ предлога (Ø)",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "AT • ON • IN",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "AT: 6 o\u0027clock, night, the weekend",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "точка"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "ON: Monday, 5th May, Friday evening",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "день / дата"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "IN: August, 2027, winter, the morning",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "крупное"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "at 7:30 • on Tuesday • on the 1st of June • in winter • in the evening",
+                                                                      "translationRu":  "Часы и night = AT • Дни и даты = ON • Месяцы, годы, сезоны, утро/вечер = IN!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "БЕЗ предлога (Ø)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "yesterday / tomorrow / tonight",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "без предлога!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "last / next / this + week / summer",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "без предлога!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "every day / two days ago",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "без предлога!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "tomorrow morning • last week • next summer • this weekend • every Monday",
+                                                                      "translationRu":  "Как только видишь last, next, this, every, yesterday, tomorrow, tonight — НИКАКИХ in/on/at!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи выражения по корзинам: AT или ON?",
+                          "buckets":  [
+                                          "⏰ AT",
+                                          "📅 ON"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ six o\u0027clock",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ Wednesday",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ night",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ the 5th of May",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ half past nine",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ Saturday morning",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Разложи выражения: нужен IN или предлог НЕ нужен (Ø)?",
+                          "buckets":  [
+                                          "🗓️ С предлогом IN",
+                                          "🚫 БЕЗ предлога (Ø)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ August",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ next week",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ 2027",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ tomorrow",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ the morning",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ last summer",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верную пару предлогов: \"___ autumn, ___ the 10th of October\"",
+                          "options":  [
+                                          {
+                                              "label":  "in autumn, on the 10th of October"
+                                          },
+                                          {
+                                              "label":  "on autumn, in the 10th of October"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Сезон = IN (in autumn), точная дата = ON (on the 10th of October)!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери фразу без лишнего предлога:",
+                          "options":  [
+                                          {
+                                              "label":  "We are going to travel next summer."
+                                          },
+                                          {
+                                              "label":  "We are going to travel in next summer."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Перед next предлог in не ставится (просто in summer, но next summer)!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни все 3 предлога (in, on, at) в одном расписании!",
+                          "questionText":  "The new course starts ___ September, ___ Monday, ___ ten o\u0027clock.",
+                          "gapAnswers":  [
+                                             "in",
+                                             "on",
+                                             "at"
+                                         ],
+                          "wordBank":  [
+                                           "in",
+                                           "on",
+                                           "at",
+                                           "to"
+                                       ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Проверь исключение с night и частями дня!",
+                          "questionText":  "I study ___ the morning, play tennis ___ the afternoon, and sleep ___ night.",
+                          "gapAnswers":  [
+                                             "in",
+                                             "in",
+                                             "at"
+                                         ],
+                          "wordBank":  [
+                                           "in",
+                                           "in",
+                                           "at",
+                                           "on"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди неверный предлог перед датой!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "are",
+                                                 "going",
+                                                 "to",
+                                                 "have",
+                                                 "a",
+                                                 "party",
+                                                 "in",
+                                                 "the",
+                                                 "5th",
+                                                 "of",
+                                                 "May."
+                                             ],
+                          "errorTokenIndex":  7,
+                          "fixOptions":  [
+                                             "on",
+                                             "at",
+                                             "to"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We are going to have a party on the 5th of May."
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в предлоге перед часами!",
+                          "sentenceTokens":  [
+                                                 "The",
+                                                 "plane",
+                                                 "starts",
+                                                 "on",
+                                                 "half",
+                                                 "past",
+                                                 "seven",
+                                                 "tomorrow."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "at",
+                                             "in",
+                                             "to"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "The plane starts at half past seven tomorrow."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Встретимся в пятницу в 7 часов вечера!»",
+                          "questionText":  "Давай встретимся в пятницу в семь вечера.",
+                          "phraseTokens":  [
+                                               "Meet",
+                                               "me",
+                                               "on",
+                                               "Friday",
+                                               "at",
+                                               "seven",
+                                               "in",
+                                               "the",
+                                               "evening."
+                                           ],
+                          "extraTokens":  [
+                                              "in",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L08",
+        "order":  153,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "function",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U09-L09",
+                              "U14-L05",
+                              "U14-L07"
+                          ],
+        "titleEn":  "Invitations \u0026 Thank You",
+        "titleRu":  "Приглашение, планы и благодарность",
+        "subtitleRu":  "Would you like to come? • Yes, I\u0027d love to! • Thanks for inviting me!",
+        "coreGoalRu":  "Приглашать друзей на событие, радостно принимать или вежливо отклонять приглашение и благодарить",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Прочитай тёплый диалог с приглашением на вечеринку!",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "💌 Диалог • Приглашение",
+                                             "titleRu":  "Приглашаем на вечеринку!",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Hi, Tom! We\u0027re going to have a party on Saturday at six. Would you like to come?",
+                                                                       "textRu":  "Привет, Том! Мы собираемся устроить вечеринку в субботу в шесть. Хочешь прийти?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, I\u0027d love to! Thanks for inviting me!",
+                                                                       "textRu":  "Да, с удовольствием! Спасибо за приглашение!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Great! Can you bring some orange juice?",
+                                                                       "textRu":  "Отлично! Можешь принести немного апельсинового сока?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Of course! See you on Saturday!",
+                                                                       "textRu":  "Конечно! Увидимся в субботу!"
+                                                                   }
+                                                               ],
+                                             "tipRu":  "Запомни 2 золотых клише: «Would you like TO come?» (с to!) и «Thank you / Thanks!» (НИКОГДА «Thanks you»!)."
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни 2 частые ошибки в приглашениях и благодарности!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки приглашений",
+                                             "titleRu":  "Would you like TO come? • Thank you / Thanks!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "Would you like come?",
+                                                               "rightEn":  "Would you like to come?",
+                                                               "reasonRu":  "Перед глаголом (come, go, meet) после would like всегда стоит частица TO!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "Thanks you very much!",
+                                                               "rightEn":  "Thank you very much! / Thanks a lot!",
+                                                               "reasonRu":  "Либо «Thank you» (без -s), либо просто «Thanks» (без you)!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини фразы приглашения и благодарности с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Would you like to come?",
+                                            "ru":  "Хочешь прийти?"
+                                        },
+                                        {
+                                            "en":  "Yes, I\u0027d love to!",
+                                            "ru":  "Да, с удовольствием!"
+                                        },
+                                        {
+                                            "en":  "Thanks for inviting me!",
+                                            "ru":  "Спасибо за приглашение!"
+                                        },
+                                        {
+                                            "en":  "I\u0027m sorry, I can\u0027t.",
+                                            "ru":  "Извини, я не смогу."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как вежливо поблагодарить друга?",
+                          "options":  [
+                                          {
+                                              "label":  "Thank you! / Thanks!"
+                                          },
+                                          {
+                                              "label":  "Thanks you!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Пишем либо «Thank you» (без -s), либо короткое «Thanks» (без you)!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай голосовое приглашение и выбери день, время и место",
+                          "ttsText":  "Hi! We\u0027re going to have a picnic in the park on Sunday at two o\u0027clock. Would you like to come?",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "пикник в парке • в воскресенье в 2:00"
+                                          },
+                                          {
+                                              "label":  "вечеринка дома • в субботу в 6:00"
+                                          },
+                                          {
+                                              "label":  "ужин в кафе • в пятницу в 8:00"
+                                          },
+                                          {
+                                              "label":  "кино • завтра в 4:00"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "С радостью прими приглашение на день рождения!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Clara",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "It\u0027s my birthday on Friday! Would you like to come to my party?"
+                                            },
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Да, с удовольствием! Спасибо за приглашение!»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Yes, I\u0027d love to! Thanks for inviting me!",
+                                               "Yes, I like! Thanks you for invite!",
+                                               "Yes, I am! Thank me!"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Вежливо откажись от приглашения (у тебя планы с родителями)",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Liam",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Would you like to go to the cinema tonight?"
+                                            },
+                                            {
+                                                "speakerName":  "Sofia",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь вежливо: «Извини, не смогу — я собираюсь навестить родителей.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "I\u0027m sorry, I can\u0027t — I\u0027m going to visit my parents.",
+                                               "No, I don\u0027t can — I going visit parents.",
+                                               "No! Visit parents tonight!"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай ответ друга: он ПРИДЁТ или НЕ ПРИДЁТ?",
+                          "ttsText":  "Thanks for inviting me! I\u0027d love to come — see you at seven!",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "Придёт в семь часов"
+                                          },
+                                          {
+                                              "label":  "Не сможет прийти"
+                                          },
+                                          {
+                                              "label":  "Пойдёт в кино"
+                                          },
+                                          {
+                                              "label":  "Придёт в субботу утром"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в словах благодарности!",
+                          "sentenceTokens":  [
+                                                 "Thanks",
+                                                 "you",
+                                                 "for",
+                                                 "the",
+                                                 "wonderful",
+                                                 "dinner!"
+                                             ],
+                          "errorTokenIndex":  0,
+                          "fixOptions":  [
+                                             "Thank",
+                                             "Thanks to",
+                                             "Thanking"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Thank you for the wonderful dinner!"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери приглашение: «Хочешь прийти на мою вечеринку в субботу?»",
+                          "questionText":  "Хочешь прийти на мою вечеринку в субботу?",
+                          "phraseTokens":  [
+                                               "Would",
+                                               "you",
+                                               "like",
+                                               "to",
+                                               "come",
+                                               "to",
+                                               "my",
+                                               "party",
+                                               "on",
+                                               "Saturday?"
+                                           ],
+                          "extraTokens":  [
+                                              "Do",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U14-L09",
+        "order":  154,
+        "unitId":  "unit_14",
+        "unitNumber":  14,
+        "kind":  "review",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U14-L08"
+                          ],
+        "titleEn":  "Final A1 Checkpoint",
+        "titleRu":  "Финальный экзамен всего курса A1 (20 заданий • U01–U14)",
+        "subtitleRu":  "Полная проверка всего курса: be, have got, Present Simple, there is/are, some/any, can, Past Simple, Present Continuous, be going to и живые диалоги!",
+        "coreGoalRu":  "Уверенно переключаться между всеми временами и конструкциями уровня CEFR A1 без ошибок!",
+        "wordsCount":  20,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Поздравляем — ты дошёл до финала курса A1! Вспомни карту всех 4 времён перед экзаменом!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🎓 Финал курса CEFR A1 (U01–U14)",
+                                             "titleRu":  "Карта всех времён: обычно • вчера • прямо сейчас • завтра!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "4 времени в одной фразе",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Usually -\u003e I work",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "Simple"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Yesterday -\u003e I stayed / went",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "Past"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Now -\u003e I\u0027m relaxing",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "Continuous"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Tomorrow -\u003e I\u0027m going to meet friends",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "Future"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I usually work on Fridays, yesterday I went to a cafe, now I\u0027m relaxing, and tomorrow I\u0027m going to meet friends!",
+                                                                      "translationRu":  "Ты уже умеешь свободно говорить о прошлом, настоящем, текущем моменте и будущем!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Главные опоры A1",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "be: am/is/are • was/were",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто/где/какой"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "do/does • did • can",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "помощники"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "there is/are • some/any • at/on/in",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "место/еда/время"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Would you like some tea? Can you help me? Where were you yesterday? How much is this?",
+                                                                      "translationRu":  "Удачи на финальных 20 заданиях!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 1/20 (U01–U02) • Знакомство и профессии: выбери идеальную фразу!",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027m from the UK, and my sister is an engineer."
+                                          },
+                                          {
+                                              "label":  "I from UK, and my sister engineer."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "I\u0027m from THE UK + артикль AN перед профессией на гласный звук (an engineer)!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 2/20 (U03) • Указательные и мн. число: выбери без ошибок!",
+                          "options":  [
+                                          {
+                                              "label":  "Those two women have got three children."
+                                          },
+                                          {
+                                              "label":  "That two womans has got three childrens."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Those (мн. ч.) + women + children — без -s у исключений!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 3/20 (U04) • Семья и have/has got",
+                          "questionText":  "___ Anna got a new watch? — No, she ___, but she\u0027s got a great phone!",
+                          "gapAnswers":  [
+                                             "Has",
+                                             "hasn\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "Has",
+                                           "hasn\u0027t",
+                                           "Have",
+                                           "doesn\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 4/20 (U05) • Время и распорядок: 8:45 и дорога домой!",
+                          "options":  [
+                                          {
+                                              "label":  "It\u0027s quarter to nine — I go home now!"
+                                          },
+                                          {
+                                              "label":  "It\u0027s quarter past nine — I go to home now!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "8:45 = quarter to nine, и всегда go home (без to)!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 5/20 (U06) • Найди ошибку в вопросе про he/she!",
+                          "sentenceTokens":  [
+                                                 "What",
+                                                 "time",
+                                                 "does",
+                                                 "your",
+                                                 "brother",
+                                                 "starts",
+                                                 "work?"
+                                             ],
+                          "errorTokenIndex":  5,
+                          "fixOptions":  [
+                                             "start",
+                                             "starting",
+                                             "started"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "What time does your brother start work?"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 6/20 (U06) • Место наречия частоты с be и с обычным глаголом:",
+                          "options":  [
+                                          {
+                                              "label":  "He is never late, and he always walks on foot."
+                                          },
+                                          {
+                                              "label":  "He never is late, and he walks always by foot."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "ПОСЛЕ be (is never), ПЕРЕД глаголом (always walks), и ON foot!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 7/20 (U07) • Одежда, местоимения и союзы!",
+                          "questionText":  "I ___ like these jeans, ___ I don\u0027t buy ___ because they\u0027re expensive.",
+                          "gapAnswers":  [
+                                             "really",
+                                             "but",
+                                             "them"
+                                         ],
+                          "wordBank":  [
+                                           "really",
+                                           "but",
+                                           "them",
+                                           "very"
+                                       ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 8/20 (U08) • Город и ориентиры: выбери без ошибок!",
+                          "options":  [
+                                          {
+                                              "label":  "Is there a bank near here? — Yes, there is, opposite the park, on the left!"
+                                          },
+                                          {
+                                              "label":  "Is there the bank near here? — Yes, it is, opposite of park, in the left!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Is there A bank -\u003e Yes, THERE is -\u003e opposite (без of) -\u003e ON the left!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 9/20 (U09) • Еда: some/any и How much/many!",
+                          "questionText":  "How ___ milk is there? — There isn\u0027t ___ milk, but there are ___ eggs!",
+                          "gapAnswers":  [
+                                             "much",
+                                             "any",
+                                             "some"
+                                         ],
+                          "wordBank":  [
+                                           "much",
+                                           "any",
+                                           "some",
+                                           "many"
+                                       ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 10/20 (U09) • Вежливый заказ в кафе:",
+                          "options":  [
+                                          {
+                                              "label":  "I\u0027d like a cup of tea and a slice of cake, please."
+                                          },
+                                          {
+                                              "label":  "I like cup tea and slice cake, please."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Вежливый заказ = I\u0027d like + порция с предлогом OF!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 11/20 (U10) • Исправь наречие в фразе про умения!",
+                          "sentenceTokens":  [
+                                                 "She",
+                                                 "can",
+                                                 "cook",
+                                                 "very",
+                                                 "good,",
+                                                 "and",
+                                                 "loves",
+                                                 "painting."
+                                             ],
+                          "errorTokenIndex":  4,
+                          "fixOptions":  [
+                                             "well,",
+                                             "fastly,",
+                                             "bad,"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "She can cook very well, and loves painting."
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 12/20 (U11) • Даты и прошлое с be!",
+                          "questionText":  "___ you born ___ May? — Yes, I ___, ___ the third of May!",
+                          "gapAnswers":  [
+                                             "Were",
+                                             "in",
+                                             "was",
+                                             "on"
+                                         ],
+                          "wordBank":  [
+                                           "Were",
+                                           "in",
+                                           "was",
+                                           "on"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 13/20 (U12) • Проверь правило магнита с didn\u0027t!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "didn\u0027t",
+                                                 "went",
+                                                 "to",
+                                                 "the",
+                                                 "beach",
+                                                 "two",
+                                                 "days",
+                                                 "ago."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "go",
+                                             "goes",
+                                             "going"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We didn\u0027t go to the beach two days ago."
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 14/20 (U13) • Обычно vs прямо сейчас!",
+                          "questionText":  "Mark usually ___ jeans, but right now he ___ a warm coat because it\u0027s snowing.",
+                          "gapAnswers":  [
+                                             "wears",
+                                             "is wearing"
+                                         ],
+                          "wordBank":  [
+                                           "wears",
+                                           "is wearing",
+                                           "is wear",
+                                           "wear"
+                                       ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 15/20 (U14) • Планы на будущее: выбери без ошибок!",
+                          "options":  [
+                                          {
+                                              "label":  "We\u0027re going to have a party next Saturday."
+                                          },
+                                          {
+                                              "label":  "We going make a party in next Saturday."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "We\u0027re going TO + HAVE a party + next Saturday (без предлога in)!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 16/20 (U14) • Финальный тест предлогов: нужен предлог (at/on/in) или БЕЗ предлога (Ø)?",
+                          "buckets":  [
+                                          "✅ Нужен at / on / in",
+                                          "🚫 БЕЗ предлога (Ø)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ August",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ yesterday",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ Monday",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ tomorrow",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ night",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ next week",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Экзамен 17/20 • Послушай историю во всех 4 временах и выбери верный итог!",
+                          "ttsText":  "I usually work in a bank. Yesterday I went to the park, right now I\u0027m drinking tea, and tomorrow I\u0027m going to visit my parents!",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "обычно банк • вчера парк • сейчас чай • завтра родители"
+                                          },
+                                          {
+                                              "label":  "обычно кафе • вчера музей • сейчас работа • завтра море"
+                                          },
+                                          {
+                                              "label":  "вчера банк • сейчас парк • завтра чай"
+                                          },
+                                          {
+                                              "label":  "обычно дома • вчера родители • завтра банк"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Экзамен 18/20 • Прими приглашение на выпускную вечеринку A1!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Mark",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Congratulations on finishing A1! We\u0027re going to have a party tonight. Would you like to come?"
+                                            },
+                                            {
+                                                "speakerName":  "Anna",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь: «Да, с удовольствием! Спасибо за приглашение!»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Yes, I\u0027d love to! Thanks for inviting me!",
+                                               "Yes, I like! Thanks you for invite!",
+                                               "No, I didn\u0027t! Here you are!"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 19/20 • Спроси друга о планах на следующее лето!",
+                          "sourceSentence":  "You are going to travel abroad next summer.",
+                          "transformGoalRu":  "Сделай вопрос (Are...?)",
+                          "phraseTokens":  [
+                                               "Are",
+                                               "you",
+                                               "going",
+                                               "to",
+                                               "travel",
+                                               "abroad",
+                                               "next",
+                                               "summer?"
+                                           ],
+                          "extraTokens":  [
+                                              "Do",
+                                              "in"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Экзамен 20/20 • ФИНАЛ КУРСА A1! Собери фразу о прошлом, настоящем и будущем!",
+                          "questionText":  "Вчера я отдыхал, сейчас я учу английский, а завтра я собираюсь встретиться с друзьями!",
+                          "phraseTokens":  [
+                                               "Yesterday",
+                                               "I",
+                                               "relaxed,",
+                                               "now",
+                                               "I\u0027m",
+                                               "studying",
+                                               "English,",
+                                               "and",
+                                               "tomorrow",
+                                               "I\u0027m",
+                                               "going",
+                                               "to",
+                                               "meet",
+                                               "friends!"
+                                           ],
+                          "extraTokens":  [
+                                              "study",
+                                              "in"
+                                          ]
+                      }
+                  ]
+    }
+]

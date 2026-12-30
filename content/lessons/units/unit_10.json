@@ -1,0 +1,3032 @@
+[
+    {
+        "id":  "U10-L01",
+        "order":  105,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L05"
+                          ],
+        "titleEn":  "Skills \u0026 Abilities",
+        "titleRu":  "Навыки и умения (12 глаголов)",
+        "subtitleRu":  "swim, drive, cook, paint, sing, dance, ski, run, fix, type, speak English, play the guitar",
+        "coreGoalRu":  "12 глаголов навыков и правило артикля: play the guitar (музыка) vs play football (спорт)",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 6 навыков: спорт, еда и дорога",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "⚡ Навыки • 1 из 2",
+                                             "titleRu":  "Плавать, водить, готовить, бегать и кататься на лыжах",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🏊",
+                                                                    "wordEn":  "swim / ski / run",
+                                                                    "translationRu":  "плавать / кататься на лыжах / бегать",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/swɪm/ • /skiː/ • /rʌn/",
+                                                                    "exampleEn":  "Swim fast, ski in winter, run in the park.",
+                                                                    "ttsText":  "swim. ski. run."
+                                                                },
+                                                                {
+                                                                    "badge":  "🚗",
+                                                                    "wordEn":  "drive / cook",
+                                                                    "translationRu":  "водить машину / готовить еду",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/draɪv/ • /kʊk/",
+                                                                    "exampleEn":  "Drive a car, cook dinner.",
+                                                                    "ttsText":  "drive. cook."
+                                                                },
+                                                                {
+                                                                    "badge":  "🔧",
+                                                                    "wordEn":  "fix / type",
+                                                                    "translationRu":  "чинить / печатать на клавиатуре",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/fɪks/ • /taɪp/",
+                                                                    "exampleEn":  "Fix a bike, type fast.",
+                                                                    "ttsText":  "fix. type."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи творческие навыки и языки (заметь артикль в play THE guitar!)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🎸 Творчество • 2 из 2",
+                                             "titleRu":  "Рисовать, петь, танцевать, языки и музыка",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🎨",
+                                                                    "wordEn":  "paint / sing / dance",
+                                                                    "translationRu":  "рисовать красками / петь / танцевать",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/peɪnt/ • /sɪŋ/ • /dɑːns/",
+                                                                    "exampleEn":  "Paint pictures, sing songs, dance well.",
+                                                                    "ttsText":  "paint. sing. dance."
+                                                                },
+                                                                {
+                                                                    "badge":  "🗣️",
+                                                                    "wordEn":  "speak English",
+                                                                    "translationRu":  "говорить по-английски",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/spiːk ˈɪŋɡlɪʃ/",
+                                                                    "exampleEn":  "Speak English and Spanish.",
+                                                                    "noteRu":  "Языки всегда БЕЗ артикля и с заглавной буквы!",
+                                                                    "ttsText":  "speak English"
+                                                                },
+                                                                {
+                                                                    "badge":  "🎸",
+                                                                    "wordEn":  "play the guitar",
+                                                                    "translationRu":  "играть на гитаре",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/pleɪ ðə ɡɪˈtɑː/",
+                                                                    "exampleEn":  "Play the guitar, play the piano.",
+                                                                    "noteRu":  "Муз. инструменты -\u003e с THE (play THE guitar)! Спорт -\u003e БЕЗ the (play football)!",
+                                                                    "ttsText":  "play the guitar"
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини глаголы навыков с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "swim",
+                                            "ru":  "плавать"
+                                        },
+                                        {
+                                            "en":  "drive",
+                                            "ru":  "водить"
+                                        },
+                                        {
+                                            "en":  "cook",
+                                            "ru":  "готовить"
+                                        },
+                                        {
+                                            "en":  "ski",
+                                            "ru":  "кататься на лыжах"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ещё 4 навыка с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "paint",
+                                            "ru":  "рисовать красками"
+                                        },
+                                        {
+                                            "en":  "sing",
+                                            "ru":  "петь"
+                                        },
+                                        {
+                                            "en":  "fix",
+                                            "ru":  "чинить"
+                                        },
+                                        {
+                                            "en":  "type",
+                                            "ru":  "печатать"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай слово и выбери правильный навык",
+                          "ttsText":  "cook",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "готовить еду (cook)"
+                                          },
+                                          {
+                                              "label":  "чинить (fix)"
+                                          },
+                                          {
+                                              "label":  "петь (sing)"
+                                          },
+                                          {
+                                              "label":  "плавать (swim)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу и выбери два навыка собеседника",
+                          "ttsText":  "I speak English and play the guitar.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "говорит по-английски и играет на гитаре"
+                                          },
+                                          {
+                                              "label":  "готовит еду и рисует красками"
+                                          },
+                                          {
+                                              "label":  "водит машину и катается на лыжах"
+                                          },
+                                          {
+                                              "label":  "поёт песни и танцует"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Где нужен артикль THE после play (музыка), а где артикль НЕ нужен (спорт)?",
+                          "buckets":  [
+                                          "🎸 С THE (муз. инструмент)",
+                                          "⚽ БЕЗ the (спорт / игры)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "play ___ guitar",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "play ___ football",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "play ___ piano",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "play ___ tennis",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "play ___ violin",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "play ___ games",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «играть на гитаре»?",
+                          "options":  [
+                                          {
+                                              "label":  "play the guitar"
+                                          },
+                                          {
+                                              "label":  "play a guitar"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "С музыкальными инструментами после play всегда ставим артикль the: play the guitar!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь нужные глаголы навыков по смыслу",
+                          "questionText":  "My dad can ___ a bike, and my sister can ___ pasta!",
+                          "gapAnswers":  [
+                                             "fix",
+                                             "cook"
+                                         ],
+                          "wordBank":  [
+                                           "fix",
+                                           "cook",
+                                           "ski",
+                                           "type"
+                                       ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Она играет на гитаре и поёт.»",
+                          "questionText":  "Она играет на гитаре и поёт.",
+                          "phraseTokens":  [
+                                               "She",
+                                               "plays",
+                                               "the",
+                                               "guitar",
+                                               "and",
+                                               "sings."
+                                           ],
+                          "extraTokens":  [
+                                              "play",
+                                              "a"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L02",
+        "order":  106,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "vocab",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U05-L05"
+                          ],
+        "titleEn":  "Hobbies \u0026 Free Time",
+        "titleRu":  "Хобби и свободное время (12 фраз)",
+        "subtitleRu":  "go out, listen to music, take photos, play games, travel, cycle, draw, relax",
+        "coreGoalRu":  "12 фраз о свободном времени и 2 ловушки: listen TO music и TAKE photos (не make!)",
+        "wordsCount":  12,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи первые 6 фраз о хобби (внимание на listen TO и TAKE photos!)",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "🎧 Хобби • 1 из 2",
+                                             "titleRu":  "Музыка, фото, книги, фильмы и игры",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🎧",
+                                                                    "wordEn":  "listen to music",
+                                                                    "translationRu":  "слушать музыку",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈlɪsn tuː ˈmjuːzɪk/",
+                                                                    "exampleEn":  "I listen to music on the bus.",
+                                                                    "noteRu":  "Обязательно ставим TO: listen TO music! Буква t в listen немая.",
+                                                                    "ttsText":  "listen to music"
+                                                                },
+                                                                {
+                                                                    "badge":  "📷",
+                                                                    "wordEn":  "take photos",
+                                                                    "translationRu":  "фотографировать",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/teɪk ˈfəʊtəʊz/",
+                                                                    "exampleEn":  "She takes great photos.",
+                                                                    "noteRu":  "ЛОBУШКА: только TAKE photos, никогда НЕ «make photos»!",
+                                                                    "ttsText":  "take photos"
+                                                                },
+                                                                {
+                                                                    "badge":  "🎮",
+                                                                    "wordEn":  "play games / watch films / read books",
+                                                                    "translationRu":  "играть в игры / смотреть фильмы / читать книги",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/pleɪ ɡeɪmz/",
+                                                                    "exampleEn":  "We play games and watch films.",
+                                                                    "ttsText":  "play games. watch films. read books."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Изучи ещё 6 занятий для выходных",
+                          "theoryCard":  {
+                                             "kind":  "vocab_showcase",
+                                             "badgeRu":  "✈️ Свободное время • 2 из 2",
+                                             "titleRu":  "Гулять, путешествовать, кататься и отдыхать",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🌆",
+                                                                    "wordEn":  "go out / travel",
+                                                                    "translationRu":  "выходить гулять (в кафе/кино) / путешествовать",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/ɡəʊ aʊt/ • /ˈtrævl/",
+                                                                    "exampleEn":  "We go out on Friday. They travel a lot.",
+                                                                    "ttsText":  "go out. travel."
+                                                                },
+                                                                {
+                                                                    "badge":  "🚴",
+                                                                    "wordEn":  "cycle / walk / shop",
+                                                                    "translationRu":  "кататься на велосипеде / гулять пешком / ходить по магазинам",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ˈsaɪkl/ • /wɔːk/ • /ʃɒp/",
+                                                                    "exampleEn":  "I cycle in the park.",
+                                                                    "ttsText":  "cycle. walk. shop."
+                                                                },
+                                                                {
+                                                                    "badge":  "✏️",
+                                                                    "wordEn":  "draw / relax",
+                                                                    "translationRu":  "рисовать карандашом / отдыхать (расслабляться)",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/drɔː/ • /rɪˈlæks/",
+                                                                    "exampleEn":  "I draw pictures and relax at home.",
+                                                                    "ttsText":  "draw. relax."
+                                                                }
+                                                            ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини хобби с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "listen to music",
+                                            "ru":  "слушать музыку"
+                                        },
+                                        {
+                                            "en":  "take photos",
+                                            "ru":  "фотографировать"
+                                        },
+                                        {
+                                            "en":  "go out",
+                                            "ru":  "выходить гулять"
+                                        },
+                                        {
+                                            "en":  "relax",
+                                            "ru":  "отдыхать"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини ещё 4 занятия с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "travel",
+                                            "ru":  "путешествовать"
+                                        },
+                                        {
+                                            "en":  "cycle",
+                                            "ru":  "кататься на велосипеде"
+                                        },
+                                        {
+                                            "en":  "draw",
+                                            "ru":  "рисовать (карандашом)"
+                                        },
+                                        {
+                                            "en":  "shop",
+                                            "ru":  "ходить по магазинам"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «фотографировать»?",
+                          "options":  [
+                                          {
+                                              "label":  "take photos"
+                                          },
+                                          {
+                                              "label":  "make photos"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Устойчивое словосочетание в английском — всегда TAKE photos!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «слушать музыку»?",
+                          "options":  [
+                                          {
+                                              "label":  "listen to music"
+                                          },
+                                          {
+                                              "label":  "listen music"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После глагола listen всегда нужен предлог to: listen to music!"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай про хобби Анны и выбери верную пару",
+                          "ttsText":  "At the weekend, Anna cycles in the park and takes photos.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "катается на велосипеде и фотографирует"
+                                          },
+                                          {
+                                              "label":  "ходит по магазинам и слушает музыку"
+                                          },
+                                          {
+                                              "label":  "рисует дома и смотрит фильмы"
+                                          },
+                                          {
+                                              "label":  "путешествует и играет в игры"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели занятия: обычно ДОМА или НА УЛИЦЕ / В ПОЕЗДКЕ?",
+                          "buckets":  [
+                                          "🏠 Чаще дома",
+                                          "🌳 На улице / в поездке"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "watch films",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "travel",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "relax at home",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "cycle",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "read books",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "go out",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди ошибку в устойчивой фразе про фотографии!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "always",
+                                                 "make",
+                                                 "photos",
+                                                 "on",
+                                                 "holiday."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "take",
+                                             "do",
+                                             "give"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We always take photos on holiday."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я часто слушаю музыку и отдыхаю вечером.»",
+                          "questionText":  "Я часто слушаю музыку и отдыхаю вечером.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "often",
+                                               "listen",
+                                               "to",
+                                               "music",
+                                               "and",
+                                               "relax",
+                                               "in",
+                                               "the",
+                                               "evening."
+                                           ],
+                          "extraTokens":  [
+                                              "at",
+                                              "on"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L03",
+        "order":  107,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U06-L02",
+                              "U10-L01"
+                          ],
+        "titleEn":  "can: Positive",
+        "titleRu":  "Глагол can (умею): утверждение",
+        "subtitleRu":  "can + чистый V1 — ОДИНАКОВО для всех лиц (без -s и без to!)",
+        "coreGoalRu":  "Строить утверждения с can + V1 и избегать ошибок «I can to swim» и «She cans cook»",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как просто работает can для I, he, she и they",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "💪 Умею • can + V1",
+                                             "titleRu":  "Кто что умеет?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Mia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "I can swim and I can cook Italian pasta!",
+                                                                       "textRu":  "Я умею плавать и умею готовить итальянскую пасту!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Liam",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Cool! My brother can drive a car and fix bikes.",
+                                                                       "textRu":  "Круто! Мой брат умеет водить машину и чинить велосипеды."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mia",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "And Anna can paint and play the guitar!",
+                                                                       "textRu":  "А Анна умеет рисовать и играть на гитаре!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни железную формулу LEGO для can",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Формула: Кто + can + V1",
+                                             "titleRu":  "can НЕ меняется по лицам и НЕ терпит «to»!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Все лица одинаково!",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I / You / He / She / We / They",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "любое лицо!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "can",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "всегда can (без -s!)"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "swim / cook / drive.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "чистый V1 (без to!)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "She can cook. He can speak French. We can ski.",
+                                                                      "translationRu":  "Она умеет готовить. Он умеет говорить по-французски. Мы умеем кататься на лыжах.",
+                                                                      "noteRu":  "Даже с he/she/it никаких окончаний -s ни у can, ни у глагола!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Две главные ловушки после can: лишнее «to» и лишнее «-s»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки с can",
+                                             "titleRu":  "Никаких «can to» и «cans»!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I can to swim.",
+                                                               "rightEn":  "I can swim.",
+                                                               "reasonRu":  "После can частица to ЗАПРЕЩЕНА — сразу чистый глагол V1!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "She cans cook. / He can drives.",
+                                                               "rightEn":  "She can cook. / He can drive.",
+                                                               "reasonRu":  "can — модальный глагол: он одинаков для всех лиц, и глагол после него тоже без -s!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотную фразу: «Я умею плавать.»",
+                          "options":  [
+                                          {
+                                              "label":  "I can swim."
+                                          },
+                                          {
+                                              "label":  "I can to swim."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После can никогда не ставим to — сразу глагол: I can swim!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Она умеет водить машину»?",
+                          "options":  [
+                                          {
+                                              "label":  "She can drive a car."
+                                          },
+                                          {
+                                              "label":  "She cans drive a car."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "У слова can НИКОГДА не бывает окончания -s!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верную фразу о брате: «Он умеет играть на гитаре.»",
+                          "options":  [
+                                          {
+                                              "label":  "He can play the guitar."
+                                          },
+                                          {
+                                              "label":  "He can plays the guitar."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После can глагол всегда стоит в чистой форме V1 (без -s): can play!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни пропуски: can + чистый глагол",
+                          "questionText":  "Tom ___ ___ Spanish, and his parents ___ ___ very well.",
+                          "gapAnswers":  [
+                                             "can",
+                                             "speak",
+                                             "can",
+                                             "dance"
+                                         ],
+                          "wordBank":  [
+                                           "can",
+                                           "speak",
+                                           "can",
+                                           "dance",
+                                           "speaks"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Найди лишнее -s в предложении с can!",
+                          "sentenceTokens":  [
+                                                 "My",
+                                                 "sister",
+                                                 "can",
+                                                 "paints",
+                                                 "nice",
+                                                 "pictures."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "paint",
+                                             "to paint",
+                                             "painting"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "My sister can paint nice pictures."
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в форме can!",
+                          "sentenceTokens":  [
+                                                 "He",
+                                                 "cans",
+                                                 "type",
+                                                 "very",
+                                                 "fast."
+                                             ],
+                          "errorTokenIndex":  1,
+                          "fixOptions":  [
+                                             "can",
+                                             "is can",
+                                             "can to"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "He can type very fast."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Они умеют чинить компьютеры и велосипеды.»",
+                          "questionText":  "Они умеют чинить ноутбуки и велосипеды.",
+                          "phraseTokens":  [
+                                               "They",
+                                               "can",
+                                               "fix",
+                                               "laptops",
+                                               "and",
+                                               "bikes."
+                                           ],
+                          "extraTokens":  [
+                                              "to",
+                                              "fixes"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L04",
+        "order":  108,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U10-L03"
+                          ],
+        "titleEn":  "can\u0027t: Negative",
+        "titleRu":  "Отрицание can\u0027t (не умею)",
+        "subtitleRu":  "can\u0027t (cannot) + V1 — самостоятельно, БЕЗ don\u0027t / doesn\u0027t!",
+        "coreGoalRu":  "Строить отрицания с can\u0027t + V1 и избегать ошибки «I don\u0027t can»",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как can\u0027t работает сам, без помощников don\u0027t/doesn\u0027t",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🚫 Не умею • can\u0027t + V1",
+                                             "titleRu":  "can — сильный глагол: сам берёт not -\u003e can\u0027t (cannot)!",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Коротко: can\u0027t",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I / He / She / We / They",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "любое лицо"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "can\u0027t",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "не умеет"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "drive / ski / sing.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "чистый V1"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I can\u0027t drive. He can\u0027t ski. We can\u0027t dance.",
+                                                                      "translationRu":  "Я не умею водить. Он не умеет кататься на лыжах. Мы не умеем танцевать.",
+                                                                      "noteRu":  "Полная форма пишется СЛИТНО: cannot (в одно слово!)."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Никаких «I don\u0027t can» и «She doesn\u0027t can»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: don\u0027t can ❌",
+                                             "titleRu":  "Помощники don\u0027t / doesn\u0027t НЕ дружат с can!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I don\u0027t can drive. / He doesn\u0027t can swim.",
+                                                               "rightEn":  "I can\u0027t drive. / He can\u0027t swim.",
+                                                               "reasonRu":  "can сам строит своё отрицание: can\u0027t (или cannot)!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "She can\u0027t to cook.",
+                                                               "rightEn":  "She can\u0027t cook.",
+                                                               "reasonRu":  "После can\u0027t частица to тоже запрещена!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотное отрицание: «Я не умею кататься на лыжах.»",
+                          "options":  [
+                                          {
+                                              "label":  "I can\u0027t ski."
+                                          },
+                                          {
+                                              "label":  "I don\u0027t can ski."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "can сам образует отрицание — просто can\u0027t + V1!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно написать полную форму «не могу / не умею»?",
+                          "options":  [
+                                          {
+                                              "label":  "cannot (слитно)"
+                                          },
+                                          {
+                                              "label":  "can not (не принято в обычном отрицании)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Полная форма пишется в одно слово: cannot, а в речи почти всегда говорим can\u0027t!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Куда ставим don\u0027t / doesn\u0027t (привычка), а куда can\u0027t (неумение)?",
+                          "buckets":  [
+                                          "💪 can\u0027t (не умеет)",
+                                          "🏃 don\u0027t / doesn\u0027t (не делает)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I ___ swim — I am afraid of water.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I ___ drink coffee in the evening.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "He ___ play the guitar.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "He ___ work on Sundays.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "We ___ speak Japanese.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "We ___ watch TV at night.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Контраст can и can\u0027t через союз but!",
+                          "questionText":  "She ___ sing very well, but she ___ play the guitar.",
+                          "gapAnswers":  [
+                                             "can",
+                                             "can\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "can",
+                                           "can\u0027t",
+                                           "doesn\u0027t",
+                                           "to"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь глагол после can\u0027t (убери лишнее -s)!",
+                          "sentenceTokens":  [
+                                                 "My",
+                                                 "brother",
+                                                 "can\u0027t",
+                                                 "cooks",
+                                                 "dinner."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "cook",
+                                             "cooking",
+                                             "to cook"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "My brother can\u0027t cook dinner."
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Сделай фразу отрицательной!",
+                          "sourceSentence":  "Tom can fix old cars.",
+                          "transformGoalRu":  "Сделай отрицание (can\u0027t)",
+                          "phraseTokens":  [
+                                               "Tom",
+                                               "can\u0027t",
+                                               "fix",
+                                               "old",
+                                               "cars."
+                                           ],
+                          "extraTokens":  [
+                                              "doesn\u0027t",
+                                              "to"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Я умею рисовать, но не умею петь.»",
+                          "questionText":  "Я умею рисовать, но не умею петь.",
+                          "phraseTokens":  [
+                                               "I",
+                                               "can",
+                                               "draw,",
+                                               "but",
+                                               "I",
+                                               "can\u0027t",
+                                               "sing."
+                                           ],
+                          "extraTokens":  [
+                                              "don\u0027t",
+                                              "to"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Она не умеет водить, поэтому ездит на метро.»",
+                          "questionText":  "Она не умеет водить, но любит метро.",
+                          "phraseTokens":  [
+                                               "She",
+                                               "can\u0027t",
+                                               "drive,",
+                                               "but",
+                                               "she",
+                                               "likes",
+                                               "the",
+                                               "metro."
+                                           ],
+                          "extraTokens":  [
+                                              "doesn\u0027t",
+                                              "drives"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L05",
+        "order":  109,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U10-L04"
+                          ],
+        "titleEn":  "Can you...?: Questions",
+        "titleRu":  "Вопросы Can you...? и краткие ответы",
+        "subtitleRu":  "Can + кто + V1? • Yes, I can. / No, I can\u0027t. (БЕЗ Do / Does!)",
+        "coreGoalRu":  "Задавать вопросы с Can...? и отвечать кратко Yes, I can / No, I can\u0027t",
+        "wordsCount":  2,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как в вопросах Can просто выходит на первое место",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "❓ Вопросы • Can...?",
+                                             "titleRu":  "Обсуждаем таланты",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Can you swim, David?",
+                                                                       "textRu":  "Ты умеешь плавать, Дэвид?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "David",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, I can! Can you ski?",
+                                                                       "textRu":  "Да! А ты умеешь кататься на лыжах?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "No, I can\u0027t. And can your sister play the guitar?",
+                                                                       "textRu":  "Нет. А твоя сестра умеет играть на гитаре?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "David",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Yes, she can!",
+                                                                       "textRu":  "Да, умеет!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни инверсию LEGO для вопросов с Can",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Can + Кто + V1?",
+                                             "titleRu":  "Просто переносим Can в самое начало (без Do/Does!)",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Вопрос (Can...?)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Can",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "1. Can"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "you / he / she / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "2. кто?"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "swim / drive / cook?",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "3. чистый V1"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Can you speak French? Can he cook? What can she do?",
+                                                                      "translationRu":  "Ты умеешь говорить по-французски? Он умеет готовить? Что она умеет делать?"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Краткий ответ",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "Yes / No,",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "ответ"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "I / he / she / they",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "местоимение"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "can. / can\u0027t.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "can / can\u0027t"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "Yes, I can. / No, I can\u0027t. • Yes, she can. / No, she can\u0027t.",
+                                                                      "translationRu":  "Да. / Нет.",
+                                                                      "noteRu":  "Не повторяй основной глагол (НЕ «Yes, I swim» — говори «Yes, I can»!)."
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Никогда не пиши «Do you can...?»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: Do you can ❌",
+                                             "titleRu":  "Can сам встаёт на первое место!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "Do you can swim? / Does she can drive?",
+                                                               "rightEn":  "Can you swim? / Can she drive?",
+                                                               "reasonRu":  "Слово Can — само себе помощник, поэтому Do и Does рядом с ним запрещены!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно спросить «Твой брат умеет готовить?»",
+                          "options":  [
+                                          {
+                                              "label":  "Can your brother cook?"
+                                          },
+                                          {
+                                              "label":  "Does your brother can cook?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Can всегда сам выходит в начало вопроса: Can your brother cook?"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери верный краткий ответ на вопрос: \"Can they speak Spanish?\"",
+                          "options":  [
+                                          {
+                                              "label":  "No, they can\u0027t."
+                                          },
+                                          {
+                                              "label":  "No, they don\u0027t."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Вопрос начался с Can -\u003e ответ заканчивается на can / can\u0027t!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери начало вопроса: CAN (умение) или DO/DOES (привычка)?",
+                          "buckets":  [
+                                          "💪 Can ...? (умеешь?)",
+                                          "🏃 Do / Does ...? (делаешь?)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ you drive a car?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ you work on Mondays?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ she play the guitar?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ she live in Rome?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ he fix this phone?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ he drink tea every day?",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Заполни вопрос и краткий ответ",
+                          "questionText":  "___ your sister paint? — Yes, she ___!",
+                          "gapAnswers":  [
+                                             "Can",
+                                             "can"
+                                         ],
+                          "wordBank":  [
+                                           "Can",
+                                           "can",
+                                           "Does",
+                                           "does"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку в форме глагола в вопросе с Can!",
+                          "sentenceTokens":  [
+                                                 "Can",
+                                                 "she",
+                                                 "speaks",
+                                                 "German?"
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "speak",
+                                             "speaking",
+                                             "to speak"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Can she speak German?"
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Преврати утверждение в вопрос!",
+                          "sourceSentence":  "Your father can ski.",
+                          "transformGoalRu":  "Сделай вопрос (Can...?)",
+                          "phraseTokens":  [
+                                               "Can",
+                                               "your",
+                                               "father",
+                                               "ski?"
+                                           ],
+                          "extraTokens":  [
+                                              "Does",
+                                              "to"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери вопрос: «На каких языках ты умеешь говорить?»",
+                          "questionText":  "На каких языках ты умеешь говорить?",
+                          "phraseTokens":  [
+                                               "What",
+                                               "languages",
+                                               "can",
+                                               "you",
+                                               "speak?"
+                                           ],
+                          "extraTokens":  [
+                                              "do",
+                                              "to"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L06",
+        "order":  110,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "phonetics",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U10-L05"
+                          ],
+        "titleEn":  "can /kən/ vs can\u0027t /kɑːnt/",
+        "titleRu":  "Фонетика: как отличить can от can\u0027t на слух!",
+        "subtitleRu":  "Секрет носителей: не лови букву t — слушай РИТМ и ДЛИНУ гласной!",
+        "coreGoalRu":  "На слух чётко различать слабое безударное can /kən/ и долгое ударное can\u0027t /kɑːnt/",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Послушай главное отличие между can и can\u0027t — ритм и гласный звук!",
+                          "theoryCard":  {
+                                             "kind":  "phonetics_lab",
+                                             "badgeRu":  "🎧 Фонетика • can vs can\u0027t",
+                                             "titleRu":  "В утверждении ударение на глаголе, в отрицании — на CAN\u0027T!",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "✅",
+                                                                    "wordEn":  "I can SWIM (/kən/)",
+                                                                    "translationRu":  "короткое безударное «кэн» — ударный глагол!",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/aɪ kən swɪm/",
+                                                                    "ttsText":  "I can swim. She can cook."
+                                                                },
+                                                                {
+                                                                    "badge":  "🚫",
+                                                                    "wordEn":  "I CAN\u0027T swim (/kɑːnt/)",
+                                                                    "translationRu":  "ДОЛГОЕ ударное «каааант»!",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/aɪ kɑːnt swɪm/",
+                                                                    "ttsText":  "I can\u0027t swim. She can\u0027t cook."
+                                                                },
+                                                                {
+                                                                    "badge":  "💪",
+                                                                    "wordEn":  "Yes, I CAN (/kæn/)",
+                                                                    "translationRu":  "в конце краткого ответа can снова ударное!",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/jes aɪ kæn/",
+                                                                    "ttsText":  "Can you drive? Yes, I can."
+                                                                }
+                                                            ],
+                                             "tipRu":  "Конечное «t» в can\u0027t в быстрой речи часто почти не слышно — ориентируйся на ДОЛГИЙ ударный звук /ɑː/ (в UK) или /æ/ (в US)!"
+                                         }
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу (британский голос): она УМЕЕТ или НЕ УМЕЕТ плавать?",
+                          "ttsText":  "I can\u0027t swim.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "НЕ умеет (I can\u0027t swim)"
+                                          },
+                                          {
+                                              "label":  "Умеет (I can swim)"
+                                          },
+                                          {
+                                              "label":  "Вопрос (Can I swim?)"
+                                          },
+                                          {
+                                              "label":  "Плавает каждый день"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу: он УМЕЕТ или НЕ УМЕЕТ водить машину?",
+                          "ttsText":  "He can drive a car.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "Умеет (He can drive)"
+                                          },
+                                          {
+                                              "label":  "НЕ умеет (He can\u0027t drive)"
+                                          },
+                                          {
+                                              "label":  "Вопрос (Can he drive?)"
+                                          },
+                                          {
+                                              "label":  "У него нет машины"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай внимательно ритм фразы про гитару!",
+                          "ttsText":  "She can\u0027t play the guitar.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "НЕ умеет (can\u0027t)"
+                                          },
+                                          {
+                                              "label":  "Умеет (can)"
+                                          },
+                                          {
+                                              "label":  "Вопрос (Can she?)"
+                                          },
+                                          {
+                                              "label":  "Играет сейчас"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай про два навыка сразу и выбери верную карточку!",
+                          "ttsText":  "I can cook, but I can\u0027t paint.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "готовить (+) • рисовать (–)"
+                                          },
+                                          {
+                                              "label":  "готовить (–) • рисовать (+)"
+                                          },
+                                          {
+                                              "label":  "оба умеет (+ / +)"
+                                          },
+                                          {
+                                              "label":  "оба не умеет (– / –)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "В утверждении \"I can swim\" на какое слово падает главное ударение?",
+                          "options":  [
+                                          {
+                                              "label":  "на глагол SWIM (а can короткое /kən/)"
+                                          },
+                                          {
+                                              "label":  "на слово CAN"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В утверждении can почти проглатывается (/kən/), главное ударение падает на действие SWIM!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Где слово can произносится СИЛЬНО и ударно (/kæn/)?",
+                          "options":  [
+                                          {
+                                              "label":  "В кратком ответе: Yes, I CAN."
+                                          },
+                                          {
+                                              "label":  "В середине утверждения: I can cook."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "На конце краткого ответа всегда стоит сильная ударная форма: Yes, I CAN!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели фразы: где can звучит СЛАБО (/kən/), а где СИЛЬНО (/kæn/ или /kɑːnt/)?",
+                          "buckets":  [
+                                          "🔇 Слабое /kən/",
+                                          "🔊 Сильное /kæn/ или /kɑːnt/"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I can swim.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I can\u0027t swim.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "She can drive.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Yes, she can.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "Can you cook?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "No, I can\u0027t.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай ответ Тома: на каком языке он НЕ говорит?",
+                          "ttsText":  "I can speak English and Spanish, but I can\u0027t speak French.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "не говорит по-французски"
+                                          },
+                                          {
+                                              "label":  "не говорит по-испански"
+                                          },
+                                          {
+                                              "label":  "не говорит по-английски"
+                                          },
+                                          {
+                                              "label":  "говорит на всех трёх"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини фразу с типом произношения can / can\u0027t",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на звук справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "I can cook.",
+                                            "ru":  "слабое /kən/"
+                                        },
+                                        {
+                                            "en":  "I can\u0027t cook.",
+                                            "ru":  "долгое ударное /kɑːnt/"
+                                        },
+                                        {
+                                            "en":  "Yes, I can.",
+                                            "ru":  "сильное /kæn/"
+                                        },
+                                        {
+                                            "en":  "Can you ski?",
+                                            "ru":  "слабое /kən/"
+                                        }
+                                    ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L07",
+        "order":  111,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U04-L02",
+                              "U10-L03"
+                          ],
+        "titleEn":  "Adverbs of Manner",
+        "titleRu":  "Наречия образа действия (well, fast, badly, slowly)",
+        "subtitleRu":  "Как мы делаем действие: She cooks WELL (НЕ good!) • He runs FAST (НЕ fastly!)",
+        "coreGoalRu":  "Образовывать наречия на -ly и безошибочно отличать good/well и fast (без -ly!)",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы описываем, КАК именно кто-то делает дело",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🎯 Как? • Наречия",
+                                             "titleRu":  "Кто как умеет?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Your brother is a good chef — he cooks really well!",
+                                                                       "textRu":  "Твой брат хороший повар — он готовит правда хорошо!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Mark",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Thanks! He runs very fast too, but he sings badly!",
+                                                                       "textRu":  "Спасибо! Он ещё и бегает очень быстро, но поёт плохо!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Elena",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Haha! I drive slowly and carefully.",
+                                                                       "textRu":  "Ха-ха! А я вожу медленно и осторожно."
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни правило +ly и 2 главных исключения: well и fast!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 Прилагательное -\u003e Наречие",
+                                             "titleRu":  "Какой предмет (прилаг.) vs КАК делает действие (наречие)",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Обычные (+ly)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "slow -\u003e slowly",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "медленно"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "bad -\u003e badly",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "плохо"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "careful -\u003e carefully",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "осторожно"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "easy -\u003e easily",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "легко"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I drive slowly. He sings badly. She types carefully.",
+                                                                      "translationRu":  "Я вожу медленно. Он поёт плохо. Она печатает аккуратно."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Исключения! (well / fast)",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "good -\u003e WELL",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "хорошо!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "fast -\u003e FAST",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "быстро (без -ly!)"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "She speaks English well. He runs fast.",
+                                                                      "translationRu":  "Она хорошо говорит по-английски. Он быстро бегает.",
+                                                                      "noteRu":  "Наречие ставим ПОСЛЕ глагола (и дополнения): speaks English WELL!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Главные ловушки: НЕ «speaks good» и НЕ «runs fastly»!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушки: good/well и fast",
+                                             "titleRu":  "good = какой • well = как • слова «fastly» НЕ существует!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "She speaks English good.",
+                                                               "rightEn":  "She speaks English well.",
+                                                               "reasonRu":  "good описывает предмет/человека (a good student), а действие (speaks) описывает WELL!"
+                                                           },
+                                                           {
+                                                               "wrongEn":  "He runs fastly.",
+                                                               "rightEn":  "He runs fast.",
+                                                               "reasonRu":  "Слово fast не берёт -ly: a fast car (быстрая машина) и he runs fast (он бегает быстро)!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини прилагательное с его наречием (КАК?)",
+                          "pairInstructionRu":  "Нажми на прилагательное слева, затем на наречие справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "good",
+                                            "ru":  "well"
+                                        },
+                                        {
+                                            "en":  "fast",
+                                            "ru":  "fast"
+                                        },
+                                        {
+                                            "en":  "slow",
+                                            "ru":  "slowly"
+                                        },
+                                        {
+                                            "en":  "bad",
+                                            "ru":  "badly"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери правильную фразу: «Она очень хорошо готовит.»",
+                          "options":  [
+                                          {
+                                              "label":  "She cooks very well."
+                                          },
+                                          {
+                                              "label":  "She cooks very good."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Описываем глагол cooks (как готовит?) -\u003e наречие well!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно сказать «Он печатает очень быстро»?",
+                          "options":  [
+                                          {
+                                              "label":  "He types very fast."
+                                          },
+                                          {
+                                              "label":  "He types very fastly."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Слова fastly не существует — просто fast!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Описываем ЧЕЛОВЕКА/ВЕЩЬ (прилагательное) или ДЕЙСТВИЕ (наречие)?",
+                          "buckets":  [
+                                          "🏷️ Прилагательное (good / slow)",
+                                          "🏃 Наречие (well / slowly)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "He is a ___ driver.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "He drives very ___.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "It is an ___ test.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "She does it ___.",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "This is a ___ song.",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "Tom sings ___.",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь good и well в нужные места!",
+                          "questionText":  "Anna is a ___ teacher, and she speaks Spanish very ___.",
+                          "gapAnswers":  [
+                                             "good",
+                                             "well"
+                                         ],
+                          "wordBank":  [
+                                           "good",
+                                           "well",
+                                           "badly",
+                                           "fastly"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь несуществующее слово!",
+                          "sentenceTokens":  [
+                                                 "Can",
+                                                 "you",
+                                                 "run",
+                                                 "fastly",
+                                                 "in",
+                                                 "those",
+                                                 "shoes?"
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "fast",
+                                             "good",
+                                             "slow"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Can you run fast in those shoes?"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Он играет на гитаре очень хорошо.»",
+                          "questionText":  "Он играет на гитаре очень хорошо.",
+                          "phraseTokens":  [
+                                               "He",
+                                               "plays",
+                                               "the",
+                                               "guitar",
+                                               "very",
+                                               "well."
+                                           ],
+                          "extraTokens":  [
+                                              "good.",
+                                              "a"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L08",
+        "order":  112,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "grammar",
+        "requiresAudio":  false,
+        "prerequisites":  [
+                              "U05-L07",
+                              "U10-L02"
+                          ],
+        "titleEn":  "like / love / hate + -ing",
+        "titleRu":  "Хобби: like / love / hate + глагол с -ing",
+        "subtitleRu":  "I like reading • She loves taking photos • He hates shopping — НЕ «I like read»!",
+        "coreGoalRu":  "Выражать отношение к действиям конструкцией like / love / hate + V-ing",
+        "wordsCount":  4,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мы говорим о любимых и нелюбимых занятиях",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "❤️ Хобби • like / love / hate + -ing",
+                                             "titleRu":  "Что ты любишь делать на выходных?",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Kate",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "I love taking photos and reading books!",
+                                                                       "textRu":  "Я обожаю фотографировать и читать книги!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Ben",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Nice! I like cycling, but I hate shopping.",
+                                                                       "textRu":  "Классно! Я люблю кататься на велосипеде, но ненавижу ходить по магазинам."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Kate",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Haha, my brother hates running, too!",
+                                                                       "textRu":  "Ха-ха, мой брат тоже терпеть не может бегать!"
+                                                                   }
+                                                               ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Запомни формулу LEGO: после like/love/hate у действия появляется хвостик -ing!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🧩 like / love / hate + V-ing",
+                                             "titleRu":  "Превращаем действие в «занятие» окончанием -ing",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "Формула",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "I / She / We",
+                                                                                         "role":  "subj",
+                                                                                         "labelRu":  "кто"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "love / like / hate",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "отношение"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "reading / cooking / swimming.",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "глагол + -ing!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "She loves cooking. We don\u0027t like waiting. He hates shopping.",
+                                                                      "translationRu":  "Она обожает готовить. Мы не любим ждать. Он ненавидит шопинг."
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Хитрые -ing",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "take -\u003e taking",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "убираем -e"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "run -\u003e running",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "удваиваем n"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "shop -\u003e shopping",
+                                                                                         "role":  "neg",
+                                                                                         "labelRu":  "удваиваем p"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "taking photos • cycling • running • swimming • shopping",
+                                                                      "translationRu":  "Запомни: у take/cycle немое -e пропадает, а у run/swim/shop согласная удваивается!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Не ставь голый глагол без -ing после like / love / hate!",
+                          "theoryCard":  {
+                                             "kind":  "trap_card",
+                                             "badgeRu":  "⚠️ Ловушка: I like read ❌",
+                                             "titleRu":  "После like / love / hate добавляй -ing!",
+                                             "traps":  [
+                                                           {
+                                                               "wrongEn":  "I like read books. / She loves take photos.",
+                                                               "rightEn":  "I like reading books. / She loves taking photos.",
+                                                               "reasonRu":  "Чтобы назвать само занятие (чтение, фотографирование), добавляем к глаголу -ing!"
+                                                           }
+                                                       ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини глагол с его формой на -ing",
+                          "pairInstructionRu":  "Нажми на глагол слева, затем на его -ing форму справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "read",
+                                            "ru":  "reading"
+                                        },
+                                        {
+                                            "en":  "take",
+                                            "ru":  "taking"
+                                        },
+                                        {
+                                            "en":  "swim",
+                                            "ru":  "swimming"
+                                        },
+                                        {
+                                            "en":  "shop",
+                                            "ru":  "shopping"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Выбери грамотную фразу: «Она обожает фотографировать.»",
+                          "options":  [
+                                          {
+                                              "label":  "She loves taking photos."
+                                          },
+                                          {
+                                              "label":  "She loves take photos."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После love ставим глагол с -ing (и убираем немое -e): taking photos!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Как правильно написать форму -ing для глагола run (бегать)?",
+                          "options":  [
+                                          {
+                                              "label":  "running (две n)"
+                                          },
+                                          {
+                                              "label":  "runing (одна n)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "В коротких глаголах run, swim, shop конечная согласная удваивается: running, swimming, shopping!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Вставь формы на -ing в рассказ о выходных!",
+                          "questionText":  "I like ___ to music, and my brother loves ___ films.",
+                          "gapAnswers":  [
+                                             "listening",
+                                             "watching"
+                                         ],
+                          "wordBank":  [
+                                           "listening",
+                                           "watching",
+                                           "listen",
+                                           "watch"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь ошибку после глагола hates!",
+                          "sentenceTokens":  [
+                                                 "Tom",
+                                                 "hates",
+                                                 "get",
+                                                 "up",
+                                                 "early",
+                                                 "on",
+                                                 "Mondays."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "getting",
+                                             "gets",
+                                             "got"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Tom hates getting up early on Mondays."
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери фразу: «Мы не любим ходить по магазинам в субботу.»",
+                          "questionText":  "Мы не любим ходить по магазинам в субботу.",
+                          "phraseTokens":  [
+                                               "We",
+                                               "don\u0027t",
+                                               "like",
+                                               "shopping",
+                                               "on",
+                                               "Saturday."
+                                           ],
+                          "extraTokens":  [
+                                              "shop",
+                                              "in"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери вопрос: «Ты любишь путешествовать на поезде?»",
+                          "questionText":  "Ты любишь путешествовать на поезде?",
+                          "phraseTokens":  [
+                                               "Do",
+                                               "you",
+                                               "like",
+                                               "travelling",
+                                               "by",
+                                               "train?"
+                                           ],
+                          "extraTokens":  [
+                                              "Are",
+                                              "the"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L09",
+        "order":  113,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "phonetics",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U10-L08"
+                          ],
+        "titleEn":  "Vowel Linking: /w/ \u0026 /j/",
+        "titleRu":  "Фонетика: плавные связки /w/ и /j/ между гласными",
+        "subtitleRu":  "go_/w/_out • you_/w/_are • I_/j/_enjoy — почему носители не делают пауз между гласными",
+        "coreGoalRu":  "Слышать и понимать плавные переходы /w/ и /j/ между двумя гласными в потоке речи",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Послушай, какой мягкий «мостик» появляется между двумя гласными",
+                          "theoryCard":  {
+                                             "kind":  "phonetics_lab",
+                                             "badgeRu":  "🎧 Фонетика • Мостики /w/ и /j/",
+                                             "titleRu":  "Две гласные подряд -\u003e плавный мостик /w/ или /j/!",
+                                             "vocabItems":  [
+                                                                {
+                                                                    "badge":  "🌊",
+                                                                    "wordEn":  "go_/w/_out • you_/w/_are",
+                                                                    "translationRu":  "после округлых /əʊ, uː/ -\u003e мягкий /w/",
+                                                                    "speakerRole":  "cat",
+                                                                    "phonetic":  "/ɡəʊ waʊt/",
+                                                                    "ttsText":  "go out. you are. do it."
+                                                                },
+                                                                {
+                                                                    "badge":  "✨",
+                                                                    "wordEn":  "I_/j/_always • she_/j/_is",
+                                                                    "translationRu":  "после /iː, aɪ, eɪ/ -\u003e мягкий /j/",
+                                                                    "speakerRole":  "dog",
+                                                                    "phonetic":  "/aɪ jɔːlweɪz/",
+                                                                    "ttsText":  "I always go out. She is happy."
+                                                                },
+                                                                {
+                                                                    "badge":  "🗣️",
+                                                                    "wordEn":  "I like going out",
+                                                                    "translationRu":  "всё предложение звучит одной плавной волной!",
+                                                                    "speakerRole":  "cat",
+                                                                    "ttsText":  "I like going out on Fridays."
+                                                                }
+                                                            ],
+                                             "tipRu":  "Губы округлены (go, you, do, two) -\u003e мостик /w/. Губы в улыбке (I, she, we, tea, play) -\u003e мостик /j/!"
+                                         }
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай слитную фразу и выбери точный смысл",
+                          "ttsText":  "We always go out on Saturday evening.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "Мы всегда выходим гулять в сб вечером"
+                                          },
+                                          {
+                                              "label":  "Мы никогда не выходим по субботам"
+                                          },
+                                          {
+                                              "label":  "Они работают в субботу вечером"
+                                          },
+                                          {
+                                              "label":  "Мы смотрим фильмы дома"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай быструю фразу о хобби и выбери правильный вариант",
+                          "ttsText":  "I always listen to music when I travel.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "всегда слушаю музыку, когда путешествую"
+                                          },
+                                          {
+                                              "label":  "иногда фотографирую в поездке"
+                                          },
+                                          {
+                                              "label":  "никогда не слушаю музыку дома"
+                                          },
+                                          {
+                                              "label":  "люблю кататься на велосипеде"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой мягкий «мостик» появляется между словами «go out»?",
+                          "options":  [
+                                          {
+                                              "label":  "/w/ (губы округлены на go)"
+                                          },
+                                          {
+                                              "label":  "/j/ (губы в улыбке)"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Слово go заканчивается округлым звуком /əʊ/ -\u003e плавный мостик /w/: go_/w/_out!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Какой мостик появляется в связке «she is» или «tea and cake»?",
+                          "options":  [
+                                          {
+                                              "label":  "/j/ (губы в улыбке на /iː/)"
+                                          },
+                                          {
+                                              "label":  "/w/"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После звука /iː/ (she, we, tea) естественно появляется мягкий мостик /j/!"
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Раздели связки: где звучит мостик /w/, а где /j/?",
+                          "buckets":  [
+                                          "🌊 Мостик /w/ (go, you, do, two)",
+                                          "✨ Мостик /j/ (I, she, we, tea)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "go out",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "she is",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "do it",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I always",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "two apples",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "tea and milk",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу и определи, что любит говорящий",
+                          "ttsText":  "She loves going out and taking photos.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "выходить гулять и фотографировать"
+                                          },
+                                          {
+                                              "label":  "готовить и танцевать"
+                                          },
+                                          {
+                                              "label":  "плавать и бегать"
+                                          },
+                                          {
+                                              "label":  "читать и отдыхать"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай вопрос и выбери естественный ответ",
+                          "ttsText":  "Do you like going out on Fridays?",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "Yes, I love it!"
+                                          },
+                                          {
+                                              "label":  "Yes, I can."
+                                          },
+                                          {
+                                              "label":  "At the corner."
+                                          },
+                                          {
+                                              "label":  "Two pounds."
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини связку с типом звукового мостика",
+                          "pairInstructionRu":  "Нажми на связку слева, затем на звук справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "go out",
+                                            "ru":  "мостик /w/"
+                                        },
+                                        {
+                                            "en":  "you are",
+                                            "ru":  "мостик /w/"
+                                        },
+                                        {
+                                            "en":  "I enjoy",
+                                            "ru":  "мостик /j/"
+                                        },
+                                        {
+                                            "en":  "we are",
+                                            "ru":  "мостик /j/"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай фразу: кто здесь упоминается?",
+                          "ttsText":  "They love playing games and relaxing at home.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "They (играют в игры и отдыхают дома)"
+                                          },
+                                          {
+                                              "label":  "She (рисует и слушает музыку)"
+                                          },
+                                          {
+                                              "label":  "He (бегает в парке)"
+                                          },
+                                          {
+                                              "label":  "We (ходим по магазинам)"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L10",
+        "order":  114,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "function",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U07-L06",
+                              "U10-L05"
+                          ],
+        "titleEn":  "Polite Requests: Can you / Can I?",
+        "titleRu":  "Вежливые просьбы: Can you...? / Can I...?",
+        "subtitleRu":  "Can you help me, please? • Can I open the window? • Sure! / Of course! / Sorry, I can\u0027t.",
+        "coreGoalRu":  "Вежливо просить о помощи и разрешении вместо резкого императива и естественно отвечать",
+        "wordsCount":  6,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Посмотри, как мягко звучат просьбы через Can you...? и Can I...?",
+                          "theoryCard":  {
+                                             "kind":  "dialogue_scene",
+                                             "badgeRu":  "🤝 Вежливые просьбы • Can you / Can I?",
+                                             "titleRu":  "В классе и в офисе",
+                                             "dialogueTurns":  [
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Can you help me with this bag, please?",
+                                                                       "textRu":  "Ты можешь помочь мне с этой сумкой, пожалуйста?"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Sure, no problem!",
+                                                                       "textRu":  "Конечно, без проблем!"
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Anna",
+                                                                       "speakerRole":  "cat",
+                                                                       "avatarEmoji":  "👩",
+                                                                       "textEn":  "Thanks! And can I open the window? It\u0027s warm here.",
+                                                                       "textRu":  "Спасибо! А можно я открою окно? Здесь жарко."
+                                                                   },
+                                                                   {
+                                                                       "speakerName":  "Tom",
+                                                                       "speakerRole":  "dog",
+                                                                       "avatarEmoji":  "👨",
+                                                                       "textEn":  "Of course! Go ahead.",
+                                                                       "textRu":  "Конечно! Открывай."
+                                                                   }
+                                                               ],
+                                             "tipRu":  "Вместо резкого «Help me!» в английском всегда вежливо спрашивают: «Can you help me, please?»!"
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Соедини просьбы и ответы с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "Can you help me?",
+                                            "ru":  "Ты можешь мне помочь?"
+                                        },
+                                        {
+                                            "en":  "Can you repeat that?",
+                                            "ru":  "Можете повторить это?"
+                                        },
+                                        {
+                                            "en":  "Of course!",
+                                            "ru":  "Конечно!"
+                                        },
+                                        {
+                                            "en":  "Sorry, I can\u0027t.",
+                                            "ru":  "Извини, я не могу."
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Ты не расслышал слово на уроке. Как вежливо попросить повторить?",
+                          "options":  [
+                                          {
+                                              "label":  "Can you repeat that, please?"
+                                          },
+                                          {
+                                              "label":  "Repeat!"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Вежливая просьба через Can you..., please? звучит мягко и культурно!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Ты хочешь попросить разрешения сесть рядом: Can I или Can you?",
+                          "options":  [
+                                          {
+                                              "label":  "Can I sit here?"
+                                          },
+                                          {
+                                              "label":  "Can you sit here?"
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Когда просим разрешения что-то сделать САМИ -\u003e Can I...? (Можно я...?)"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Послушай просьбу и выбери, о чём просят",
+                          "ttsText":  "Excuse me, can you take a photo of us, please?",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "сфотографировать нас"
+                                          },
+                                          {
+                                              "label":  "показать дорогу в парк"
+                                          },
+                                          {
+                                              "label":  "открыть дверь"
+                                          },
+                                          {
+                                              "label":  "повторить номер телефона"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Вежливо откажись помочь сейчас (занят на работе)",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "David",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Can you call me at three?"
+                                            },
+                                            {
+                                                "speakerName":  "Clara",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Ответь вежливо: «Извини, я не могу — я работаю в три.»",
+                                                "isMissing":  true
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Sorry, I can\u0027t — I work at three.",
+                                               "No, I don\u0027t can — I am work at three.",
+                                               "Not possible! I busy."
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Попроси разрешения заплатить картой в кафе!",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Sofia",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Спроси: «Можно я оплачу картой?»",
+                                                "isMissing":  true
+                                            },
+                                            {
+                                                "speakerName":  "Liam",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Of course! Here you are."
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Can I pay by card, please?",
+                                               "Do I can pay on card?",
+                                               "Can I to pay card?"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Это просьба к другому (Can YOU...?) или разрешение для себя (Can I...?)?",
+                          "buckets":  [
+                                          "👉 Can YOU...? (помоги мне)",
+                                          "🙋 Can I...? (можно мне?)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "___ help me with this?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ open the window?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ repeat your surname?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ sit here?",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "___ take a photo of us?",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "___ have the menu, please?",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Исправь местоимение в вежливой просьбе!",
+                          "sentenceTokens":  [
+                                                 "Can",
+                                                 "you",
+                                                 "help",
+                                                 "I",
+                                                 "with",
+                                                 "these",
+                                                 "bags,",
+                                                 "please?"
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "me",
+                                             "my",
+                                             "mine"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Can you help me with these bags, please?"
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Собери вежливую просьбу: «Можешь помочь мне починить этот велосипед, пожалуйста?»",
+                          "questionText":  "Можешь помочь мне починить этот велосипед, пожалуйста?",
+                          "phraseTokens":  [
+                                               "Can",
+                                               "you",
+                                               "help",
+                                               "me",
+                                               "fix",
+                                               "this",
+                                               "bike,",
+                                               "please?"
+                                           ],
+                          "extraTokens":  [
+                                              "Do",
+                                              "I"
+                                          ]
+                      }
+                  ]
+    },
+    {
+        "id":  "U10-L11",
+        "order":  115,
+        "unitId":  "unit_10",
+        "unitNumber":  10,
+        "kind":  "review",
+        "requiresAudio":  true,
+        "prerequisites":  [
+                              "U10-L10"
+                          ],
+        "titleEn":  "Checkpoint Unit 10",
+        "titleRu":  "Финальный чек-поинт Unit 10 (20 заданий)",
+        "subtitleRu":  "Навыки, хобби, can/can\u0027t (+/–/?), well/fast/badly, like/love/hate + -ing и вежливые просьбы",
+        "coreGoalRu":  "Проверить все навыки Unit 10 на 20 разноформатных заданиях со спиралью U01–U09",
+        "wordsCount":  20,
+        "steps":  [
+                      {
+                          "type":  "visual_theory",
+                          "promptRu":  "Повтори главную шпаргалку Unit 10 перед 20 заданиями!",
+                          "theoryCard":  {
+                                             "kind":  "lego_builder",
+                                             "badgeRu":  "🏆 Шпаргалка Unit 10",
+                                             "titleRu":  "can/can\u0027t, наречия, like + -ing и просьбы",
+                                             "legoVariants":  [
+                                                                  {
+                                                                      "tabLabel":  "can / can\u0027t + наречия",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "can / can\u0027t + V1",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "без to и без -s!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "Can you...? -\u003e Yes, I can.",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "без Do!"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "well / fast / slowly",
+                                                                                         "role":  "obj",
+                                                                                         "labelRu":  "НЕ good / fastly!"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "She can cook very well, but she can\u0027t drive. Can you help me, please?",
+                                                                      "translationRu":  "play THE guitar (музыка) • play football (спорт)!"
+                                                                  },
+                                                                  {
+                                                                      "tabLabel":  "Хобби + like/love/hate -ing",
+                                                                      "blocks":  [
+                                                                                     {
+                                                                                         "text":  "love / like / hate",
+                                                                                         "role":  "verb",
+                                                                                         "labelRu":  "отношение"
+                                                                                     },
+                                                                                     {
+                                                                                         "text":  "+ V-ing",
+                                                                                         "role":  "aux",
+                                                                                         "labelRu":  "reading, taking, swimming"
+                                                                                     }
+                                                                                 ],
+                                                                      "exampleEn":  "I love taking photos and listening to music, but I hate shopping!",
+                                                                      "translationRu":  "listen TO music • TAKE photos (не make)!"
+                                                                  }
+                                                              ]
+                                         }
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 1/20 • Соедини навыки с переводом",
+                          "pairInstructionRu":  "Нажми на слово слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "swim",
+                                            "ru":  "плавать"
+                                        },
+                                        {
+                                            "en":  "cook",
+                                            "ru":  "готовить"
+                                        },
+                                        {
+                                            "en":  "fix",
+                                            "ru":  "чинить"
+                                        },
+                                        {
+                                            "en":  "paint",
+                                            "ru":  "рисовать красками"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "match_pairs",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 2/20 • Соедини фразы о хобби с переводом",
+                          "pairInstructionRu":  "Нажми на фразу слева, затем на перевод справа.",
+                          "pairs":  [
+                                        {
+                                            "en":  "listen to music",
+                                            "ru":  "слушать музыку"
+                                        },
+                                        {
+                                            "en":  "take photos",
+                                            "ru":  "фотографировать"
+                                        },
+                                        {
+                                            "en":  "cycle",
+                                            "ru":  "кататься на велосипеде"
+                                        },
+                                        {
+                                            "en":  "relax",
+                                            "ru":  "отдыхать"
+                                        }
+                                    ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 3/20 • Выбери фразу без ошибок в артикле и глаголе:",
+                          "options":  [
+                                          {
+                                              "label":  "He plays the guitar and takes photos."
+                                          },
+                                          {
+                                              "label":  "He plays guitar and makes photos."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Всегда play THE guitar и TAKE photos!"
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 4/20 • Проверь правило глагола can для he/she:",
+                          "options":  [
+                                          {
+                                              "label":  "She can drive a car."
+                                          },
+                                          {
+                                              "label":  "She cans to drive a car."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После can нет ни -s, ни частицы to!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 5/20 • Убери лишнее слово после can!",
+                          "sentenceTokens":  [
+                                                 "We",
+                                                 "can",
+                                                 "to",
+                                                 "speak",
+                                                 "English",
+                                                 "well."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "all",
+                                             "really",
+                                             "now"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "We can all speak English well."
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 6/20 • Выбери грамотное отрицание с can\u0027t:",
+                          "options":  [
+                                          {
+                                              "label":  "My brother can\u0027t ski."
+                                          },
+                                          {
+                                              "label":  "My brother doesn\u0027t can ski."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "can строит отрицание сам (can\u0027t), без don\u0027t/doesn\u0027t!"
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 7/20 • Заполни вопрос и краткий ответ с Can",
+                          "questionText":  "___ your sister type fast? — No, she ___.",
+                          "gapAnswers":  [
+                                             "Can",
+                                             "can\u0027t"
+                                         ],
+                          "wordBank":  [
+                                           "Can",
+                                           "can\u0027t",
+                                           "Does",
+                                           "doesn\u0027t"
+                                       ]
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 8/20 • Исправь форму глагола в вопросе с Can!",
+                          "sentenceTokens":  [
+                                                 "Can",
+                                                 "he",
+                                                 "plays",
+                                                 "the",
+                                                 "guitar?"
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "play",
+                                             "playing",
+                                             "to play"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Can he play the guitar?"
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 9/20 • Фонетика: услышь разницу между can и can\u0027t!",
+                          "ttsText":  "I can sing, but I can\u0027t dance.",
+                          "speakerRole":  "cat",
+                          "options":  [
+                                          {
+                                              "label":  "петь (+) • танцевать (–)"
+                                          },
+                                          {
+                                              "label":  "петь (–) • танцевать (+)"
+                                          },
+                                          {
+                                              "label":  "оба умеет"
+                                          },
+                                          {
+                                              "label":  "оба не умеет"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 10/20 • Выбери наречие (КАК говорит?):",
+                          "options":  [
+                                          {
+                                              "label":  "She speaks French very well."
+                                          },
+                                          {
+                                              "label":  "She speaks French very good."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Действие speaks описывает наречие WELL (а не прилагательное good)!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 11/20 • Исправь несуществующее наречие!",
+                          "sentenceTokens":  [
+                                                 "Tom",
+                                                 "runs",
+                                                 "very",
+                                                 "fastly",
+                                                 "in",
+                                                 "the",
+                                                 "park."
+                                             ],
+                          "errorTokenIndex":  3,
+                          "fixOptions":  [
+                                             "fast",
+                                             "good",
+                                             "bad"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Tom runs very fast in the park."
+                      },
+                      {
+                          "type":  "fill_gap",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 12/20 • Вставь good и well в правильные места",
+                          "questionText":  "Mark is a ___ cook — he cooks really ___!",
+                          "gapAnswers":  [
+                                             "good",
+                                             "well"
+                                         ],
+                          "wordBank":  [
+                                           "good",
+                                           "well",
+                                           "badly",
+                                           "slowly"
+                                       ]
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 13/20 • Выбери верную форму после love:",
+                          "options":  [
+                                          {
+                                              "label":  "They love swimming and taking photos."
+                                          },
+                                          {
+                                              "label":  "They love swim and take photos."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "После like/love/hate используем глагол с -ing!"
+                      },
+                      {
+                          "type":  "spot_mistake",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 14/20 • Исправь форму глагола после hates!",
+                          "sentenceTokens":  [
+                                                 "Anna",
+                                                 "hates",
+                                                 "shop",
+                                                 "at",
+                                                 "the",
+                                                 "weekend."
+                                             ],
+                          "errorTokenIndex":  2,
+                          "fixOptions":  [
+                                             "shopping",
+                                             "shops",
+                                             "to shoping"
+                                         ],
+                          "correctFixIndex":  0,
+                          "correctedSentence":  "Anna hates shopping at the weekend."
+                      },
+                      {
+                          "type":  "sort_buckets",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 15/20 • Раздели: после CAN (чистый V1) или после LOVE (V-ing)?",
+                          "buckets":  [
+                                          "💪 После CAN (V1)",
+                                          "❤️ После LOVE (V-ing)"
+                                      ],
+                          "bucketItems":  [
+                                              {
+                                                  "label":  "I can ___ (swim).",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "I love ___ (swimming).",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "She can ___ (cook).",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "She loves ___ (cooking).",
+                                                  "bucketIndex":  1
+                                              },
+                                              {
+                                                  "label":  "He can ___ (draw).",
+                                                  "bucketIndex":  0
+                                              },
+                                              {
+                                                  "label":  "He loves ___ (drawing).",
+                                                  "bucketIndex":  1
+                                              }
+                                          ]
+                      },
+                      {
+                          "type":  "listen_pick",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 16/20 • Послушай рассказ о Софии и выбери верную карточку",
+                          "ttsText":  "Sofia can speak three languages well. She loves travelling and reading, and she hates getting up early.",
+                          "speakerRole":  "dog",
+                          "options":  [
+                                          {
+                                              "label":  "3 языка хорошо • любит путешествия и чтение • ненавидит ранний подъём"
+                                          },
+                                          {
+                                              "label":  "2 языка плохо • любит шопинг • рано встаёт"
+                                          },
+                                          {
+                                              "label":  "3 языка • не умеет готовить • любит бег"
+                                          },
+                                          {
+                                              "label":  "говорит только по-английски • любит кино"
+                                          }
+                                      ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "binary_choice",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 17/20 • Спираль (Unit 9/10): выбери вежливую фразу в кафе!",
+                          "options":  [
+                                          {
+                                              "label":  "Can I have the menu, please? I\u0027d like some tea."
+                                          },
+                                          {
+                                              "label":  "Give me menu! I like some tea now."
+                                          }
+                                      ],
+                          "correctIndex":  0,
+                          "explanationRu":  "Can I have..., please? и I\u0027d like... — идеальная вежливая пара!"
+                      },
+                      {
+                          "type":  "dialogue_fill",
+                          "enableAudio":  true,
+                          "promptRu":  "Задание 18/20 • Вежливо попроси коллегу помочь тебе",
+                          "chatTurns":  [
+                                            {
+                                                "speakerName":  "Elena",
+                                                "speakerRole":  "cat",
+                                                "avatarEmoji":  "👩",
+                                                "textEn":  "",
+                                                "hintRu":  "Попроси: «Можешь помочь мне с этим ноутбуком, пожалуйста?»",
+                                                "isMissing":  true
+                                            },
+                                            {
+                                                "speakerName":  "Mark",
+                                                "speakerRole":  "dog",
+                                                "avatarEmoji":  "👨",
+                                                "textEn":  "Sure, no problem!"
+                                            }
+                                        ],
+                          "replyOptions":  [
+                                               "Can you help me with this laptop, please?",
+                                               "Do you can help I with laptop?",
+                                               "Help me laptop now!"
+                                           ],
+                          "correctIndex":  0
+                      },
+                      {
+                          "type":  "transform_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 19/20 • Преврати утверждение в вопрос об умении",
+                          "sourceSentence":  "He can cook well.",
+                          "transformGoalRu":  "Сделай вопрос (Can...?)",
+                          "phraseTokens":  [
+                                               "Can",
+                                               "he",
+                                               "cook",
+                                               "well?"
+                                           ],
+                          "extraTokens":  [
+                                              "Does",
+                                              "good?"
+                                          ]
+                      },
+                      {
+                          "type":  "build_phrase",
+                          "enableAudio":  false,
+                          "promptRu":  "Задание 20/20 • Финальный шаг Unit 10! Собери фразу о талантах",
+                          "questionText":  "Он хорошо умеет готовить, и он обожает фотографировать.",
+                          "phraseTokens":  [
+                                               "He",
+                                               "can",
+                                               "cook",
+                                               "well,",
+                                               "and",
+                                               "he",
+                                               "loves",
+                                               "taking",
+                                               "photos."
+                                           ],
+                          "extraTokens":  [
+                                              "good,",
+                                              "making"
+                                          ]
+                      }
+                  ]
+    }
+]
