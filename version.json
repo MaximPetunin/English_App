@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "build": 3,
+  "version": "1.0.3",
+  "build": 4,
   "apkUrl": "https://github.com/MaximPetunin/English_App/releases/latest/download/app-arm64-v8a-release.apk",
-  "changelog": "Переключение назад/вперёд по шагам урока, умный подбор вариантов в тесте словарика, точные подсказки в заданиях на ошибки и контекстные подсказки котика (сборка arm64)."
+  "changelog": "Режим тестировщика: назови питомца FlumpiDumpi при создании — откроются все уроки, локации, комиксы, наряды и еда."
 }
