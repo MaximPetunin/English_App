@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "build": 4,
+  "version": "1.0.4",
+  "build": 5,
   "apkUrl": "https://github.com/MaximPetunin/English_App/releases/latest/download/app-arm64-v8a-release.apk",
-  "changelog": "Режим тестировщика: назови питомца FlumpiDumpi при создании — откроются все уроки, локации, комиксы, наряды и еда."
+  "changelog": "Исправлена нарезка фрагментов пазла 3×3 (теперь каждый кусочек уникальный) и добавлен удобный обмен соседних кусочков свайпом!"
 }
